@@ -1,0 +1,253 @@
+{
+  "site": {
+    "title": "Endometriose Insight",
+    "tagline": "Endometriose verstehen. Informiert entscheiden."
+  },
+  "nav": {
+    "home": "Home",
+    "whatIs": "Was ist Endo?",
+    "diagnostics": "Diagnostik",
+    "treatments": "Behandlungen",
+    "costCalc": "Kostenrechner",
+    "tools": "Tools",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "tagline": "Endometriose Insight | Stand: Juli 2026",
+    "quickLinks": "Schnelllinks",
+    "resources": "Ressourcen",
+    "legal": "Rechtliches",
+    "impressum": "Impressum",
+    "privacy": "Datenschutz",
+    "sourcesMethodology": "Quellen & Methodik",
+    "medicalNotice": "MEDIZINISCHER HINWEIS: Diese Website ersetzt keine ärztliche Beratung. Alle Informationen basieren auf aktuellen medizinischen Leitlinien (Stand Juli 2026).",
+    "copyright": "© 2026 Endometriose Insight — Alle Inhalte unter CC BY-NC 4.0",
+    "assocLink": "Endometriose-Vereinigung e.V.",
+    "dgggLink": "DGGG Leitlinien",
+    "eshreLink": "ESHRE Guidelines"
+  },
+  "disclaimer": {
+    "title": "Wichtiger Hinweis",
+    "text": "Diese Website bietet evidenzbasierte Informationen, ersetzt aber keine ärztliche Beratung. Alle Inhalte basieren auf aktuellen medizinischen Leitlinien (Stand Juli 2026). Bitte bespreche medizinische Entscheidungen immer mit deinem Arzt oder deiner Ärztin.",
+    "medicalTitle": "MEDIZINISCHER HINWEIS",
+    "medicalText": "Diese Website bietet allgemeine Informationen zu Endometriose und ersetzt keine individuelle ärztliche Beratung, Diagnose oder Behandlung. Alle Inhalte basieren auf anerkannten medizinischen Leitlinien (Stand Juli 2026). Für medizinische Entscheidungen wende dich bitte an eine Fachärztin oder einen Facharzt für Gynäkologie."
+  },
+  "source": {
+    "label": "Quellen",
+    "allSources": "Alle Quellen dieser Seite"
+  },
+  "hero": {
+    "title": "Endometriose verstehen.\nInformiert entscheiden.",
+    "subtitle": "Bis zu 10% aller Menschen mit Gebärmutter sind betroffen. Durchschnittlich dauert es 7–10 Jahre bis zur Diagnose. Das soll sich ändern.",
+    "cta": {
+      "symptoms": "Symptom-Checker starten",
+      "treatments": "Behandlungen vergleichen"
+    },
+    "statsSource": "Quellen: WHO (2023), ESHRE Guideline (2022)"
+  },
+  "home": {
+    "quickAccess": {
+      "title": "Schnellzugang",
+      "symptomChecker": { "title": "Symptom-Checker", "desc": "Finde heraus, ob deine Symptome passen" },
+      "whatIs": { "title": "Was ist Endometriose?", "desc": "Einfach erklärt, ohne Medizinstudium" },
+      "treatments": { "title": "Behandlungen", "desc": "Alle Optionen im Vergleich" },
+      "costCalc": { "title": "Kostenrechner", "desc": "Was kostet welche Behandlung wirklich?" }
+    },
+    "notAlone": {
+      "title": "Du bist nicht allein",
+      "stat1": "190 Millionen betroffene Menschen weltweit",
+      "stat1Source": "WHO (2023)",
+      "stat2": "Ø 7 Jahre bis zur Diagnose",
+      "stat2Source": "ESHRE (2022)",
+      "stat3": "Häufigste Ursache für chronische Beckenschmerzen",
+      "stat3Source": "DGGG S2k (2020)"
+    }
+  },
+  "whatIs": {
+    "pageTitle": "Was ist Endometriose?",
+    "definition": {
+      "title": "Was sind Endometriumzellen?",
+      "text1": "Die Gebärmutterschleimhaut (Endometrium) kleidet normalerweise das Innere der Gebärmutter aus und wird bei jedem Menstruationszyklus auf- und abgebaut.",
+      "text2": "Bei Endometriose wächst ähnliches Gewebe außerhalb der Gebärmutter — z.B. an Eierstöcken, Eileitern, Bauchfell oder seltener an Darm oder Blase.",
+      "text3": "Dieses Gewebe reagiert auf die Hormone des Zyklus, kann aber nicht wie die normale Gebärmutterschleimhaut abfließen — das verursacht Entzündung, Vernarbung und Schmerzen."
+    },
+    "epidemiology": {
+      "title": "Fakten auf einen Blick",
+      "fact1": "~10% aller Menschen mit Gebärmutter betroffen",
+      "fact2": "~190 Millionen weltweit",
+      "fact3": "Häufig zwischen 15–49 Jahren",
+      "fact4": "Ø 7–10 Jahre Diagnose-Verzögerung",
+      "fact5": "Häufigste Ursache chronischer Beckenschmerzen"
+    },
+    "symptoms": {
+      "title": "Symptome",
+      "legend": "sehr häufig · häufig · gelegentlich · möglich",
+      "note": "Diese Symptome können auch andere Ursachen haben. Ein Symptom allein bedeutet keine Endometriose. Sprich mit deiner Ärztin."
+    },
+    "stages": {
+      "title": "Stadien der Endometriose",
+      "subtitle": "rAFS/ASRM Klassifikation",
+      "colStage": "Stadium",
+      "colLabel": "Bezeichnung",
+      "colPoints": "Punkte",
+      "note": "Stadium ≠ Schmerzintensität. Ein niedriges Stadium kann trotzdem starke Schmerzen verursachen."
+    },
+    "myths": {
+      "title": "Mythen vs. Fakten"
+    }
+  },
+  "diagnostics": {
+    "pageTitle": "Diagnostik",
+    "pathwayTitle": "Der Diagnoseweg",
+    "methodsTitle": "Diagnosemethoden",
+    "checklistTitle": "Tipps für das Arztgespräch",
+    "checklistBefore": "VOR dem Termin",
+    "checklistDuring": "BEIM Termin",
+    "checklistAfter": "NACH dem Termin",
+    "costLabel": "Kosten",
+    "recoveryLabel": "Genesungszeit"
+  },
+  "treatments": {
+    "pageTitle": "Behandlungsoptionen",
+    "categories": {
+      "all": "Alle vergleichen",
+      "conservative": "Konservativ",
+      "hormonal": "Hormonell",
+      "surgical": "Chirurgisch",
+      "complementary": "Komplementär"
+    },
+    "howItWorks": "Wie wirkt es?",
+    "efficacy": "Erfolgsrate",
+    "onset": "Wirkung nach",
+    "costs": "Kosten",
+    "sideEffects": "Nebenwirkungen",
+    "suitedFor": "Passt für mich?",
+    "sources": "Quellen",
+    "weeks": "Wochen",
+    "evidence": "Evidenz"
+  },
+  "costs": {
+    "gkv": "GKV",
+    "gkvFull": "Gesetzliche Krankenversicherung",
+    "private": "PKV",
+    "privateFull": "Private Krankenversicherung",
+    "selfPay": "Selbstzahler",
+    "annual": "pro Jahr",
+    "covered": "GKV erstattet?",
+    "yes": "Ja",
+    "no": "Nein",
+    "partial": "Teilweise",
+    "individual": "Individuell"
+  },
+  "calculator": {
+    "pageTitle": "Kostenrechner",
+    "step1": "Behandlung(en) auswählen",
+    "step2": "Versicherungstyp",
+    "step3": "Diagnostik-Status",
+    "step4": "Behandlungszeitraum",
+    "insurance": {
+      "gkv": "Gesetzliche Krankenversicherung (GKV)",
+      "private": "Private Krankenversicherung (PKV)",
+      "none": "Ohne Versicherung / Selbstzahler"
+    },
+    "diagnosisStatus": {
+      "confirmed": "Bereits per Laparoskopie bestätigt",
+      "clinical": "Klinisch diagnostiziert (Ultraschall/MRT)",
+      "suspected": "Noch im Verdachts-Stadium"
+    },
+    "duration": {
+      "3": "3 Monate",
+      "6": "6 Monate",
+      "12": "12 Monate"
+    },
+    "resultsTitle": "Kostenaufstellung",
+    "compareTitle": "Vergleichstabelle",
+    "total": "Gesamt",
+    "sortHint": "Klick auf Header zum Sortieren",
+    "exportPdf": "Als PDF exportieren",
+    "noSelection": "Bitte wähle mindestens eine Behandlung aus.",
+    "colTreatment": "Behandlung",
+    "colGkv": "Kosten GKV/Jahr",
+    "colSelf": "Kosten Selbstzahler/Jahr",
+    "colEfficacy": "Erfolgsrate",
+    "colOnset": "Zeitraum bis Wirkung",
+    "colInvasive": "Invasivität",
+    "colRecurrence": "Rückfallquote",
+    "colCovered": "GKV erstattet?",
+    "invasive": { "low": "Niedrig", "medium": "Mittel", "high": "Hoch" },
+    "disclaimerTitle": "Hinweise zu den Kostenangaben",
+    "disclaimer1": "Alle Beträge sind Richtwerte (Durchschnitt Deutschland, Stand Juli 2026)",
+    "disclaimer2": "GKV-Kosten können je nach Kasse und individuellem Höchstbetrag variieren",
+    "disclaimer3": "Zuzahlungsbefreiung möglich (prüfe §62 SGB V)",
+    "disclaimer4": "Für aktuelle Kosten: Anfrage bei deiner Krankenkasse empfohlen",
+    "disclaimer5": "Preise für Selbstzahler können je nach Region und Anbieter stark variieren"
+  },
+  "tools": {
+    "pageTitle": "Tools & Resources",
+    "symptomChecker": {
+      "title": "Symptom-Checker",
+      "start": "Symptom-Checker starten",
+      "next": "Weiter",
+      "back": "Zurück",
+      "yes": "Ja",
+      "no": "Nein",
+      "declineToSay": "Möchte nicht sagen",
+      "notYet": "Noch nicht versucht",
+      "unsure": "Weiß nicht",
+      "warning": "Dieser Checker stellt KEINE Diagnose. Er soll dich sensibilisieren und den Weg zum Arztgespräch erleichtern.",
+      "resultLow": "Nur wenige Hinweise, könnte aber trotzdem sein.",
+      "resultMid": "Mehrere typische Symptome — Ärztin aufsuchen empfohlen.",
+      "resultHigh": "Viele typische Symptome — zeitnah Fachärztin aufsuchen.",
+      "restart": "Neu starten",
+      "source": "Quelle: Symptomkatalog nach DGGG S2k (2020)"
+    },
+    "decisionTree": {
+      "title": "Entscheidungsbaum",
+      "subtitle": "Welche Behandlung passt zu mir?",
+      "restart": "Neu starten",
+      "recommendationTitle": "Empfohlene Behandlungen",
+      "discussHint": "Bitte besprich diese Empfehlung mit deiner Ärztin.",
+      "viewDetails": "Details ansehen"
+    },
+    "diary": {
+      "title": "Symptom-Tagebuch",
+      "painLevel": "Schmerzlevel",
+      "symptoms": "Symptome",
+      "medication": "Medikamente/Behandlungen",
+      "notes": "Notizen",
+      "bleeding": "Blutungsstärke",
+      "save": "Eintrag speichern",
+      "exportPdf": "Als PDF exportieren",
+      "privacyNote": "Deine Daten verlassen NIEMALS dein Gerät",
+      "privacyDetail": "100% LocalStorage — kein Server, kein Backend, kein Tracking.",
+      "chartTitle": "Schmerz über Zeit",
+      "noEntries": "Noch keine Einträge für diesen Monat.",
+      "today": "Heute"
+    },
+    "checklist": {
+      "title": "Arztgespräch-Checkliste",
+      "todayFocus": "Was ich heute ansprechen möchte:",
+      "afterNotes": "Was der Arzt gesagt hat:",
+      "nextAppointment": "Nächster Termin",
+      "exportPdf": "Als PDF exportieren",
+      "reset": "Zurücksetzen"
+    },
+    "resources": {
+      "title": "Ressourcen & Hilfe",
+      "german": "Deutsche Ressourcen",
+      "international": "Internationale Ressourcen",
+      "communities": "Online Communities (DE)"
+    }
+  },
+  "faq": {
+    "pageTitle": "FAQ",
+    "searchPlaceholder": "Frage durchsuchen...",
+    "noResults": "Keine Fragen gefunden."
+  },
+  "common": {
+    "readMore": "Mehr erfahren",
+    "close": "Schließen",
+    "loading": "Lädt...",
+    "learnMore": "Mehr erfahren"
+  }
+}

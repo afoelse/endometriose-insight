@@ -1,0 +1,628 @@
+{
+  "treatments": [
+    {
+      "id": "nsaids",
+      "category": "conservative",
+      "icon": "Pill",
+      "name": { "de": "Schmerzmanagement — NSAIDs", "en": "Pain Management — NSAIDs" },
+      "shortDesc": {
+        "de": "Ibuprofen, Naproxen und Diclofenac hemmen die COX-Enzyme und reduzieren so schmerzauslösende Prostaglandine. Wirkt schnell, ist aber keine Langzeitlösung.",
+        "en": "Ibuprofen, naproxen, and diclofenac inhibit COX enzymes, reducing pain-triggering prostaglandins. Fast-acting, but not a long-term solution."
+      },
+      "howItWorks": {
+        "de": "COX-Hemmung → Reduktion von Prostaglandinen, die Schmerzen und Entzündung im Beckenbereich auslösen.",
+        "en": "COX inhibition → reduces prostaglandins that trigger pain and inflammation in the pelvic area."
+      },
+      "tags": ["selfPay"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 36, "private_annual_max": 180,
+        "note_de": "Ab 18 Jahren i.d.R. nicht GKV-erstattungsfähig (rezeptfrei)",
+        "note_en": "Usually not covered by public insurance from age 18 (over-the-counter)",
+        "gkv_covered": false
+      },
+      "efficacy": {
+        "pain_reduction_min": 60, "pain_reduction_max": 70,
+        "onset_weeks_min": 0, "onset_weeks_max": 1,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Magenprobleme, Nierenbelastung bei Dauergebrauch — auf ausreichend Magenschutz achten.",
+        "en": "Stomach issues, kidney strain with long-term use — monitor gastric protection."
+      },
+      "suitedFor": {
+        "de": ["Leichte bis mäßige Symptome", "Akute Schmerzspitzen", "Kurzfristiger Einsatz"],
+        "en": ["Mild to moderate symptoms", "Acute pain spikes", "Short-term use"]
+      },
+      "note": {
+        "de": "Nur bei leichten Symptomen, keine Langzeitlösung.",
+        "en": "Only for mild symptoms, not a long-term solution."
+      },
+      "sources": ["DGGG_S2k_2020", "Marjoribanks_Cochrane_2015"]
+    },
+    {
+      "id": "lifestyle",
+      "category": "conservative",
+      "icon": "Salad",
+      "name": { "de": "Ernährung & Lifestyle", "en": "Diet & Lifestyle" },
+      "shortDesc": {
+        "de": "Entzündungshemmende, mediterrane Ernährung, moderater Sport und Stressmanagement können Symptome unterstützend lindern — als Ergänzung, nicht als Ersatz für Therapie.",
+        "en": "An anti-inflammatory, Mediterranean-style diet, moderate exercise, and stress management may support symptom relief — as a complement, not a substitute, for therapy."
+      },
+      "howItWorks": {
+        "de": "Entzündungshemmende Ernährung, 30 Min. moderater Sport 3×/Woche, Stressmanagement (Mindfulness, CBT).",
+        "en": "Anti-inflammatory diet, 30 min moderate exercise 3×/week, stress management (mindfulness, CBT)."
+      },
+      "tags": ["selfPay"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 0, "private_annual_max": 600,
+        "note_de": "Variabel, kein GKV-Anspruch",
+        "note_en": "Variable cost, not covered by public insurance",
+        "gkv_covered": false
+      },
+      "efficacy": {
+        "pain_reduction_min": 20, "pain_reduction_max": 40,
+        "onset_weeks_min": 8, "onset_weeks_max": 24,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Keine bekannten Nebenwirkungen bei moderater Umsetzung.",
+        "en": "No known side effects with moderate implementation."
+      },
+      "suitedFor": {
+        "de": ["Ergänzend zu jeder Therapie", "Allgemeines Wohlbefinden", "Langfristige Unterstützung"],
+        "en": ["Complementary to any therapy", "General wellbeing", "Long-term support"]
+      },
+      "note": {
+        "de": "Als Ergänzung, nicht als Ersatz für Therapie.",
+        "en": "As a complement, not a substitute, for therapy."
+      },
+      "sources": ["Parazzini_HumReprod_2013", "Harris_AJE_2013"]
+    },
+    {
+      "id": "combined-pill",
+      "category": "hormonal",
+      "icon": "Pill",
+      "name": { "de": "Kombinierte Hormonale Kontrazeptiva (Pille)", "en": "Combined Hormonal Contraceptives (Pill)" },
+      "shortDesc": {
+        "de": "Unterdrückt den Zyklus und hemmt östrogenabhängiges Wachstum von Endometriose-Herden. Am wirksamsten im Langzyklus ohne Pause.",
+        "en": "Suppresses the cycle and inhibits estrogen-dependent growth of endometriosis lesions. Most effective when taken continuously without a break."
+      },
+      "howItWorks": {
+        "de": "Östrogenabhängiges Wachstum hemmen, Zyklussuppression durch kontinuierliche Einnahme (ohne Pause-Woche).",
+        "en": "Inhibits estrogen-dependent growth, cycle suppression via continuous use (no pill-free week)."
+      },
+      "tags": ["gkvUnder18"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 120, "private_annual_max": 300,
+        "note_de": "GKV bis 18 J. Kassenleistung, danach €10–25/Monat Selbstzahler",
+        "note_en": "Covered by public insurance until age 18, after that €10–25/month self-pay",
+        "gkv_covered": "partial"
+      },
+      "efficacy": {
+        "pain_reduction_min": 50, "pain_reduction_max": 70,
+        "onset_weeks_min": 12, "onset_weeks_max": 24,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Übelkeit, Stimmungsschwankungen, Libidoverlust, erhöhtes Thrombose-Risiko.",
+        "en": "Nausea, mood swings, loss of libido, increased thrombosis risk."
+      },
+      "suitedFor": {
+        "de": ["Keine Thrombose-Risikofaktoren", "Nichtraucherin", "Kein aktueller Kinderwunsch"],
+        "en": ["No thrombosis risk factors", "Non-smoker", "No current desire to conceive"]
+      },
+      "sources": ["Vercellini_HumReprod_2011", "ESHRE_2022"]
+    },
+    {
+      "id": "hormonal-iud",
+      "category": "hormonal",
+      "icon": "CircleDot",
+      "name": { "de": "Levonorgestrel-IUD (Hormonspirale)", "en": "Levonorgestrel IUD (Hormonal Coil)" },
+      "shortDesc": {
+        "de": "Lokale Gestagenwirkung führt zur Atrophie der Gebärmutterschleimhaut. Hält 5–8 Jahre und gilt bei Endometriose als anerkannte Indikation.",
+        "en": "Local progestin effect leads to atrophy of the uterine lining. Lasts 5–8 years and is a recognized indication for endometriosis."
+      },
+      "howItWorks": {
+        "de": "Lokale Gestagenwirkung, Atrophie des Endometriums direkt in der Gebärmutter.",
+        "en": "Local progestin effect, atrophy of the endometrium directly in the uterus."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 300, "private_annual_max": 400,
+        "note_de": "GKV: Kassenleistung bei Indikation (Endometriose gilt als Indikation)",
+        "note_en": "Covered by public insurance when indicated (endometriosis qualifies)",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 60, "pain_reduction_max": 80,
+        "onset_weeks_min": 12, "onset_weeks_max": 24,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Unregelmäßige Schmierblutungen, Schmerzen bei der Einlage.",
+        "en": "Irregular spotting, pain during insertion."
+      },
+      "suitedFor": {
+        "de": ["Langfristige Verhütung gewünscht", "Kein akuter Kinderwunsch", "5–8 Jahre Haltbarkeit passend"],
+        "en": ["Long-term contraception desired", "No immediate desire to conceive", "5–8 year duration suitable"]
+      },
+      "sources": ["Vercellini_FertilSteril_2003", "DGGG_S2k_2020"]
+    },
+    {
+      "id": "dienogest",
+      "category": "hormonal",
+      "icon": "Pill",
+      "name": { "de": "Dienogest (Visanne)", "en": "Dienogest (Visanne)" },
+      "shortDesc": {
+        "de": "Speziell für Endometriose entwickeltes Gestagen mit antiproliferativer und entzündungshemmender Wirkung direkt an den Herden.",
+        "en": "A progestin specifically developed for endometriosis, with antiproliferative and anti-inflammatory effects directly at the lesions."
+      },
+      "howItWorks": {
+        "de": "Antiproliferativ, antiinflammatorisch, wirkt lokal an Endometriose-Herden.",
+        "en": "Antiproliferative, anti-inflammatory, acts locally at endometriosis lesions."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 60, "gkv_annual_max": 120,
+        "private_annual_min": 420, "private_annual_max": 720,
+        "note_de": "GKV erstattet bei gesicherter Diagnose, Zuzahlung €5–10/Monat",
+        "note_en": "Covered by public insurance with confirmed diagnosis, co-pay €5–10/month",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 70, "pain_reduction_max": 85,
+        "onset_weeks_min": 12, "onset_weeks_max": 24,
+        "recurrence_rate_5yr": 30
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Unregelmäßige Blutungen, Stimmungsschwankungen, mögliche Auswirkung auf Knochendichte.",
+        "en": "Irregular bleeding, mood swings, possible effect on bone density."
+      },
+      "suitedFor": {
+        "de": ["Speziell für Endometriose entwickelt", "Mäßige bis starke Schmerzen", "Kein akuter Kinderwunsch"],
+        "en": ["Specifically developed for endometriosis", "Moderate to severe pain", "No immediate desire to conceive"]
+      },
+      "note": {
+        "de": "Vorteil: Spezifisch für Endometriose entwickelt.",
+        "en": "Advantage: specifically developed for endometriosis."
+      },
+      "sources": ["Strowitzki_HumReprod_2010", "Petraglia_FertilSteril_2012", "ESHRE_2022"]
+    },
+    {
+      "id": "implant",
+      "category": "hormonal",
+      "icon": "Syringe",
+      "name": { "de": "Etonogestrel-Implantat (Nexplanon)", "en": "Etonogestrel Implant (Nexplanon)" },
+      "shortDesc": {
+        "de": "Kontinuierliche Gestagenabgabe über ein Unterarm-Implantat, 3 Jahre haltbar. Endometriose-spezifische Datenlage begrenzt.",
+        "en": "Continuous progestin release from a forearm implant, lasting 3 years. Endometriosis-specific data is limited."
+      },
+      "howItWorks": {
+        "de": "Kontinuierliche Gestagenabgabe über ein subkutanes Implantat.",
+        "en": "Continuous progestin delivery via a subcutaneous implant."
+      },
+      "tags": ["gkvUnder22"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 100, "private_annual_max": 130,
+        "note_de": "GKV Kassenleistung bis 22 Jahre, sonst Selbstzahler",
+        "note_en": "Covered by public insurance until age 22, otherwise self-pay",
+        "gkv_covered": "partial"
+      },
+      "efficacy": {
+        "pain_reduction_min": 55, "pain_reduction_max": 65,
+        "onset_weeks_min": 8, "onset_weeks_max": 16,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Unregelmäßige Blutungen, Einlage-/Entfernungseingriff nötig.",
+        "en": "Irregular bleeding, insertion/removal procedure required."
+      },
+      "suitedFor": {
+        "de": ["Langfristige, wartungsarme Verhütung", "Kein akuter Kinderwunsch"],
+        "en": ["Long-term, low-maintenance contraception", "No immediate desire to conceive"]
+      },
+      "sources": ["Yisa_JOG_2005", "NICE_NG73_2024"]
+    },
+    {
+      "id": "gnrh-agonists",
+      "category": "hormonal",
+      "icon": "Syringe",
+      "name": { "de": "GnRH-Agonisten (z.B. Leuprorelin, Buserelin)", "en": "GnRH Agonists (e.g. Leuprorelin, Buserelin)" },
+      "shortDesc": {
+        "de": "Erzeugt eine künstliche, reversible Menopause durch Östrogen-Entzug — starke Wirkung, aber deutliche Nebenwirkungen. Meist mit Add-back-Therapie kombiniert.",
+        "en": "Induces an artificial, reversible menopause via estrogen withdrawal — strong effect, but significant side effects. Usually combined with add-back therapy."
+      },
+      "howItWorks": {
+        "de": "Künstliche Menopause → Östrogen-Entzug → Regression der Endometriose-Herde.",
+        "en": "Artificial menopause → estrogen withdrawal → regression of endometriosis lesions."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 60, "gkv_annual_max": 120,
+        "private_annual_min": 1800, "private_annual_max": 3600,
+        "note_de": "GKV erstattungsfähig bei Indikation, Zuzahlung €5–10/Monat",
+        "note_en": "Covered by public insurance when indicated, co-pay €5–10/month",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 80, "pain_reduction_max": 90,
+        "onset_weeks_min": 4, "onset_weeks_max": 12,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "medium",
+      "sideEffects": {
+        "de": "Wechseljahrsbeschwerden, Knochendichteverlust, Hitzewallungen, Stimmungsschwankungen. Add-back-Therapie (niedrig-dosiertes Östrogen) empfohlen.",
+        "en": "Menopausal symptoms, bone density loss, hot flashes, mood swings. Add-back therapy (low-dose estrogen) recommended."
+      },
+      "suitedFor": {
+        "de": ["Starke Schmerzen ohne Erfolg anderer Therapien", "Max. 6 Monate ohne Add-back", "Nicht für Schwangerschaft geeignet"],
+        "en": ["Severe pain unresponsive to other therapies", "Max. 6 months without add-back", "Not suitable during pregnancy"]
+      },
+      "note": {
+        "de": "Nicht für Schwangerschaft geeignet.",
+        "en": "Not suitable during pregnancy."
+      },
+      "sources": ["Prentice_Cochrane_2000", "ASRM_2022", "DGGG_S2k_2020"]
+    },
+    {
+      "id": "gnrh-antagonists",
+      "category": "hormonal",
+      "icon": "Pill",
+      "name": { "de": "GnRH-Antagonisten (Elagolix / Linzagolix)", "en": "GnRH Antagonists (Elagolix / Linzagolix)" },
+      "shortDesc": {
+        "de": "Neuere, oral einnehmbare Option mit schnellerem Wirkeintritt als Agonisten. Linzagolix (Yselty) ist seit 2022 in der EU zugelassen.",
+        "en": "A newer, oral option with faster onset than agonists. Linzagolix (Yselty) has been approved in the EU since 2022."
+      },
+      "howItWorks": {
+        "de": "Schnellere Wirkung als Agonisten, oral einnehmbar, kein Depot-Injektion nötig.",
+        "en": "Faster acting than agonists, taken orally, no depot injection needed."
+      },
+      "tags": ["selfPay"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 600,
+        "private_annual_min": 1500, "private_annual_max": 3000,
+        "note_de": "Neuere, teurere Option — PKV häufig erstattet, GKV individuell",
+        "note_en": "Newer, more expensive option — often covered by private insurance, individual case for public insurance",
+        "gkv_covered": "individual"
+      },
+      "efficacy": {
+        "pain_reduction_min": 75, "pain_reduction_max": 90,
+        "onset_weeks_min": 2, "onset_weeks_max": 8,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "medium",
+      "sideEffects": {
+        "de": "Ähnlich GnRH-Agonisten, aber meist milder ausgeprägt.",
+        "en": "Similar to GnRH agonists, but usually milder."
+      },
+      "suitedFor": {
+        "de": ["Wunsch nach oraler Einnahme", "Schneller Wirkeintritt gewünscht"],
+        "en": ["Preference for oral medication", "Fast onset desired"]
+      },
+      "sources": ["Taylor_NEJM_2017", "Donnez_FertilSteril_2020", "EMA_2022"]
+    },
+    {
+      "id": "excision",
+      "category": "surgical",
+      "icon": "Scissors",
+      "name": { "de": "Operative Laparoskopie — Exzision", "en": "Operative Laparoscopy — Excision" },
+      "shortDesc": {
+        "de": "Chirurgische Entfernung der Endometriose-Herde. Exzision gilt als der Ablation überlegen, da die Herde vollständig entfernt werden.",
+        "en": "Surgical removal of endometriosis lesions. Excision is considered superior to ablation since lesions are fully removed."
+      },
+      "howItWorks": {
+        "de": "Vollständige chirurgische Entfernung der Endometriose-Herde (im Gegensatz zur Ablation).",
+        "en": "Complete surgical removal of endometriosis lesions (as opposed to ablation)."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 3000, "private_annual_max": 8000,
+        "note_de": "GKV: Kassenleistung (stationär oder ambulant je nach Umfang)",
+        "note_en": "Covered by public insurance (inpatient or outpatient depending on scope)",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 70, "pain_reduction_max": 80,
+        "onset_weeks_min": 4, "onset_weeks_max": 8,
+        "recurrence_rate_5yr": 25
+      },
+      "invasiveness": "high",
+      "sideEffects": {
+        "de": "Übliche OP-Risiken, Genesungszeit 1–4 Wochen.",
+        "en": "Standard surgical risks, recovery time 1–4 weeks."
+      },
+      "suitedFor": {
+        "de": ["Medikamente unzureichend", "Endometriome vorhanden", "Tiefe Infiltration"],
+        "en": ["Medication insufficient", "Endometriomas present", "Deep infiltration"]
+      },
+      "note": {
+        "de": "Schwangerschaftschancen verbessert bei Endometriomen.",
+        "en": "Improves chances of pregnancy in presence of endometriomas."
+      },
+      "sources": ["Healey_JMIG_2014", "ASRM_2022", "DGGG_S2k_2020"]
+    },
+    {
+      "id": "ablation",
+      "category": "surgical",
+      "icon": "Flame",
+      "name": { "de": "Operative Laparoskopie — Ablation", "en": "Operative Laparoscopy — Ablation" },
+      "shortDesc": {
+        "de": "Verbrennung/Zerstörung der Herde statt vollständiger Entfernung. Kürzerer Eingriff, aber höheres Rezidivrisiko als Exzision.",
+        "en": "Burning/destruction of lesions instead of complete removal. Shorter procedure, but higher recurrence risk than excision."
+      },
+      "howItWorks": {
+        "de": "Verbrennung/Zerstörung der Herde (nicht vollständige Entfernung).",
+        "en": "Burning/destruction of lesions (not complete removal)."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 2500, "private_annual_max": 6000,
+        "note_de": "GKV: Kassenleistung",
+        "note_en": "Covered by public insurance",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 60, "pain_reduction_max": 70,
+        "onset_weeks_min": 4, "onset_weeks_max": 8,
+        "recurrence_rate_5yr": 35
+      },
+      "invasiveness": "high",
+      "sideEffects": {
+        "de": "Kein Histologiepräparat, höheres Rezidivrisiko als Exzision.",
+        "en": "No histology sample, higher recurrence risk than excision."
+      },
+      "suitedFor": {
+        "de": ["Kürzerer Eingriff gewünscht", "Oberflächliche Herde"],
+        "en": ["Shorter procedure desired", "Superficial lesions"]
+      },
+      "sources": ["Wright_Cochrane_2005", "ESHRE_2022"]
+    },
+    {
+      "id": "tie-surgery",
+      "category": "surgical",
+      "icon": "HeartPulse",
+      "name": { "de": "Tiefe Infiltrierende Endometriose (TIE) — Komplexchirurgie", "en": "Deep Infiltrating Endometriosis (DIE) — Complex Surgery" },
+      "shortDesc": {
+        "de": "Bei Befall von Darm, Blase oder Ureter nötig. Erfordert ein spezialisiertes, interdisziplinäres Endometriose-Zentrum.",
+        "en": "Needed when bowel, bladder, or ureter are affected. Requires a specialized, interdisciplinary endometriosis center."
+      },
+      "howItWorks": {
+        "de": "Interdisziplinäre Komplexoperation (Gynäkologie + Viszeralchirurgie/Urologie) bei Organbeteiligung.",
+        "en": "Interdisciplinary complex surgery (gynecology + visceral surgery/urology) when organs are involved."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 6000, "private_annual_max": 15000,
+        "note_de": "GKV: Kassenleistung, aber Wartelisten möglich",
+        "note_en": "Covered by public insurance, but waiting lists possible",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 65, "pain_reduction_max": 85,
+        "onset_weeks_min": 6, "onset_weeks_max": 12,
+        "recurrence_rate_5yr": 20
+      },
+      "invasiveness": "high",
+      "sideEffects": {
+        "de": "Höheres Komplikationsrisiko durch Organbeteiligung, Genesungszeit 3–6 Wochen.",
+        "en": "Higher complication risk due to organ involvement, recovery time 3–6 weeks."
+      },
+      "suitedFor": {
+        "de": ["Befall von Darm/Blase/Ureter", "Behandlung nur in Endometriose-Zentren"],
+        "en": ["Bowel/bladder/ureter involvement", "Treatment only at endometriosis centers"]
+      },
+      "sources": ["Donnez_Lancet_2004", "DGGG_S2k_2020"]
+    },
+    {
+      "id": "hysterectomy",
+      "category": "surgical",
+      "icon": "AlertTriangle",
+      "name": { "de": "Hysterektomie (± Adnexektomie)", "en": "Hysterectomy (± Oophorectomy)" },
+      "shortDesc": {
+        "de": "Entfernung der Gebärmutter (± Eierstöcke) bei schweren, therapierefraktären Fällen ohne Kinderwunsch. Irreversibel — 2. Meinung empfohlen.",
+        "en": "Removal of the uterus (± ovaries) for severe, treatment-resistant cases without desire to conceive. Irreversible — a second opinion is recommended."
+      },
+      "howItWorks": {
+        "de": "Entfernung der Gebärmutter, ggf. beidseitige Ovarektomie für beste Symptomkontrolle (führt zu chirurgischer Menopause).",
+        "en": "Removal of the uterus, possibly bilateral oophorectomy for best symptom control (leads to surgical menopause)."
+      },
+      "tags": ["gkv"],
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 4000, "private_annual_max": 10000,
+        "note_de": "GKV: Kassenleistung",
+        "note_en": "Covered by public insurance",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 80, "pain_reduction_max": 85,
+        "onset_weeks_min": 4, "onset_weeks_max": 8,
+        "recurrence_rate_5yr": 10
+      },
+      "invasiveness": "high",
+      "sideEffects": {
+        "de": "Langzeitfolgen für Knochengesundheit, Herz-Kreislauf, Sexualfunktion. Irreversibel.",
+        "en": "Long-term effects on bone health, cardiovascular health, sexual function. Irreversible."
+      },
+      "suitedFor": {
+        "de": ["Schwere, therapierefraktäre Fälle", "Kein Kinderwunsch", "Ausführliche Aufklärung & 2. Meinung empfohlen"],
+        "en": ["Severe, treatment-resistant cases", "No desire to conceive", "Thorough counseling & second opinion recommended"]
+      },
+      "note": {
+        "de": "NICHT immer kurativ, wenn Herde außerhalb der Gebärmutter liegen.",
+        "en": "NOT always curative if lesions exist outside the uterus."
+      },
+      "sources": ["Namnoum_FertilSteril_1995", "Shakiba_ObstetGynecol_2008", "ASRM_2022"]
+    },
+    {
+      "id": "physiotherapy",
+      "category": "complementary",
+      "icon": "Activity",
+      "name": { "de": "Physiotherapie (Beckenbodentherapie)", "en": "Physiotherapy (Pelvic Floor Therapy)" },
+      "shortDesc": {
+        "de": "Zielt auf Muskelfunktion und Schmerzneurosensibilisierung ab. Klinisch empfohlen, wenn auch mit begrenzten RCT-Daten.",
+        "en": "Targets muscle function and pain neuro-sensitization. Clinically recommended, though RCT data is limited."
+      },
+      "howItWorks": {
+        "de": "Muskelfunktion, Schmerzneurosensibilisierung durch gezielte Beckenbodentherapie.",
+        "en": "Muscle function, pain neuro-sensitization through targeted pelvic floor therapy."
+      },
+      "tags": ["gkv"],
+      "evidence": 3,
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 300, "private_annual_max": 900,
+        "note_de": "GKV: Kassenleistung bei ärztlicher Verordnung",
+        "note_en": "Covered by public insurance with medical prescription",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 30, "pain_reduction_max": 50,
+        "onset_weeks_min": 6, "onset_weeks_max": 12,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Keine relevanten Nebenwirkungen bekannt.",
+        "en": "No relevant side effects known."
+      },
+      "suitedFor": {
+        "de": ["Beckenbodenverspannung", "Ergänzend zu medizinischer Therapie"],
+        "en": ["Pelvic floor tension", "Complementary to medical therapy"]
+      },
+      "sources": ["Wurn_MedscapeGenMed_2004", "ESHRE_2022"]
+    },
+    {
+      "id": "cbt",
+      "category": "complementary",
+      "icon": "Brain",
+      "name": { "de": "Psychologische Unterstützung / CBT", "en": "Psychological Support / CBT" },
+      "shortDesc": {
+        "de": "Kognitive Verhaltenstherapie unterstützt bei Schmerzverarbeitung, Copingstrategien und Lebensqualität — gut belegt für chronischen Schmerz.",
+        "en": "Cognitive behavioral therapy supports pain processing, coping strategies, and quality of life — well-documented for chronic pain."
+      },
+      "howItWorks": {
+        "de": "Schmerzverarbeitung, Copingstrategien, Verbesserung der Lebensqualität.",
+        "en": "Pain processing, coping strategies, improved quality of life."
+      },
+      "tags": ["gkv"],
+      "evidence": 4,
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 900, "private_annual_max": 2700,
+        "note_de": "GKV: 20–45 Sitzungen erstattet (bei Indikation)",
+        "note_en": "20–45 sessions covered by public insurance (when indicated)",
+        "gkv_covered": true
+      },
+      "efficacy": {
+        "pain_reduction_min": 30, "pain_reduction_max": 55,
+        "onset_weeks_min": 8, "onset_weeks_max": 20,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Keine körperlichen Nebenwirkungen.",
+        "en": "No physical side effects."
+      },
+      "suitedFor": {
+        "de": ["Chronischer Schmerz", "Belastung durch Diagnose", "Ergänzend zu jeder Therapie"],
+        "en": ["Chronic pain", "Emotional burden of diagnosis", "Complementary to any therapy"]
+      },
+      "sources": ["Moradi_IJCP_2014", "Williams_Cochrane_2012"]
+    },
+    {
+      "id": "acupuncture",
+      "category": "complementary",
+      "icon": "Sparkles",
+      "name": { "de": "Akupunktur", "en": "Acupuncture" },
+      "shortDesc": {
+        "de": "Nervenstimulation zur Schmerzhemmung. Studienlage methodisch schwach — ehrliche Einschätzung: keine ausreichende Evidenz spezifisch für Endometriose.",
+        "en": "Nerve stimulation for pain inhibition. Study evidence is methodologically weak — honest assessment: insufficient evidence specific to endometriosis."
+      },
+      "howItWorks": {
+        "de": "Schmerzhemmung via Nervenstimulation.",
+        "en": "Pain inhibition via nerve stimulation."
+      },
+      "tags": ["selfPay"],
+      "evidence": 2,
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 720, "private_annual_max": 1200,
+        "note_de": "In der Regel Selbstzahler (€60–100/Sitzung)",
+        "note_en": "Usually self-pay (€60–100/session)",
+        "gkv_covered": false
+      },
+      "efficacy": {
+        "pain_reduction_min": 15, "pain_reduction_max": 35,
+        "onset_weeks_min": 4, "onset_weeks_max": 12,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Selten leichte Blutergüsse an Einstichstellen.",
+        "en": "Rarely mild bruising at needle sites."
+      },
+      "suitedFor": {
+        "de": ["Ergänzend, bei Offenheit für Komplementärmedizin"],
+        "en": ["Complementary, for those open to complementary medicine"]
+      },
+      "note": {
+        "de": "Keine ausreichende Evidenz für Endometriose spezifisch.",
+        "en": "No sufficient evidence specifically for endometriosis."
+      },
+      "sources": ["RubiKlein_JOGR_2010", "NICE_NG73_2024"]
+    },
+    {
+      "id": "diet-therapy",
+      "category": "complementary",
+      "icon": "Leaf",
+      "name": { "de": "Ernährungstherapie (spezifisch)", "en": "Dietary Therapy (specific)" },
+      "shortDesc": {
+        "de": "Omega-3-Fettsäuren und ballaststoffreiche Ernährung wirken moderat entzündungshemmend. Evidenz überwiegend aus Kohortenstudien.",
+        "en": "Omega-3 fatty acids and a high-fiber diet have a moderate anti-inflammatory effect. Evidence is mostly from cohort studies."
+      },
+      "howItWorks": {
+        "de": "Omega-3: anti-inflammatorisch. Vermeidung von Transfetten/rotem Fleisch. Ballaststoffe beeinflussen Östrogenmetabolismus.",
+        "en": "Omega-3: anti-inflammatory. Avoiding trans fats/red meat. Fiber influences estrogen metabolism."
+      },
+      "tags": ["selfPay"],
+      "evidence": 2,
+      "costs": {
+        "gkv_annual_min": 0, "gkv_annual_max": 0,
+        "private_annual_min": 0, "private_annual_max": 400,
+        "note_de": "Kein GKV-Anspruch, variable Mehrkosten",
+        "note_en": "Not covered by public insurance, variable extra cost",
+        "gkv_covered": false
+      },
+      "efficacy": {
+        "pain_reduction_min": 10, "pain_reduction_max": 30,
+        "onset_weeks_min": 12, "onset_weeks_max": 24,
+        "recurrence_rate_5yr": null
+      },
+      "invasiveness": "low",
+      "sideEffects": {
+        "de": "Keine relevanten Nebenwirkungen bei ausgewogener Umsetzung.",
+        "en": "No relevant side effects with balanced implementation."
+      },
+      "suitedFor": {
+        "de": ["Ergänzend zu jeder Therapie", "Langfristige Ernährungsumstellung möglich"],
+        "en": ["Complementary to any therapy", "Willing to make long-term dietary changes"]
+      },
+      "sources": ["Missmer_HumReprod_2010", "Parazzini_HumReprod_2013"]
+    }
+  ]
+}

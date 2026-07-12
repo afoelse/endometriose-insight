@@ -1,0 +1,254 @@
+{
+  "guidelines": [
+    {
+      "id": "DGGG_S2k_2020",
+      "label": "DGGG S2k (2020)",
+      "org": "Deutsche Gesellschaft für Gynäkologie und Geburtshilfe (DGGG)",
+      "title": "S2k-Leitlinie: Endometriose – Diagnostik und Therapie",
+      "meta": "AWMF-Registernummer: 015-045 · Stand: 2020",
+      "url": "https://www.awmf.org/leitlinien/detail/ll/015-045.html"
+    },
+    {
+      "id": "ESHRE_2022",
+      "label": "ESHRE (2022)",
+      "org": "European Society of Human Reproduction and Embryology",
+      "title": "ESHRE Guideline: Management of women with endometriosis",
+      "meta": "Human Reproduction, 2022 · DOI: 10.1093/humrep/deac009",
+      "url": "https://doi.org/10.1093/humrep/deac009"
+    },
+    {
+      "id": "ASRM_2022",
+      "label": "ASRM (2022)",
+      "org": "American Society for Reproductive Medicine",
+      "title": "Practice Committee Opinion: Endometriosis and infertility",
+      "meta": "Fertility and Sterility, 2022",
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/"
+    },
+    {
+      "id": "NICE_NG73_2024",
+      "label": "NICE NG73 (2024)",
+      "org": "National Institute for Health and Care Excellence",
+      "title": "Endometriosis: diagnosis and management (NG73)",
+      "meta": "Ursprünglich 2017, aktualisiert 2024",
+      "url": "https://www.nice.org.uk/guidance/ng73"
+    },
+    {
+      "id": "WHO_2023",
+      "label": "WHO (2023)",
+      "org": "World Health Organization",
+      "title": "Endometriosis Fact Sheet",
+      "meta": "Veröffentlicht: März 2023",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+    }
+  ],
+  "studies": [
+    {
+      "id": "Zondervan_NEJM_2020",
+      "label": "Zondervan et al. (2020)",
+      "org": "Zondervan KT, Becker CM, Missmer SA",
+      "title": "Endometriosis — Review Article",
+      "meta": "New England Journal of Medicine, 2020; 382:1244-1256",
+      "url": "https://doi.org/10.1056/NEJMra1810764"
+    },
+    {
+      "id": "Vercellini_HumReprod_2011",
+      "label": "Vercellini et al. (2011)",
+      "org": "Vercellini P, et al.",
+      "title": "Oral contraceptives and risk of endometriosis",
+      "meta": "Human Reproduction Update, 2011",
+      "url": "https://doi.org/10.1093/humupd/dmq042"
+    },
+    {
+      "id": "Vercellini_FertilSteril_2003",
+      "label": "Vercellini et al. (2003)",
+      "org": "Vercellini P, et al.",
+      "title": "Levonorgestrel-releasing IUD in the treatment of endometriosis-related pain",
+      "meta": "Fertility and Sterility, 2003",
+      "url": "https://doi.org/10.1016/S0015-0282(02)04985-3"
+    },
+    {
+      "id": "Strowitzki_HumReprod_2010",
+      "label": "Strowitzki et al. (2010)",
+      "org": "Strowitzki T, et al.",
+      "title": "Dienogest is as effective as leuprolide acetate in treating the painful symptoms of endometriosis",
+      "meta": "Human Reproduction, 2010; 25(3):633-641",
+      "url": "https://doi.org/10.1093/humrep/dep469"
+    },
+    {
+      "id": "Petraglia_FertilSteril_2012",
+      "label": "Petraglia et al. (2012)",
+      "org": "Petraglia F, et al.",
+      "title": "Reduced pelvic pain in women with endometriosis: efficacy of long-term dienogest treatment",
+      "meta": "Fertility and Sterility, 2012",
+      "url": "https://doi.org/10.1007/s00404-012-2296-1"
+    },
+    {
+      "id": "Yisa_JOG_2005",
+      "label": "Yisa et al. (2005)",
+      "org": "Yisa SB, et al.",
+      "title": "Etonogestrel implant use in endometriosis symptom management",
+      "meta": "Journal of Obstetrics and Gynaecology, 2005",
+      "url": "https://doi.org/10.1080/01443610500131050"
+    },
+    {
+      "id": "Prentice_Cochrane_2000",
+      "label": "Prentice et al. (2000)",
+      "org": "Prentice A, Deary AJ, Bland E",
+      "title": "Gonadotrophin-releasing hormone analogues for pain associated with endometriosis",
+      "meta": "Cochrane Database of Systematic Reviews, 2000",
+      "url": "https://doi.org/10.1002/14651858.CD000346"
+    },
+    {
+      "id": "Taylor_NEJM_2017",
+      "label": "Taylor et al. (2017)",
+      "org": "Taylor HS, et al. (ELARIS Study)",
+      "title": "Treatment of Endometriosis-Associated Pain with Elagolix",
+      "meta": "New England Journal of Medicine, 2017; 377:28-40",
+      "url": "https://doi.org/10.1056/NEJMoa1700089"
+    },
+    {
+      "id": "Donnez_FertilSteril_2020",
+      "label": "Donnez et al. (2020)",
+      "org": "Donnez O, Donnez J",
+      "title": "Linzagolix: an oral GnRH antagonist for endometriosis pain",
+      "meta": "Fertility and Sterility, 2020",
+      "url": "https://doi.org/10.1016/j.fertnstert.2020.01.019"
+    },
+    {
+      "id": "EMA_2022",
+      "label": "EMA Zulassung (2022)",
+      "org": "European Medicines Agency",
+      "title": "Yselty (Linzagolix) — Zulassung",
+      "meta": "EMA, 2022",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yselty"
+    },
+    {
+      "id": "Healey_JMIG_2014",
+      "label": "Healey et al. (2014)",
+      "org": "Healey M, et al.",
+      "title": "Excision vs ablation for laparoscopic treatment of endometriosis",
+      "meta": "Journal of Minimally Invasive Gynecology, 2014",
+      "url": "https://doi.org/10.1016/j.jmig.2014.04.002"
+    },
+    {
+      "id": "Wright_Cochrane_2005",
+      "label": "Wright et al. (2005)",
+      "org": "Wright J, et al.",
+      "title": "Laparoscopic ablation vs excision for endometriosis",
+      "meta": "Cochrane Database of Systematic Reviews, 2005",
+      "url": "https://doi.org/10.1002/14651858.CD004992"
+    },
+    {
+      "id": "Donnez_Lancet_2004",
+      "label": "Donnez & Dolmans (2004)",
+      "org": "Donnez J, Dolmans MM",
+      "title": "Fertility preservation in women with deep endometriosis",
+      "meta": "Lancet, 2004",
+      "url": "https://doi.org/10.1016/S0140-6736(04)17419-0"
+    },
+    {
+      "id": "Namnoum_FertilSteril_1995",
+      "label": "Namnoum et al. (1995)",
+      "org": "Namnoum AB, et al.",
+      "title": "Incidence of symptom recurrence after hysterectomy for endometriosis",
+      "meta": "Fertility and Sterility, 1995",
+      "url": "https://doi.org/10.1016/S0015-0282(16)57541-6"
+    },
+    {
+      "id": "Shakiba_ObstetGynecol_2008",
+      "label": "Shakiba et al. (2008)",
+      "org": "Shakiba K, et al.",
+      "title": "Surgical treatment of endometriosis: a 7-year follow-up on the requirement for further surgery",
+      "meta": "Obstetrics & Gynecology, 2008",
+      "url": "https://doi.org/10.1097/AOG.0b013e3181893fb71"
+    },
+    {
+      "id": "Wurn_MedscapeGenMed_2004",
+      "label": "Wurn et al. (2004)",
+      "org": "Wurn BF, et al.",
+      "title": "Treating female infertility and improving IVF pregnancy rates with a manual physical therapy technique",
+      "meta": "Medscape General Medicine, 2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15722976/"
+    },
+    {
+      "id": "Moradi_IJCP_2014",
+      "label": "Moradi et al. (2014)",
+      "org": "Moradi M, et al.",
+      "title": "Impact of endometriosis on women's lives: a qualitative study",
+      "meta": "International Journal of Clinical Practice, 2014",
+      "url": "https://doi.org/10.1186/1472-6874-14-123"
+    },
+    {
+      "id": "Williams_Cochrane_2012",
+      "label": "Williams et al. (2012)",
+      "org": "Williams AC, Eccleston C, Morley S",
+      "title": "Psychological therapies for the management of chronic pain",
+      "meta": "Cochrane Database of Systematic Reviews, 2012",
+      "url": "https://doi.org/10.1002/14651858.CD007407.pub3"
+    },
+    {
+      "id": "RubiKlein_JOGR_2010",
+      "label": "Rubi-Klein et al. (2010)",
+      "org": "Rubi-Klein K, et al.",
+      "title": "Is acupuncture in addition to conventional medicine effective as pain treatment for endometriosis?",
+      "meta": "Journal of Obstetrics and Gynaecology Research, 2010",
+      "url": "https://doi.org/10.1111/j.1447-0756.2009.01199.x"
+    },
+    {
+      "id": "Missmer_HumReprod_2010",
+      "label": "Missmer et al. (2010)",
+      "org": "Missmer SA, et al.",
+      "title": "A prospective study of dietary fat consumption and endometriosis risk",
+      "meta": "Human Reproduction, 2010",
+      "url": "https://doi.org/10.1093/humrep/dep469"
+    },
+    {
+      "id": "Parazzini_HumReprod_2013",
+      "label": "Parazzini et al. (2013)",
+      "org": "Parazzini F, et al.",
+      "title": "Diet and endometriosis risk: a literature review",
+      "meta": "Reproductive BioMedicine Online / Human Reproduction, 2013",
+      "url": "https://doi.org/10.1016/j.rbmo.2012.11.021"
+    },
+    {
+      "id": "Harris_AJE_2013",
+      "label": "Harris et al. (2013)",
+      "org": "Harris HR, et al.",
+      "title": "Physical activity and risk of endometriosis",
+      "meta": "American Journal of Epidemiology, 2013",
+      "url": "https://doi.org/10.1093/aje/kws247"
+    },
+    {
+      "id": "Marjoribanks_Cochrane_2015",
+      "label": "Marjoribanks et al. (2015)",
+      "org": "Marjoribanks J, Ayeleke RO, Farquhar C, Proctor M",
+      "title": "Nonsteroidal anti-inflammatory drugs for dysmenorrhoea",
+      "meta": "Cochrane Database of Systematic Reviews, 2015",
+      "url": "https://doi.org/10.1002/14651858.CD001751.pub3"
+    },
+    {
+      "id": "Guerriero_UltrasoundOG_2016",
+      "label": "Guerriero et al. (2016)",
+      "org": "Guerriero S, et al.",
+      "title": "Systematic approach to sonographic evaluation of the pelvis in women with suspected endometriosis",
+      "meta": "Ultrasound in Obstetrics & Gynecology, 2016; 48(3):318-332",
+      "url": "https://doi.org/10.1002/uog.15955"
+    },
+    {
+      "id": "Ballard_BJOG_2006",
+      "label": "Ballard et al. (2006)",
+      "org": "Ballard K, Lowton K, Wright J",
+      "title": "What's the delay? A qualitative study of women's experiences of reaching a diagnosis of endometriosis",
+      "meta": "BJOG, 2006; 113(11):1287-93",
+      "url": "https://doi.org/10.1111/j.1471-0528.2006.01126.x"
+    },
+    {
+      "id": "Rahmioglu_NatGenet_2023",
+      "label": "Rahmioglu et al. (2023)",
+      "org": "Rahmioglu N, et al.",
+      "title": "Genetic determinants of endometriosis and their effects on the disease spectrum",
+      "meta": "Nature Genetics, 2023; 55:1475-1489",
+      "url": "https://doi.org/10.1038/s41588-023-01490-5"
+    }
+  ]
+}

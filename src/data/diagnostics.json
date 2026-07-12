@@ -1,0 +1,108 @@
+{
+  "pathway": [
+    { "de": "Symptome", "en": "Symptoms" },
+    { "de": "Hausarzt/Gynäkologin", "en": "GP/Gynecologist" },
+    { "de": "Anamnese", "en": "Medical History" },
+    { "de": "Körperliche Untersuchung", "en": "Physical Exam" },
+    { "de": "Bildgebung (Ultraschall/MRT)", "en": "Imaging (Ultrasound/MRI)" },
+    { "de": "[Ggf.] Laparoskopie", "en": "[If needed] Laparoscopy" },
+    { "de": "Diagnose", "en": "Diagnosis" }
+  ],
+  "methods": [
+    {
+      "id": "anamnesis",
+      "icon": "ClipboardList",
+      "name": { "de": "Anamnese & Untersuchung", "en": "Medical History & Examination" },
+      "points": {
+        "de": [
+          "Was fragt der Arzt? Symptomdauer, -intensität, Zyklus, Familienanamnese",
+          "Was wird untersucht? Tastuntersuchung des Beckens",
+          "Tipp: Schreib deine Symptome vorher auf"
+        ],
+        "en": [
+          "What does the doctor ask? Symptom duration, intensity, cycle, family history",
+          "What is examined? Pelvic palpation exam",
+          "Tip: Write down your symptoms beforehand"
+        ]
+      },
+      "costNote": { "de": "Kassenleistung", "en": "Covered by public insurance" },
+      "sources": ["DGGG_S2k_2020"]
+    },
+    {
+      "id": "ultrasound",
+      "icon": "Waves",
+      "name": { "de": "Transvaginaler Ultraschall", "en": "Transvaginal Ultrasound" },
+      "points": {
+        "de": [
+          "Was sieht man? Endometriome, tiefe Infiltration",
+          "Was sieht man NICHT? Oberflächliche Herde",
+          "Sensitivität/Spezifität für Endometriome: ~90%"
+        ],
+        "en": [
+          "What can be seen? Endometriomas, deep infiltration",
+          "What can NOT be seen? Superficial lesions",
+          "Sensitivity/specificity for endometriomas: ~90%"
+        ]
+      },
+      "costNote": { "de": "Kassenleistung", "en": "Covered by public insurance" },
+      "sources": ["ESHRE_2022", "Guerriero_UltrasoundOG_2016"]
+    },
+    {
+      "id": "mri",
+      "icon": "ScanSearch",
+      "name": { "de": "MRT (Magnetresonanztomografie)", "en": "MRI (Magnetic Resonance Imaging)" },
+      "points": {
+        "de": [
+          "Wann wird es eingesetzt? Bei unklarem Ultraschallbefund oder tiefer Infiltration",
+          "Vorteile gegenüber Ultraschall: Bessere Weichteil-Darstellung"
+        ],
+        "en": [
+          "When is it used? For unclear ultrasound findings or deep infiltration",
+          "Advantages over ultrasound: better soft-tissue visualization"
+        ]
+      },
+      "costNote": { "de": "€300–600, häufig GKV bei Indikation", "en": "€300–600, often covered by public insurance when indicated" },
+      "sources": ["ESHRE_2022"]
+    },
+    {
+      "id": "laparoscopy",
+      "icon": "Stethoscope",
+      "name": { "de": "Laparoskopie (diagnostisch/operativ)", "en": "Laparoscopy (diagnostic/operative)" },
+      "points": {
+        "de": [
+          "Was ist das? Minimalinvasiver Eingriff über kleine Bauchschnitte",
+          "Warum Gold-Standard? Einzige Methode zur definitiven Diagnosesicherung",
+          "Risiken klar benannt: übliche OP-Risiken, selten Organverletzung"
+        ],
+        "en": [
+          "What is it? Minimally invasive procedure through small abdominal incisions",
+          "Why the gold standard? The only method for definitive diagnosis",
+          "Risks clearly stated: standard surgical risks, rarely organ injury"
+        ]
+      },
+      "costNote": { "de": "GKV-Leistung bei Indikation", "en": "Covered by public insurance when indicated" },
+      "recoveryNote": { "de": "Genesungszeit: 1–4 Wochen", "en": "Recovery time: 1–4 weeks" },
+      "sources": ["ASRM_2022", "DGGG_S2k_2020"]
+    }
+  ],
+  "checklist": {
+    "before": [
+      { "de": "Symptome notiert (seit wann, wie stark, wann schlimmer?)", "en": "Symptoms noted (since when, how severe, when worse?)" },
+      { "de": "Menstruationskalender mitgebracht (App-Export, etc.)", "en": "Menstrual calendar brought (app export, etc.)" },
+      { "de": "Bisherige Medikamente & Behandlungen notiert", "en": "Previous medications & treatments noted" },
+      { "de": "Familienanamnese (Mutter/Schwester mit Endometriose?)", "en": "Family history (mother/sister with endometriosis?)" },
+      { "de": "Fragen aufgeschrieben", "en": "Questions written down" }
+    ],
+    "during": [
+      { "de": "\"Ich habe starke Schmerzen, die meinen Alltag beeinflussen\"", "en": "\"I have severe pain that affects my daily life\"" },
+      { "de": "\"Ich möchte ausschließen, dass es Endometriose ist\"", "en": "\"I want to rule out endometriosis\"" },
+      { "de": "\"Welche Diagnostik empfehlen Sie?\"", "en": "\"What diagnostics do you recommend?\"" },
+      { "de": "\"Was sind die nächsten Schritte?\"", "en": "\"What are the next steps?\"" }
+    ],
+    "after": [
+      { "de": "Befunde notiert", "en": "Findings noted" },
+      { "de": "Nächsten Termin vereinbart", "en": "Next appointment scheduled" },
+      { "de": "Ggf. zweite Meinung eingeholt", "en": "Second opinion sought if applicable" }
+    ]
+  }
+}

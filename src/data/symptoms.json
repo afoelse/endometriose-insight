@@ -1,0 +1,217 @@
+{
+  "symptomCards": [
+    {
+      "id": "dysmenorrhea",
+      "frequency": "veryCommon",
+      "name": { "de": "Starke Menstruationsschmerzen (Dysmenorrhoe)", "en": "Severe Menstrual Pain (Dysmenorrhea)" },
+      "detail": {
+        "de": "Krampfartige Schmerzen im Unterbauch, die vor oder während der Periode auftreten und den Alltag beeinträchtigen können.",
+        "en": "Cramp-like pain in the lower abdomen occurring before or during the period, which can interfere with daily life."
+      }
+    },
+    {
+      "id": "dyspareunia",
+      "frequency": "veryCommon",
+      "name": { "de": "Schmerzen beim Geschlechtsverkehr (Dyspareunie)", "en": "Pain During Intercourse (Dyspareunia)" },
+      "detail": {
+        "de": "Tiefe Schmerzen während oder nach dem Geschlechtsverkehr, oft durch verwachsene oder betroffene Gewebestrukturen.",
+        "en": "Deep pain during or after intercourse, often caused by affected or adhered tissue structures."
+      }
+    },
+    {
+      "id": "bowelBladder",
+      "frequency": "common",
+      "name": { "de": "Schmerzen beim Stuhlgang/Wasserlassen", "en": "Pain During Bowel Movements/Urination" },
+      "detail": {
+        "de": "Kann auf Endometriose-Herde im Bereich von Darm oder Blase hindeuten, besonders während der Periode.",
+        "en": "May indicate endometriosis lesions near the bowel or bladder, especially during menstruation."
+      }
+    },
+    {
+      "id": "chronicPelvicPain",
+      "frequency": "common",
+      "name": { "de": "Chronische Beckenschmerzen", "en": "Chronic Pelvic Pain" },
+      "detail": {
+        "de": "Anhaltende Schmerzen im Beckenbereich, die auch außerhalb der Periode auftreten können.",
+        "en": "Persistent pain in the pelvic area that can also occur outside of menstruation."
+      }
+    },
+    {
+      "id": "heavyBleeding",
+      "frequency": "common",
+      "name": { "de": "Starke Blutungen / Zwischenblutungen", "en": "Heavy Bleeding / Spotting" },
+      "detail": {
+        "de": "Ungewöhnlich starke oder lange Blutungen, teils mit Blutungen außerhalb des regulären Zyklus.",
+        "en": "Unusually heavy or prolonged bleeding, sometimes with spotting outside the regular cycle."
+      }
+    },
+    {
+      "id": "fatigue",
+      "frequency": "occasional",
+      "name": { "de": "Erschöpfung & Müdigkeit", "en": "Exhaustion & Fatigue" },
+      "detail": {
+        "de": "Chronische Müdigkeit, die unabhängig von Schlafqualität auftreten kann — oft durch Entzündung und Schmerz.",
+        "en": "Chronic fatigue that can occur independently of sleep quality — often related to inflammation and pain."
+      }
+    },
+    {
+      "id": "gi",
+      "frequency": "occasional",
+      "name": { "de": "Übelkeit & Magen-Darm-Beschwerden", "en": "Nausea & Gastrointestinal Issues" },
+      "detail": {
+        "de": "Blähungen, Übelkeit oder Durchfall/Verstopfung, besonders zyklusabhängig verstärkt.",
+        "en": "Bloating, nausea, or diarrhea/constipation, often intensifying with the menstrual cycle."
+      }
+    },
+    {
+      "id": "fertility",
+      "frequency": "possible",
+      "name": { "de": "Unerfüllter Kinderwunsch / eingeschränkte Fruchtbarkeit", "en": "Unfulfilled Desire to Conceive / Reduced Fertility" },
+      "detail": {
+        "de": "Endometriose kann die Fruchtbarkeit beeinträchtigen — bedeutet aber nicht automatisch Unfruchtbarkeit.",
+        "en": "Endometriosis can affect fertility — but does not automatically mean infertility."
+      }
+    }
+  ],
+  "stages": [
+    { "stage": "I", "label": { "de": "Minimal", "en": "Minimal" }, "points": "1–5" },
+    { "stage": "II", "label": { "de": "Leicht", "en": "Mild" }, "points": "6–15" },
+    { "stage": "III", "label": { "de": "Mäßig", "en": "Moderate" }, "points": "16–40" },
+    { "stage": "IV", "label": { "de": "Schwer", "en": "Severe" }, "points": ">40" }
+  ],
+  "myths": [
+    {
+      "myth": { "de": "Starke Regelschmerzen sind normal.", "en": "Severe period pain is normal." },
+      "fact": {
+        "de": "Starke Schmerzen, die den Alltag beeinträchtigen, sind NICHT normal und sollten abgeklärt werden.",
+        "en": "Severe pain that interferes with daily life is NOT normal and should be evaluated."
+      },
+      "sources": ["DGGG_S2k_2020"]
+    },
+    {
+      "myth": { "de": "Endometriose macht immer unfruchtbar.", "en": "Endometriosis always causes infertility." },
+      "fact": {
+        "de": "30–50% der Betroffenen haben Fertilitätsprobleme, aber viele werden schwanger — mit oder ohne Behandlung.",
+        "en": "30–50% of those affected have fertility issues, but many become pregnant — with or without treatment."
+      },
+      "sources": ["ASRM_2022"]
+    },
+    {
+      "myth": { "de": "Eine Schwangerschaft heilt Endometriose.", "en": "Pregnancy cures endometriosis." },
+      "fact": {
+        "de": "Schwangerschaft kann Symptome vorübergehend lindern, heilt die Erkrankung aber nicht.",
+        "en": "Pregnancy can temporarily relieve symptoms, but it does not cure the disease."
+      },
+      "sources": ["ESHRE_2022"]
+    },
+    {
+      "myth": { "de": "Endometriose ist psychosomatisch.", "en": "Endometriosis is psychosomatic." },
+      "fact": {
+        "de": "Endometriose ist eine gut dokumentierte, inflammatorische, östrogenabhängige Erkrankung.",
+        "en": "Endometriosis is a well-documented, inflammatory, estrogen-dependent disease."
+      },
+      "sources": ["Zondervan_NEJM_2020"]
+    },
+    {
+      "myth": { "de": "Nach der Menopause ist Endometriose vorbei.", "en": "Endometriosis ends after menopause." },
+      "fact": {
+        "de": "Symptome können in der Menopause persistieren, besonders bei Hormontherapie.",
+        "en": "Symptoms can persist through menopause, especially with hormone therapy."
+      },
+      "sources": ["NICE_NG73_2024"]
+    }
+  ],
+  "checkerQuestions": [
+    {
+      "id": "q1",
+      "type": "scale",
+      "text": { "de": "Wie stark sind deine Regelschmerzen?", "en": "How severe is your menstrual pain?" },
+      "min": 1, "max": 10,
+      "threshold": 6
+    },
+    {
+      "id": "q2",
+      "type": "yesno",
+      "text": { "de": "Schmerzen auch außerhalb der Periode?", "en": "Pain also outside of your period?" }
+    },
+    {
+      "id": "q3",
+      "type": "yesnodecline",
+      "text": { "de": "Schmerzen beim Geschlechtsverkehr?", "en": "Pain during intercourse?" }
+    },
+    {
+      "id": "q4",
+      "type": "yesno",
+      "text": { "de": "Schmerzen beim Stuhlgang oder Wasserlassen?", "en": "Pain during bowel movements or urination?" }
+    },
+    {
+      "id": "q5",
+      "type": "yesno",
+      "text": { "de": "Ungewöhnlich starke Blutungen?", "en": "Unusually heavy bleeding?" }
+    },
+    {
+      "id": "q6",
+      "type": "yesno",
+      "text": { "de": "Häufige starke Erschöpfung?", "en": "Frequent severe exhaustion?" }
+    },
+    {
+      "id": "q7",
+      "type": "yesnonotyet",
+      "text": { "de": "Probleme mit dem Kinderwunsch?", "en": "Problems with fertility/trying to conceive?" }
+    },
+    {
+      "id": "q8",
+      "type": "yesnounsure",
+      "text": { "de": "Diagnose bisher bei dir in der Familie?", "en": "Has anyone in your family been diagnosed?" }
+    }
+  ],
+  "decisionTree": {
+    "start": "q1",
+    "nodes": {
+      "q1": {
+        "text": { "de": "Wie stark sind deine Symptome?", "en": "How severe are your symptoms?" },
+        "options": [
+          { "label": { "de": "Leicht", "en": "Mild" }, "next": "result-lifestyle" },
+          { "label": { "de": "Mäßig", "en": "Moderate" }, "next": "q2" },
+          { "label": { "de": "Stark", "en": "Severe" }, "next": "q3" }
+        ]
+      },
+      "q2": {
+        "text": { "de": "Hast du aktuell Kinderwunsch?", "en": "Do you currently want to conceive?" },
+        "options": [
+          { "label": { "de": "Ja", "en": "Yes" }, "next": "result-fertility" },
+          { "label": { "de": "Nein", "en": "No" }, "next": "result-hormonal" }
+        ]
+      },
+      "q3": {
+        "text": { "de": "Hast du schon hormonelle Therapie versucht?", "en": "Have you already tried hormonal therapy?" },
+        "options": [
+          { "label": { "de": "Nein", "en": "No" }, "next": "result-hormonal-strong" },
+          { "label": { "de": "Ja, ohne Erfolg", "en": "Yes, without success" }, "next": "result-surgical" }
+        ]
+      }
+    },
+    "results": {
+      "result-lifestyle": {
+        "treatments": ["lifestyle", "nsaids"],
+        "text": { "de": "Bei leichten Symptomen können Lifestyle-Anpassungen und NSAIDs eine gute erste Anlaufstelle sein.", "en": "For mild symptoms, lifestyle adjustments and NSAIDs can be a good first step." }
+      },
+      "result-fertility": {
+        "treatments": ["excision", "cbt"],
+        "text": { "de": "Bei Kinderwunsch ist eine fertilitätserhaltende Abklärung wichtig — sprich mit einer Kinderwunsch-erfahrenen Gynäkologin.", "en": "With a desire to conceive, fertility-preserving evaluation is important — talk to a gynecologist experienced in fertility care." }
+      },
+      "result-hormonal": {
+        "treatments": ["dienogest", "hormonal-iud", "combined-pill"],
+        "text": { "de": "Ohne aktuellen Kinderwunsch bieten sich hormonelle Optionen als wirksame Therapie an.", "en": "Without a current desire to conceive, hormonal options offer effective therapy." }
+      },
+      "result-hormonal-strong": {
+        "treatments": ["dienogest", "gnrh-agonists"],
+        "text": { "de": "Bei starken Symptomen ohne bisherige hormonelle Therapie wird eine hormonelle Behandlung empfohlen.", "en": "For severe symptoms without prior hormonal therapy, hormonal treatment is recommended." }
+      },
+      "result-surgical": {
+        "treatments": ["excision", "tie-surgery"],
+        "text": { "de": "Bei erfolgloser hormoneller Therapie sollte eine chirurgische Option besprochen werden.", "en": "If hormonal therapy has failed, a surgical option should be discussed." }
+      }
+    }
+  }
+}

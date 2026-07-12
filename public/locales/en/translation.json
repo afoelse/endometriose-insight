@@ -1,0 +1,253 @@
+{
+  "site": {
+    "title": "Endometriosis Insight",
+    "tagline": "Understand endometriosis. Make informed decisions."
+  },
+  "nav": {
+    "home": "Home",
+    "whatIs": "What is Endo?",
+    "diagnostics": "Diagnostics",
+    "treatments": "Treatments",
+    "costCalc": "Cost Calculator",
+    "tools": "Tools",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "tagline": "Endometriosis Insight | As of: July 2026",
+    "quickLinks": "Quick Links",
+    "resources": "Resources",
+    "legal": "Legal",
+    "impressum": "Legal Notice",
+    "privacy": "Privacy Policy",
+    "sourcesMethodology": "Sources & Methodology",
+    "medicalNotice": "MEDICAL NOTICE: This website does not replace medical advice. All information is based on current medical guidelines (as of July 2026).",
+    "copyright": "© 2026 Endometriosis Insight — All content under CC BY-NC 4.0",
+    "assocLink": "Endometriose-Vereinigung e.V.",
+    "dgggLink": "DGGG Guidelines",
+    "eshreLink": "ESHRE Guidelines"
+  },
+  "disclaimer": {
+    "title": "Important Notice",
+    "text": "This website provides evidence-based information but does not replace medical advice. All content is based on current medical guidelines (as of July 2026). Please always discuss medical decisions with your doctor.",
+    "medicalTitle": "MEDICAL NOTICE",
+    "medicalText": "This website provides general information about endometriosis and does not replace individual medical advice, diagnosis, or treatment. All content is based on recognized medical guidelines (as of July 2026). For medical decisions, please consult a gynecology specialist."
+  },
+  "source": {
+    "label": "Sources",
+    "allSources": "All sources on this page"
+  },
+  "hero": {
+    "title": "Understand Endometriosis.\nMake Informed Decisions.",
+    "subtitle": "Up to 10% of people with a uterus are affected. Diagnosis takes an average of 7–10 years. That needs to change.",
+    "cta": {
+      "symptoms": "Start Symptom Checker",
+      "treatments": "Compare Treatments"
+    },
+    "statsSource": "Sources: WHO (2023), ESHRE Guideline (2022)"
+  },
+  "home": {
+    "quickAccess": {
+      "title": "Quick Access",
+      "symptomChecker": { "title": "Symptom Checker", "desc": "Find out if your symptoms match" },
+      "whatIs": { "title": "What is Endometriosis?", "desc": "Simply explained, no medical degree required" },
+      "treatments": { "title": "Treatments", "desc": "Compare all options" },
+      "costCalc": { "title": "Cost Calculator", "desc": "What does each treatment really cost?" }
+    },
+    "notAlone": {
+      "title": "You Are Not Alone",
+      "stat1": "190 million people affected worldwide",
+      "stat1Source": "WHO (2023)",
+      "stat2": "Avg. 7 years to diagnosis",
+      "stat2Source": "ESHRE (2022)",
+      "stat3": "Most common cause of chronic pelvic pain",
+      "stat3Source": "DGGG S2k (2020)"
+    }
+  },
+  "whatIs": {
+    "pageTitle": "What is Endometriosis?",
+    "definition": {
+      "title": "What are endometrial cells?",
+      "text1": "The uterine lining (endometrium) normally lines the inside of the uterus and builds up and sheds with each menstrual cycle.",
+      "text2": "In endometriosis, similar tissue grows outside the uterus — e.g. on the ovaries, fallopian tubes, peritoneum, or more rarely the bowel or bladder.",
+      "text3": "This tissue responds to the cycle's hormones but cannot shed like the normal uterine lining — causing inflammation, scarring, and pain."
+    },
+    "epidemiology": {
+      "title": "Facts at a Glance",
+      "fact1": "~10% of people with a uterus affected",
+      "fact2": "~190 million worldwide",
+      "fact3": "Commonly occurs between ages 15–49",
+      "fact4": "Avg. 7–10 years diagnostic delay",
+      "fact5": "Most common cause of chronic pelvic pain"
+    },
+    "symptoms": {
+      "title": "Symptoms",
+      "legend": "very common · common · occasional · possible",
+      "note": "These symptoms can also have other causes. A single symptom alone does not mean endometriosis. Talk to your doctor."
+    },
+    "stages": {
+      "title": "Stages of Endometriosis",
+      "subtitle": "rAFS/ASRM Classification",
+      "colStage": "Stage",
+      "colLabel": "Label",
+      "colPoints": "Points",
+      "note": "Stage ≠ pain intensity. A low stage can still cause severe pain."
+    },
+    "myths": {
+      "title": "Myths vs. Facts"
+    }
+  },
+  "diagnostics": {
+    "pageTitle": "Diagnostics",
+    "pathwayTitle": "The Diagnostic Journey",
+    "methodsTitle": "Diagnostic Methods",
+    "checklistTitle": "Tips for the Doctor's Appointment",
+    "checklistBefore": "BEFORE the appointment",
+    "checklistDuring": "DURING the appointment",
+    "checklistAfter": "AFTER the appointment",
+    "costLabel": "Cost",
+    "recoveryLabel": "Recovery time"
+  },
+  "treatments": {
+    "pageTitle": "Treatment Options",
+    "categories": {
+      "all": "Compare All",
+      "conservative": "Conservative",
+      "hormonal": "Hormonal",
+      "surgical": "Surgical",
+      "complementary": "Complementary"
+    },
+    "howItWorks": "How does it work?",
+    "efficacy": "Success rate",
+    "onset": "Effect after",
+    "costs": "Costs",
+    "sideEffects": "Side effects",
+    "suitedFor": "Is this for me?",
+    "sources": "Sources",
+    "weeks": "weeks",
+    "evidence": "Evidence"
+  },
+  "costs": {
+    "gkv": "GKV",
+    "gkvFull": "Statutory Health Insurance",
+    "private": "Private Insurance (PKV)",
+    "privateFull": "Private Health Insurance",
+    "selfPay": "Self-pay",
+    "annual": "per year",
+    "covered": "Covered by public insurance?",
+    "yes": "Yes",
+    "no": "No",
+    "partial": "Partial",
+    "individual": "Case-by-case"
+  },
+  "calculator": {
+    "pageTitle": "Cost Calculator",
+    "step1": "Select treatment(s)",
+    "step2": "Insurance type",
+    "step3": "Diagnostic status",
+    "step4": "Treatment period",
+    "insurance": {
+      "gkv": "Statutory Health Insurance (GKV)",
+      "private": "Private Health Insurance (PKV)",
+      "none": "Uninsured / Self-pay"
+    },
+    "diagnosisStatus": {
+      "confirmed": "Already confirmed via laparoscopy",
+      "clinical": "Clinically diagnosed (ultrasound/MRI)",
+      "suspected": "Still suspected"
+    },
+    "duration": {
+      "3": "3 months",
+      "6": "6 months",
+      "12": "12 months"
+    },
+    "resultsTitle": "Cost Breakdown",
+    "compareTitle": "Comparison Table",
+    "total": "Total",
+    "sortHint": "Click header to sort",
+    "exportPdf": "Export as PDF",
+    "noSelection": "Please select at least one treatment.",
+    "colTreatment": "Treatment",
+    "colGkv": "GKV Cost/Year",
+    "colSelf": "Self-pay Cost/Year",
+    "colEfficacy": "Success Rate",
+    "colOnset": "Time to Effect",
+    "colInvasive": "Invasiveness",
+    "colRecurrence": "Recurrence Rate",
+    "colCovered": "GKV covered?",
+    "invasive": { "low": "Low", "medium": "Medium", "high": "High" },
+    "disclaimerTitle": "Notes on Cost Estimates",
+    "disclaimer1": "All amounts are estimates (Germany average, as of July 2026)",
+    "disclaimer2": "GKV costs may vary depending on insurer and individual maximum",
+    "disclaimer3": "Co-pay exemption possible (check §62 SGB V) [Germany-specific]",
+    "disclaimer4": "For current costs, contact your health insurer",
+    "disclaimer5": "Self-pay prices can vary significantly by region and provider"
+  },
+  "tools": {
+    "pageTitle": "Tools & Resources",
+    "symptomChecker": {
+      "title": "Symptom Checker",
+      "start": "Start Symptom Checker",
+      "next": "Next",
+      "back": "Back",
+      "yes": "Yes",
+      "no": "No",
+      "declineToSay": "Prefer not to say",
+      "notYet": "Not tried yet",
+      "unsure": "Unsure",
+      "warning": "This checker does NOT provide a diagnosis. It is meant to raise awareness and make it easier to start a conversation with your doctor.",
+      "resultLow": "Only a few indicators, but it could still be present.",
+      "resultMid": "Several typical symptoms — seeing a doctor is recommended.",
+      "resultHigh": "Many typical symptoms — see a specialist soon.",
+      "restart": "Start Over",
+      "source": "Source: Symptom catalog per DGGG S2k (2020)"
+    },
+    "decisionTree": {
+      "title": "Decision Tree",
+      "subtitle": "Which treatment fits me?",
+      "restart": "Start Over",
+      "recommendationTitle": "Recommended Treatments",
+      "discussHint": "Please discuss this recommendation with your doctor.",
+      "viewDetails": "View details"
+    },
+    "diary": {
+      "title": "Symptom Diary",
+      "painLevel": "Pain level",
+      "symptoms": "Symptoms",
+      "medication": "Medications/Treatments",
+      "notes": "Notes",
+      "bleeding": "Bleeding intensity",
+      "save": "Save entry",
+      "exportPdf": "Export as PDF",
+      "privacyNote": "Your data NEVER leaves your device",
+      "privacyDetail": "100% LocalStorage — no server, no backend, no tracking.",
+      "chartTitle": "Pain Over Time",
+      "noEntries": "No entries yet for this month.",
+      "today": "Today"
+    },
+    "checklist": {
+      "title": "Doctor's Appointment Checklist",
+      "todayFocus": "What I want to discuss today:",
+      "afterNotes": "What the doctor said:",
+      "nextAppointment": "Next appointment",
+      "exportPdf": "Export as PDF",
+      "reset": "Reset"
+    },
+    "resources": {
+      "title": "Resources & Help",
+      "german": "German Resources",
+      "international": "International Resources",
+      "communities": "Online Communities (Germany)"
+    }
+  },
+  "faq": {
+    "pageTitle": "FAQ",
+    "searchPlaceholder": "Search questions...",
+    "noResults": "No questions found."
+  },
+  "common": {
+    "readMore": "Learn more",
+    "close": "Close",
+    "loading": "Loading...",
+    "learnMore": "Learn more"
+  }
+}

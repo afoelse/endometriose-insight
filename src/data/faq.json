@@ -1,0 +1,108 @@
+{
+  "faqs": [
+    {
+      "id": "curable",
+      "question": { "de": "Ist Endometriose heilbar?", "en": "Is endometriosis curable?" },
+      "short": {
+        "de": "Nicht vollständig heilbar, aber sehr gut behandelbar.",
+        "en": "Not fully curable, but very treatable."
+      },
+      "detail": {
+        "de": "Endometriose ist eine chronische Erkrankung. Ziel der Behandlung ist Symptomkontrolle, Verbesserung der Lebensqualität und ggf. Fertilitätserhalt. Viele Menschen führen nach Diagnose und Therapie ein weitgehend beschwerdefreies Leben. Rezidive nach Behandlung sind möglich.",
+        "en": "Endometriosis is a chronic disease. The goal of treatment is symptom control, improved quality of life, and, where relevant, fertility preservation. Many people live largely symptom-free after diagnosis and treatment. Recurrence after treatment is possible."
+      },
+      "sources": ["DGGG_S2k_2020", "ESHRE_2022"]
+    },
+    {
+      "id": "pregnancy",
+      "question": { "de": "Kann ich mit Endometriose schwanger werden?", "en": "Can I get pregnant with endometriosis?" },
+      "short": {
+        "de": "Häufig ja — aber das Risiko für Fruchtbarkeitsprobleme ist erhöht.",
+        "en": "Often yes — but the risk of fertility issues is increased."
+      },
+      "detail": {
+        "de": "Ca. 30–50% der Betroffenen haben Einschränkungen der Fruchtbarkeit. Allerdings werden viele spontan schwanger oder mit Unterstützung (IVF, Laparoskopie). Endometriose bedeutet NICHT automatisch Unfruchtbarkeit.",
+        "en": "About 30–50% of those affected experience fertility limitations. However, many become pregnant spontaneously or with support (IVF, laparoscopy). Endometriosis does NOT automatically mean infertility."
+      },
+      "sources": ["ASRM_2022", "Zondervan_NEJM_2020"]
+    },
+    {
+      "id": "pregnancyHelps",
+      "question": { "de": "Hilft eine Schwangerschaft gegen Endometriose?", "en": "Does pregnancy help against endometriosis?" },
+      "short": {
+        "de": "Nein — es ist ein weit verbreiteter Mythos.",
+        "en": "No — this is a widespread myth."
+      },
+      "detail": {
+        "de": "Schwangerschaft kann Symptome vorübergehend lindern (Amenorrhoe, Hormonveränderungen). Sie heilt Endometriose jedoch nicht. Nach der Schwangerschaft kehren Symptome meist zurück.",
+        "en": "Pregnancy can temporarily relieve symptoms (amenorrhea, hormonal changes). However, it does not cure endometriosis. Symptoms usually return after pregnancy."
+      },
+      "sources": ["ESHRE_2022"]
+    },
+    {
+      "id": "diagnosisTime",
+      "question": { "de": "Wie lange dauert es bis zur Diagnose?", "en": "How long does it take to get diagnosed?" },
+      "short": {
+        "de": "Im Durchschnitt 7–10 Jahre — das ist inakzeptabel lang und soll sich ändern.",
+        "en": "On average 7–10 years — an unacceptably long time that needs to change."
+      },
+      "detail": {
+        "de": "Die Diagnoseverzögerung hat mehrere Ursachen: normalisierte Regelschmerzen, mangelndes Bewusstsein, und der Fakt, dass nur eine Laparoskopie die Diagnose sichert. Frühere Erkennung ist ein zentrales Ziel der Forschung.",
+        "en": "The diagnostic delay has several causes: normalized period pain, lack of awareness, and the fact that only laparoscopy can confirm the diagnosis. Earlier detection is a central research goal."
+      },
+      "sources": ["ESHRE_2022", "Ballard_BJOG_2006"]
+    },
+    {
+      "id": "surgeryRequired",
+      "question": { "de": "Muss ich operiert werden?", "en": "Do I have to have surgery?" },
+      "short": {
+        "de": "Nicht unbedingt — viele werden erfolgreich hormonell/konservativ behandelt.",
+        "en": "Not necessarily — many are successfully treated hormonally/conservatively."
+      },
+      "detail": {
+        "de": "Operation ist indiziert bei: Versagen der medikamentösen Therapie, Endometriomen >3cm, tiefer infiltrierender Endometriose mit Organbeteiligung oder Fertilitätswunsch. Entscheidung immer individuell.",
+        "en": "Surgery is indicated for: failure of medication therapy, endometriomas >3cm, deep infiltrating endometriosis with organ involvement, or desire to conceive. The decision is always individual."
+      },
+      "sources": ["ASRM_2022", "DGGG_S2k_2020"]
+    },
+    {
+      "id": "hereditary",
+      "question": { "de": "Ist Endometriose vererblich?", "en": "Is endometriosis hereditary?" },
+      "short": {
+        "de": "Es gibt eine genetische Komponente.",
+        "en": "There is a genetic component."
+      },
+      "detail": {
+        "de": "Das Risiko ist 5–7× erhöht bei erstgradigen Verwandten (Mutter, Schwester). Gene erklären ca. 50% der Varianz. Umweltfaktoren spielen ebenfalls eine Rolle.",
+        "en": "The risk is 5–7× higher in first-degree relatives (mother, sister). Genes explain approximately 50% of the variance. Environmental factors also play a role."
+      },
+      "sources": ["Rahmioglu_NatGenet_2023", "Zondervan_NEJM_2020"]
+    },
+    {
+      "id": "gkvCoverage",
+      "question": { "de": "Wird Endometriose durch die GKV behandelt?", "en": "Is endometriosis treatment covered by public insurance (GKV)?" },
+      "short": {
+        "de": "Ja, die meisten Behandlungen sind GKV-Leistungen.",
+        "en": "Yes, most treatments are covered by public insurance."
+      },
+      "detail": {
+        "de": "Ärztliche Konsultation, Diagnostik (Ultraschall, Laparoskopie, MRT bei Indikation), operative Therapie und hormonelle Medikamente (mit Zuzahlung) sind GKV-Leistungen. Details variieren je nach Kasse.",
+        "en": "Medical consultation, diagnostics (ultrasound, laparoscopy, MRI when indicated), surgical therapy, and hormonal medication (with co-pay) are covered by public insurance. Details vary by insurer. [Germany-specific]"
+      },
+      "sources": ["DGGG_S2k_2020"]
+    },
+    {
+      "id": "newTreatments",
+      "question": { "de": "Gibt es neue Behandlungsoptionen?", "en": "Are there new treatment options?" },
+      "short": {
+        "de": "Ja — GnRH-Antagonisten (oral) sind eine neuere Option.",
+        "en": "Yes — oral GnRH antagonists are a newer option."
+      },
+      "detail": {
+        "de": "Linzagolix (Yselty) wurde 2022 in der EU zugelassen. Weitere Forschungsgebiete: Anti-inflammatorische Therapien, Immunmodulatoren, biomarker-basierte Diagnostik. Aktiv verfolgen auf ClinicalTrials.gov.",
+        "en": "Linzagolix (Yselty) was approved in the EU in 2022. Other research areas: anti-inflammatory therapies, immunomodulators, biomarker-based diagnostics. Follow developments on ClinicalTrials.gov."
+      },
+      "sources": ["EMA_2022", "Taylor_NEJM_2017"]
+    }
+  ]
+}
