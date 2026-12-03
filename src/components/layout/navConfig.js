@@ -6,6 +6,7 @@ export const NAV_GROUPS = [
       { to: '/diagnostik', key: 'diagnostics' },
       { to: '/behandlungen', key: 'treatments' },
       { to: '/artikel', key: 'articles' },
+      { to: '/zahlen', key: 'facts' },
     ],
   },
   {

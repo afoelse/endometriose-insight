@@ -1,0 +1,134 @@
+{
+  "de": {
+    "eyebrow": "Endometriose in Zahlen",
+    "title": "Eine Volkskrankheit, die kaum jemand sieht",
+    "intro": "Scroll dich durch die wichtigsten Zahlen – jede Grafik basiert auf Leitlinien und Studien. Die Quellen findest du am Ende der Seite.",
+    "worldwide": "Menschen weltweit leben mit Endometriose",
+    "worldwideNote": "Das sind mehr als doppelt so viele, wie Deutschland Einwohner hat.",
+    "ratio": {
+      "eyebrow": "Verhältnis",
+      "title": "1 von 10",
+      "text": "Etwa jede zehnte Frau und jedes zehnte Mädchen im gebärfähigen Alter ist betroffen. In einer Schulklasse mit 30 Personen mit Gebärmutter wären das statistisch drei.",
+      "label": "Grafik: 10 von 100 Personen sind hervorgehoben"
+    },
+    "journey": {
+      "eyebrow": "Scroll-Story",
+      "title": "Die Diagnose-Odyssee",
+      "intro": "So lange dauert es in Deutschland und Österreich im Schnitt von den ersten Symptomen bis zur Diagnose. Scroll weiter, um die Zeit vergehen zu lassen.",
+      "years": "Jahre",
+      "illustrative": "Typischer Verlauf, vereinfacht dargestellt",
+      "steps": [
+        { "at": 0, "title": "Erste Symptome", "text": "Starke Regelschmerzen, oft schon in der Jugend." },
+        { "at": 0.15, "title": "„Das ist normal“", "text": "Schmerzen werden verharmlost – von anderen und von einem selbst." },
+        { "at": 0.35, "title": "Erste Arztbesuche", "text": "Schmerzmittel, Pille, Verdacht auf Reizdarm oder Blasenentzündung." },
+        { "at": 0.55, "title": "Fehltage & Zweifel", "text": "Schule, Ausbildung, Job und Beziehungen leiden." },
+        { "at": 0.75, "title": "Arztwechsel", "text": "Neue Untersuchungen, oft ohne klaren Befund." },
+        { "at": 0.95, "title": "Endlich: Diagnose", "text": "Meist erst im spezialisierten Zentrum." }
+      ]
+    },
+    "work": {
+      "eyebrow": "Alltag & Arbeit",
+      "title": "10,8 Stunden pro Woche",
+      "text": "So viel Arbeitszeit verlieren Betroffene laut einer internationalen Studie durchschnittlich – vor allem, weil sie trotz Schmerzen arbeiten und weniger leisten können. Das entspricht mehr als einem ganzen Arbeitstag.",
+      "days": ["Mo", "Di", "Mi", "Do", "Fr"],
+      "legendLost": "verlorene Stunden",
+      "legendWork": "Arbeitsstunden"
+    },
+    "cost": {
+      "eyebrow": "Kosten",
+      "title": "Rund 9.600 € pro Jahr",
+      "text": "So hoch sind die durchschnittlichen jährlichen Kosten pro betroffener Frau in einer europäischen Studie. Zwei Drittel davon entstehen nicht beim Arzt, sondern durch Produktivitätsverluste.",
+      "productivity": "Produktivitätsverlust",
+      "healthcare": "Gesundheitskosten",
+      "perYear": "pro Jahr"
+    },
+    "fertility": {
+      "eyebrow": "Kinderwunsch",
+      "title": "Fruchtbarkeit im Verhältnis",
+      "a": "der Betroffenen haben Probleme, schwanger zu werden",
+      "b": "der Frauen mit unerfülltem Kinderwunsch haben Endometriose",
+      "range": "Spannweite der Schätzungen",
+      "note": "Wichtig: Die Mehrheit der Betroffenen kann schwanger werden – mit oder ohne Behandlung."
+    },
+    "recurrence": {
+      "eyebrow": "Nach der Operation",
+      "title": "Endometriose kommt oft zurück",
+      "text": "Eine OP kann Beschwerden deutlich lindern, heilt aber nicht. Rückfälle sind häufig – deshalb wird oft eine anschließende Hormontherapie empfohlen.",
+      "y2": "nach 2 Jahren",
+      "y5": "nach 5 Jahren",
+      "label": "Rezidivrate nach operativer Behandlung"
+    },
+    "closing": {
+      "title": "Hinter jeder Zahl steht ein Mensch.",
+      "text": "Je früher Endometriose erkannt wird, desto besser lässt sie sich behandeln. Prüfe deine Symptome oder lies weiter.",
+      "cta1": "Symptom-Checker",
+      "cta2": "Artikel lesen"
+    }
+  },
+  "en": {
+    "eyebrow": "Endometriosis in numbers",
+    "title": "A widespread disease that hardly anyone sees",
+    "intro": "Scroll through the key figures – every graphic is based on guidelines and studies. Sources are listed at the end of the page.",
+    "worldwide": "people worldwide live with endometriosis",
+    "worldwideNote": "That is more than twice the population of Germany.",
+    "ratio": {
+      "eyebrow": "Ratio",
+      "title": "1 in 10",
+      "text": "Roughly one in ten women and girls of reproductive age is affected. In a school class with 30 people who have a uterus, that would statistically be three.",
+      "label": "Graphic: 10 out of 100 people are highlighted"
+    },
+    "journey": {
+      "eyebrow": "Scroll story",
+      "title": "The diagnostic odyssey",
+      "intro": "This is the average time from first symptoms to diagnosis in Germany and Austria. Keep scrolling to let the years pass.",
+      "years": "years",
+      "illustrative": "Typical course, simplified",
+      "steps": [
+        { "at": 0, "title": "First symptoms", "text": "Severe period pain, often starting in adolescence." },
+        { "at": 0.15, "title": "“That's normal”", "text": "Pain gets played down – by others and by yourself." },
+        { "at": 0.35, "title": "First doctor visits", "text": "Painkillers, the pill, suspected IBS or bladder infection." },
+        { "at": 0.55, "title": "Missed days & doubt", "text": "School, training, work and relationships suffer." },
+        { "at": 0.75, "title": "Changing doctors", "text": "New tests, often without clear findings." },
+        { "at": 0.95, "title": "Finally: diagnosis", "text": "Usually only at a specialised centre." }
+      ]
+    },
+    "work": {
+      "eyebrow": "Daily life & work",
+      "title": "10.8 hours per week",
+      "text": "That is how much working time people with endometriosis lose on average according to an international study – mostly because they work through pain and achieve less. That is more than a full working day.",
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "legendLost": "hours lost",
+      "legendWork": "working hours"
+    },
+    "cost": {
+      "eyebrow": "Costs",
+      "title": "About €9,600 per year",
+      "text": "That is the average annual cost per affected woman in a European study. Two thirds of it arise not at the doctor's, but from lost productivity.",
+      "productivity": "Productivity loss",
+      "healthcare": "Healthcare costs",
+      "perYear": "per year"
+    },
+    "fertility": {
+      "eyebrow": "Fertility",
+      "title": "Fertility in proportion",
+      "a": "of those affected have difficulty getting pregnant",
+      "b": "of women with infertility have endometriosis",
+      "range": "Range of estimates",
+      "note": "Important: most people with endometriosis can get pregnant – with or without treatment."
+    },
+    "recurrence": {
+      "eyebrow": "After surgery",
+      "title": "Endometriosis often comes back",
+      "text": "Surgery can relieve symptoms substantially, but it does not cure. Recurrence is common – which is why follow-up hormone therapy is often recommended.",
+      "y2": "after 2 years",
+      "y5": "after 5 years",
+      "label": "Recurrence rate after surgical treatment"
+    },
+    "closing": {
+      "title": "Behind every number is a person.",
+      "text": "The earlier endometriosis is recognised, the better it can be treated. Check your symptoms or keep reading.",
+      "cta1": "Symptom checker",
+      "cta2": "Read articles"
+    }
+  }
+}

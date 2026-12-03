@@ -1,0 +1,117 @@
+{
+  "intro": {
+    "de": "Schmerz ist subjektiv – deshalb beschreibt jede Stufe, was der Schmerz mit deinem Alltag macht. Wähle die Beschreibung, die am besten passt, nicht nur die Zahl.",
+    "en": "Pain is subjective – so each level describes what the pain does to your day. Choose the description that fits best, not just the number."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "max": 0,
+      "color": "#15803D",
+      "label": {
+        "de": "Kein Schmerz",
+        "en": "No pain"
+      },
+      "function": {
+        "de": "Du spürst nichts.",
+        "en": "You feel nothing."
+      },
+      "compare": {
+        "de": "",
+        "en": ""
+      },
+      "self": {
+        "de": "ich spüre nichts",
+        "en": "I feel nothing"
+      }
+    },
+    {
+      "min": 1,
+      "max": 3,
+      "color": "#65A30D",
+      "label": {
+        "de": "Leicht",
+        "en": "Mild"
+      },
+      "function": {
+        "de": "Spürbar, aber du kannst alles wie geplant machen. Du vergisst ihn zwischendurch.",
+        "en": "Noticeable, but you can do everything as planned. You forget about it at times."
+      },
+      "compare": {
+        "de": "Ähnlich wie leichter Muskelkater oder ein Ziehen.",
+        "en": "Similar to mild muscle soreness or a dull pull."
+      },
+      "self": {
+        "de": "spürbar, aber ich kann alles wie geplant machen",
+        "en": "noticeable, but I can do everything as planned"
+      }
+    },
+    {
+      "min": 4,
+      "max": 6,
+      "color": "#CA8A04",
+      "label": {
+        "de": "Mittel",
+        "en": "Moderate"
+      },
+      "function": {
+        "de": "Lenkt dich ständig ab. Konzentration fällt schwer, du schaffst den Tag nur mit Mühe oder Schmerzmitteln.",
+        "en": "Constantly distracting. Concentrating is hard; you get through the day only with effort or painkillers."
+      },
+      "compare": {
+        "de": "Ähnlich wie starke Kopfschmerzen oder heftige Zahnschmerzen.",
+        "en": "Similar to a bad headache or strong toothache."
+      },
+      "self": {
+        "de": "lenkt mich ständig ab, ich schaffe den Tag nur mit Mühe oder Schmerzmitteln",
+        "en": "constantly distracting, I only get through the day with effort or painkillers"
+      }
+    },
+    {
+      "min": 7,
+      "max": 8,
+      "color": "#EA580C",
+      "label": {
+        "de": "Stark",
+        "en": "Severe"
+      },
+      "function": {
+        "de": "Du kannst kaum an etwas anderes denken, musst Termine absagen und dich hinlegen. Schlaf ist gestört.",
+        "en": "You can barely think of anything else, have to cancel plans and lie down. Sleep is disrupted."
+      },
+      "compare": {
+        "de": "Viele beschreiben es wie Wehen, eine Nierenkolik oder einen gebrochenen Knochen.",
+        "en": "Many describe it like labour contractions, kidney stones or a broken bone."
+      },
+      "self": {
+        "de": "ich kann kaum an etwas anderes denken, muss Termine absagen und mich hinlegen",
+        "en": "I can barely think of anything else and have to cancel plans and lie down"
+      }
+    },
+    {
+      "min": 9,
+      "max": 10,
+      "color": "#B91C1C",
+      "label": {
+        "de": "Sehr stark / unerträglich",
+        "en": "Very severe / unbearable"
+      },
+      "function": {
+        "de": "Bewegen oder Sprechen ist kaum möglich, oft mit Übelkeit, Erbrechen oder Kreislaufproblemen. Manche müssen in die Notaufnahme.",
+        "en": "Moving or talking is barely possible, often with nausea, vomiting or fainting. Some need the emergency room."
+      },
+      "compare": {
+        "de": "Der schlimmste Schmerz, den du dir vorstellen kannst.",
+        "en": "The worst pain you can imagine."
+      },
+      "self": {
+        "de": "ich kann mich kaum bewegen oder sprechen, oft mit Übelkeit oder Kreislaufproblemen",
+        "en": "I can barely move or talk, often with nausea or fainting"
+      }
+    }
+  ],
+  "reference": {
+    "de": "Zur Einordnung: Übliche Regelschmerzen liegen meist im leichten bis mittleren Bereich und sprechen gut auf Schmerzmittel an. Schmerzen, die den Alltag einschränken oder trotz Schmerzmitteln bleiben, sollten laut Leitlinien abgeklärt werden.",
+    "en": "For reference: common period pain is usually mild to moderate and responds well to painkillers. According to guidelines, pain that limits daily life or persists despite painkillers should be investigated."
+  }
+}

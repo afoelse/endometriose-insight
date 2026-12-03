@@ -10,6 +10,9 @@ import Button from '../components/ui/Button.jsx';
 import Card from '../components/ui/Card.jsx';
 import ArticleCard from '../components/features/ArticleCard.jsx';
 import DisclaimerBox from '../components/features/DisclaimerBox.jsx';
+import Reveal from '../components/motion/Reveal.jsx';
+import CountUp from '../components/motion/CountUp.jsx';
+import { PersonGrid } from '../components/charts/AnimatedCharts.jsx';
 
 const QUICK = [
   { to: '/tools', icon: Search, key: 'symptomChecker', tone: 'bg-highlight text-ink' },
@@ -80,8 +83,9 @@ export default function Home() {
           </div>
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {QUICK.map(({ to, icon: Icon, key, tone }) => (
-            <Card as={Link} to={to} key={key} className="flex flex-col gap-6">
+          {QUICK.map(({ to, icon: Icon, key, tone }, i) => (
+            <Reveal key={key} delay={(i % 3) * 120}>
+            <Card as={Link} to={to} className="flex h-full flex-col gap-6">
               <div className="flex items-start justify-between">
                 <span className={`flex h-12 w-12 items-center justify-center rounded-md ${tone}`}>
                   <Icon size={24} aria-hidden="true" />
@@ -93,7 +97,45 @@ export default function Home() {
                 <p className="mt-2 text-text-muted">{t(`home.quickAccess.${key}.desc`)}</p>
               </div>
             </Card>
+            </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Numbers */}
+      <section className="bg-ink text-white">
+        <div className="container-page grid gap-12 py-24 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+          <div>
+            <Reveal>
+              <p className="eyebrow mb-2 !text-highlight">{t('home.numbers.eyebrow')}</p>
+              <h2 className="font-display text-3xl font-bold text-white md:text-5xl">{t('home.numbers.title')}</h2>
+            </Reveal>
+            <div className="mt-12 grid gap-8 sm:grid-cols-3">
+              {[
+                { to: 10.4, decimals: 1, key: 'years' },
+                { to: 10.8, decimals: 1, key: 'hours' },
+                { to: 9579, decimals: 0, key: 'cost' },
+              ].map((n, i) => (
+                <Reveal key={n.key} delay={i * 150} className="border-t-2 border-highlight pt-4">
+                  <p className="font-display text-4xl font-extrabold tracking-tight md:text-5xl">
+                    <CountUp to={n.to} decimals={n.decimals} />
+                  </p>
+                  <p className="mt-2 text-sm text-white/70">{t(`home.numbers.${n.key}`)}</p>
+                </Reveal>
+              ))}
+            </div>
+            <Reveal delay={300}>
+              <Button as={Link} to="/zahlen" variant="accent" className="mt-12">
+                {t('home.numbers.cta')} <ArrowRight size={16} aria-hidden="true" />
+              </Button>
+            </Reveal>
+          </div>
+          <Reveal from="scale" className="rounded-xl bg-white p-6 md:p-8">
+            <PersonGrid label={t('home.stats.stat1')} />
+            <p className="mt-4 font-display font-bold text-ink">
+              <span className="text-accent">1 : 10</span> — {t('home.stats.stat1')}
+            </p>
+          </Reveal>
         </div>
       </section>
 
@@ -109,7 +151,9 @@ export default function Home() {
             <Button as={Link} to="/artikel" variant="outline">{t('home.articles.all')} <ArrowRight size={16} aria-hidden="true" /></Button>
           </div>
           <div className="grid gap-6 md:grid-cols-3">
-            {latest.map((a) => <ArticleCard key={a.slug} article={a} />)}
+            {latest.map((a, i) => (
+              <Reveal key={a.slug} delay={i * 120}><ArticleCard article={a} /></Reveal>
+            ))}
           </div>
         </div>
       </section>
@@ -121,8 +165,9 @@ export default function Home() {
           <h2 className="font-display text-3xl font-bold md:text-4xl">{t('home.myths.title')}</h2>
         </div>
         <div className="grid gap-6 md:grid-cols-2">
-          {homeData.myths.map((m) => (
-            <Card key={m.myth.de} className="p-0 overflow-hidden">
+          {homeData.myths.map((m, i) => (
+            <Reveal key={m.myth.de} delay={(i % 2) * 120} from={i % 2 ? 'right' : 'left'}>
+            <Card className="h-full p-0 overflow-hidden">
               <div className="flex items-start gap-4 border-b border-border p-6">
                 <CircleX size={24} className="mt-0.5 shrink-0 text-error" aria-hidden="true" />
                 <div>
@@ -138,13 +183,14 @@ export default function Home() {
                 </div>
               </div>
             </Card>
+            </Reveal>
           ))}
         </div>
       </section>
 
       {/* Warning signs */}
       <section className="container-page pb-24">
-        <div className="grid gap-12 rounded-xl bg-ink p-8 text-white md:p-16 lg:grid-cols-[1fr_1.2fr]">
+        <Reveal from="scale" className="grid gap-12 rounded-xl bg-primary-dark p-8 text-white md:p-16 lg:grid-cols-[1fr_1.2fr]">
           <div>
             <span className="flex h-12 w-12 items-center justify-center rounded-md bg-highlight text-ink">
               <Siren size={24} aria-hidden="true" />
@@ -163,7 +209,7 @@ export default function Home() {
               </li>
             ))}
           </ul>
-        </div>
+        </Reveal>
       </section>
 
       <section className="container-page">

@@ -297,6 +297,38 @@
       "title": "Effect of vitamin D supplementation on endometriosis: a systematic review",
       "meta": "Reprod Biol Endocrinol. 2021;19:134",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kalaitzopoulos+vitamin+D+supplementation+endometriosis"
+    },
+    {
+      "id": "Hudelist_HumReprod_2012",
+      "label": "Hudelist et al. (2012)",
+      "org": "Human Reproduction",
+      "title": "Diagnostic delay for endometriosis in Austria and Germany: causes and possible consequences",
+      "meta": "Hum Reprod. 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hudelist+diagnostic+delay+endometriosis+Austria+Germany"
+    },
+    {
+      "id": "Nnoaham_FertilSteril_2011",
+      "label": "Nnoaham et al. (2011)",
+      "org": "Fertility and Sterility",
+      "title": "Impact of endometriosis on quality of life and work productivity: a multicenter study across ten countries",
+      "meta": "Fertil Steril. 2011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nnoaham+impact+of+endometriosis+quality+of+life+work+productivity+ten+countries"
+    },
+    {
+      "id": "Simoens_HumReprod_2012",
+      "label": "Simoens et al. (2012)",
+      "org": "Human Reproduction",
+      "title": "The burden of endometriosis: costs and quality of life of women with endometriosis and treated in referral centres (EndoCost)",
+      "meta": "Hum Reprod. 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Simoens+burden+of+endometriosis+costs+quality+of+life+referral+centres"
+    },
+    {
+      "id": "Guo_HumReprodUpdate_2009",
+      "label": "Guo (2009)",
+      "org": "Human Reproduction Update",
+      "title": "Recurrence of endometriosis and its control",
+      "meta": "Hum Reprod Update. 2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Guo+recurrence+of+endometriosis+and+its+control"
     }
   ]
 }

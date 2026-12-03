@@ -25,8 +25,10 @@
       "articles": "Read in depth or listen aloud",
       "nutrition": "Anti-inflammatory eating, myths & facts",
       "products": "Heat, TENS, period products & more",
-      "costCalc": "What does each treatment cost?"
-    }
+      "costCalc": "What does each treatment cost?",
+      "facts": "Animated charts & facts"
+    },
+    "facts": "In numbers"
   },
   "footer": {
     "tagline": "Endometriosis Insight | As of: July 2026",
@@ -130,6 +132,14 @@
       "title": "When to seek medical advice",
       "intro": "If one or more of these signs apply to you, talk to your gynaecologist about endometriosis.",
       "cta": "Start symptom checker"
+    },
+    "numbers": {
+      "eyebrow": "Endometriosis in numbers",
+      "title": "Numbers that wake you up",
+      "cta": "All numbers & charts",
+      "years": "years to diagnosis (DE/AT)",
+      "hours": "working hours lost per week",
+      "cost": "€ cost per person per year"
     }
   },
   "whatIs": {

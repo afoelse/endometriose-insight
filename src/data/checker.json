@@ -1,0 +1,667 @@
+{
+  "domains": {
+    "pain": {
+      "de": "Schmerzstärke",
+      "en": "Pain intensity"
+    },
+    "daily": {
+      "de": "Alltag & Häufigkeit",
+      "en": "Daily life & frequency"
+    },
+    "organs": {
+      "de": "Darm, Blase & Sexualität",
+      "en": "Bowel, bladder & sex"
+    },
+    "bleeding": {
+      "de": "Blutung & Erschöpfung",
+      "en": "Bleeding & fatigue"
+    },
+    "fertility": {
+      "de": "Kinderwunsch & Familie",
+      "en": "Fertility & family"
+    }
+  },
+  "questions": [
+    {
+      "id": "pain",
+      "domain": "pain",
+      "type": "scale",
+      "text": {
+        "de": "Wie stark sind deine Regelschmerzen an den schlimmsten Tagen?",
+        "en": "How severe is your period pain on the worst days?"
+      },
+      "why": {
+        "de": "Starke Regelschmerzen (Dysmenorrhoe) sind das häufigste Symptom. Entscheidend ist aber nicht die Zahl allein, sondern was der Schmerz mit dir macht – deshalb ist jede Stufe beschrieben.",
+        "en": "Severe period pain (dysmenorrhoea) is the most common symptom. What matters is not the number alone but what the pain does to you – that's why each level is described."
+      }
+    },
+    {
+      "id": "function",
+      "domain": "daily",
+      "text": {
+        "de": "Was machen die Schmerzen mit deinem Tag?",
+        "en": "What does the pain do to your day?"
+      },
+      "why": {
+        "de": "Die Auswirkung auf den Alltag ist vergleichbarer als eine Schmerzzahl, weil jede Person Schmerz anders bewertet. Ärztinnen und Ärzte fragen deshalb gezielt nach Fehltagen.",
+        "en": "Impact on daily life is more comparable than a pain number, because everyone rates pain differently. Doctors therefore ask specifically about missed days."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Ich merke sie kaum",
+            "en": "I barely notice it"
+          },
+          "summary": {
+            "de": "Die Schmerzen beeinträchtigen meinen Alltag kaum.",
+            "en": "The pain barely affects my daily life."
+          }
+        },
+        {
+          "points": 0,
+          "label": {
+            "de": "Unangenehm, aber ich mache alles wie geplant",
+            "en": "Unpleasant, but I do everything as planned"
+          },
+          "summary": {
+            "de": "Ich kann trotz Schmerzen alles wie geplant machen.",
+            "en": "I can do everything as planned despite the pain."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "Ich muss Dinge verschieben oder mich hinlegen",
+            "en": "I have to postpone things or lie down"
+          },
+          "summary": {
+            "de": "Ich muss wegen der Schmerzen Dinge verschieben oder mich hinlegen.",
+            "en": "Because of the pain I have to postpone things or lie down."
+          },
+          "meaning": {
+            "de": "Wenn du wegen Regelschmerzen Pläne änderst, ist das mehr als „normal“. Es lohnt sich, das ärztlich anzusprechen.",
+            "en": "If you change plans because of period pain, that's more than “normal”. It's worth raising with a doctor."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Ich falle aus – Schule, Arbeit oder Termine",
+            "en": "I miss school, work or appointments"
+          },
+          "summary": {
+            "de": "Ich falle wegen der Schmerzen regelmäßig in Schule/Arbeit aus.",
+            "en": "I regularly miss school/work because of the pain."
+          },
+          "meaning": {
+            "de": "Regelmäßige Fehltage wegen Regelschmerzen sind ein deutliches Warnsignal, das Leitlinien als Anlass zur Abklärung nennen.",
+            "en": "Regularly missing days due to period pain is a clear warning sign that guidelines name as a reason for investigation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "meds",
+      "domain": "pain",
+      "text": {
+        "de": "Wie gut helfen Schmerzmittel wie Ibuprofen oder Naproxen?",
+        "en": "How well do painkillers like ibuprofen or naproxen help?"
+      },
+      "why": {
+        "de": "Normale Regelschmerzen sprechen meist gut auf diese Mittel an. Wenn sie kaum wirken, deutet das auf eine andere Ursache hin.",
+        "en": "Common period pain usually responds well to these drugs. If they barely work, that points to another cause."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Gut – der Schmerz ist danach fast weg",
+            "en": "Well – the pain is almost gone"
+          },
+          "summary": {
+            "de": "Schmerzmittel helfen mir gut.",
+            "en": "Painkillers help me well."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "Teilweise – er wird nur etwas besser",
+            "en": "Partly – it only gets a bit better"
+          },
+          "summary": {
+            "de": "Schmerzmittel helfen nur teilweise.",
+            "en": "Painkillers only help partly."
+          },
+          "meaning": {
+            "de": "Nur teilweise Wirkung kann bedeuten, dass Dosis oder Zeitpunkt nicht optimal sind – oder dass mehr dahintersteckt.",
+            "en": "Only partial relief can mean dose or timing isn't optimal – or that something more is going on."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Kaum oder gar nicht",
+            "en": "Barely or not at all"
+          },
+          "summary": {
+            "de": "Schmerzmittel helfen mir kaum.",
+            "en": "Painkillers barely help me."
+          },
+          "meaning": {
+            "de": "Schmerzen, die trotz Schmerzmitteln bleiben, gehören laut Leitlinien zu den wichtigsten Gründen für eine Abklärung auf Endometriose.",
+            "en": "Pain that persists despite painkillers is, according to guidelines, one of the main reasons to investigate for endometriosis."
+          }
+        },
+        {
+          "points": 0,
+          "label": {
+            "de": "Ich nehme keine",
+            "en": "I don't take any"
+          },
+          "summary": {
+            "de": "Ich nehme keine Schmerzmittel.",
+            "en": "I don't take painkillers."
+          }
+        }
+      ]
+    },
+    {
+      "id": "days",
+      "domain": "daily",
+      "text": {
+        "de": "An wie vielen Tagen im Monat hast du Unterleibsschmerzen?",
+        "en": "On how many days a month do you have pelvic pain?"
+      },
+      "why": {
+        "de": "Typische Regelschmerzen dauern 1–3 Tage. Mehr Schmerztage oder Schmerzen außerhalb der Periode sind ein Hinweis auf chronische Beckenschmerzen.",
+        "en": "Typical period pain lasts 1–3 days. More pain days or pain outside the period suggest chronic pelvic pain."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "1–2 Tage",
+            "en": "1–2 days"
+          },
+          "summary": {
+            "de": "Ich habe an 1–2 Tagen im Monat Schmerzen.",
+            "en": "I have pain on 1–2 days a month."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "3–5 Tage",
+            "en": "3–5 days"
+          },
+          "summary": {
+            "de": "Ich habe an 3–5 Tagen im Monat Schmerzen.",
+            "en": "I have pain on 3–5 days a month."
+          },
+          "meaning": {
+            "de": "3–5 Schmerztage liegen am oberen Rand des Üblichen.",
+            "en": "3–5 pain days is at the upper end of typical."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "6–10 Tage",
+            "en": "6–10 days"
+          },
+          "summary": {
+            "de": "Ich habe an 6–10 Tagen im Monat Schmerzen.",
+            "en": "I have pain on 6–10 days a month."
+          },
+          "meaning": {
+            "de": "Das ist etwa ein Viertel des Monats mit Schmerzen – deutlich mehr als bei üblichen Regelschmerzen.",
+            "en": "That is about a quarter of the month in pain – clearly more than with common period pain."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Mehr als 10 Tage",
+            "en": "More than 10 days"
+          },
+          "summary": {
+            "de": "Ich habe an mehr als 10 Tagen im Monat Schmerzen.",
+            "en": "I have pain on more than 10 days a month."
+          },
+          "meaning": {
+            "de": "Mehr als ein Drittel des Monats mit Schmerzen spricht für chronische Beckenschmerzen – ein Kernsymptom der Endometriose.",
+            "en": "Pain on more than a third of the month suggests chronic pelvic pain – a core symptom of endometriosis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "domain": "daily",
+      "text": {
+        "de": "Hast du auch außerhalb der Periode Schmerzen im Unterleib?",
+        "en": "Do you also have pelvic pain outside your period?"
+      },
+      "why": {
+        "de": "Endometriose-Herde verursachen Entzündungen, die auch zwischen den Perioden schmerzen können – z. B. zum Eisprung.",
+        "en": "Endometriosis lesions cause inflammation that can hurt between periods too – e.g. around ovulation."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Nie",
+            "en": "Never"
+          },
+          "summary": {
+            "de": "Außerhalb der Periode habe ich keine Schmerzen.",
+            "en": "I have no pain outside my period."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "Manchmal, z. B. zum Eisprung",
+            "en": "Sometimes, e.g. around ovulation"
+          },
+          "summary": {
+            "de": "Manchmal habe ich auch außerhalb der Periode Schmerzen, z. B. zum Eisprung.",
+            "en": "I sometimes have pain outside my period, e.g. around ovulation."
+          },
+          "meaning": {
+            "de": "Leichte Schmerzen zum Eisprung sind häufig und oft harmlos – stärkere oder regelmäßige aber ein Hinweis.",
+            "en": "Mild ovulation pain is common and often harmless – stronger or regular pain is a sign though."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Oft oder dauerhaft",
+            "en": "Often or constantly"
+          },
+          "summary": {
+            "de": "Ich habe oft oder dauerhaft Unterleibsschmerzen, auch ohne Periode.",
+            "en": "I often or constantly have pelvic pain, even without my period."
+          },
+          "meaning": {
+            "de": "Zyklusunabhängige Beckenschmerzen sind ein typisches Endometriose-Symptom.",
+            "en": "Pelvic pain independent of the cycle is a typical endometriosis symptom."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sex",
+      "domain": "organs",
+      "text": {
+        "de": "Hast du Schmerzen beim oder nach dem Sex?",
+        "en": "Do you have pain during or after sex?"
+      },
+      "why": {
+        "de": "Tiefe Schmerzen beim Sex (Dyspareunie) entstehen oft, wenn Herde hinter der Gebärmutter liegen. Viele sprechen es aus Scham nicht an – dabei ist es medizinisch wichtig.",
+        "en": "Deep pain during sex (dyspareunia) often occurs when lesions lie behind the uterus. Many don't mention it out of embarrassment – yet it is medically important."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Nein",
+            "en": "No"
+          },
+          "summary": {
+            "de": "Beim Sex habe ich keine Schmerzen.",
+            "en": "I have no pain during sex."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "Manchmal",
+            "en": "Sometimes"
+          },
+          "summary": {
+            "de": "Beim Sex habe ich manchmal Schmerzen.",
+            "en": "I sometimes have pain during sex."
+          },
+          "meaning": {
+            "de": "Gelegentliche Schmerzen können viele Ursachen haben – erwähne sie trotzdem.",
+            "en": "Occasional pain can have many causes – mention it anyway."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Regelmäßig, tief im Becken",
+            "en": "Regularly, deep in the pelvis"
+          },
+          "summary": {
+            "de": "Beim Sex habe ich regelmäßig tiefe Schmerzen im Becken.",
+            "en": "I regularly have deep pelvic pain during sex."
+          },
+          "meaning": {
+            "de": "Tiefe, wiederkehrende Schmerzen beim Sex sind ein typischer Hinweis auf tiefe Endometriose.",
+            "en": "Deep, recurring pain during sex is a typical sign of deep endometriosis."
+          }
+        },
+        {
+          "points": null,
+          "label": {
+            "de": "Trifft nicht zu / möchte ich nicht sagen",
+            "en": "Not applicable / prefer not to say"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bowel",
+      "domain": "organs",
+      "text": {
+        "de": "Tut der Stuhlgang oder das Wasserlassen während der Periode weh?",
+        "en": "Do bowel movements or urination hurt during your period?"
+      },
+      "why": {
+        "de": "Liegen Herde an Darm oder Blase, schmerzen diese Organe vor allem zyklusabhängig. Das wird oft fälschlich als Reizdarm oder Blasenentzündung gedeutet.",
+        "en": "If lesions affect the bowel or bladder, these organs hurt mainly in a cyclical pattern. This is often misread as IBS or a bladder infection."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Nein",
+            "en": "No"
+          },
+          "summary": {
+            "de": "Stuhlgang und Wasserlassen sind während der Periode schmerzfrei.",
+            "en": "Bowel movements and urination are pain-free during my period."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Ja, eins davon oder beides",
+            "en": "Yes, one or both"
+          },
+          "summary": {
+            "de": "Während der Periode tun Stuhlgang und/oder Wasserlassen weh.",
+            "en": "During my period, bowel movements and/or urination hurt."
+          },
+          "meaning": {
+            "de": "Zyklische Schmerzen an Darm oder Blase sind ein spezifischer Hinweis auf Endometriose an diesen Organen – das sollte gezielt untersucht werden.",
+            "en": "Cyclical pain in the bowel or bladder is a specific sign of endometriosis on these organs – it should be examined specifically."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bleeding",
+      "domain": "bleeding",
+      "text": {
+        "de": "Wie stark ist deine Periode?",
+        "en": "How heavy is your period?"
+      },
+      "why": {
+        "de": "Blutungsstärke ist schwer zu vergleichen. Konkrete Beschreibungen – wie oft du wechseln musst – machen sie messbar.",
+        "en": "Bleeding is hard to compare. Concrete descriptions – how often you need to change – make it measurable."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Normal – Wechsel alle 3–6 Stunden reicht",
+            "en": "Normal – changing every 3–6 hours is enough"
+          },
+          "summary": {
+            "de": "Meine Blutung ist normal stark.",
+            "en": "My bleeding is normal."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "Stark – ich muss nachts wechseln oder doppelt schützen",
+            "en": "Heavy – I need to change at night or double up"
+          },
+          "summary": {
+            "de": "Meine Blutung ist stark, ich muss nachts wechseln oder doppelt schützen.",
+            "en": "My bleeding is heavy; I need to change at night or double up."
+          },
+          "meaning": {
+            "de": "Starke Blutungen kommen bei Endometriose und vor allem bei Adenomyose häufiger vor.",
+            "en": "Heavy bleeding is more common with endometriosis and especially adenomyosis."
+          }
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Sehr stark – Durchbluten oder Wechsel stündlich",
+            "en": "Very heavy – bleeding through or changing hourly"
+          },
+          "summary": {
+            "de": "Meine Blutung ist sehr stark, ich blute durch oder wechsle stündlich.",
+            "en": "My bleeding is very heavy; I bleed through or change hourly."
+          },
+          "meaning": {
+            "de": "Sehr starke Blutungen sollten immer abgeklärt werden – auch wegen möglichem Eisenmangel.",
+            "en": "Very heavy bleeding should always be investigated – also because of possible iron deficiency."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fatigue",
+      "domain": "bleeding",
+      "text": {
+        "de": "Fühlst du dich häufig erschöpft, auch nach ausreichend Schlaf?",
+        "en": "Do you often feel exhausted, even after enough sleep?"
+      },
+      "why": {
+        "de": "Chronische Entzündung und Schmerzen kosten Energie. Erschöpfung ist ein häufiges, aber unspezifisches Begleitsymptom.",
+        "en": "Chronic inflammation and pain drain energy. Fatigue is a common but non-specific accompanying symptom."
+      },
+      "options": [
+        {
+          "points": 0,
+          "label": {
+            "de": "Selten",
+            "en": "Rarely"
+          },
+          "summary": {
+            "de": "Ich bin selten ungewöhnlich erschöpft.",
+            "en": "I am rarely unusually exhausted."
+          }
+        },
+        {
+          "points": 1,
+          "label": {
+            "de": "Häufig",
+            "en": "Often"
+          },
+          "summary": {
+            "de": "Ich bin häufig erschöpft, auch nach ausreichend Schlaf.",
+            "en": "I am often exhausted, even after enough sleep."
+          },
+          "meaning": {
+            "de": "Erschöpfung allein ist unspezifisch, verstärkt aber im Zusammenspiel mit Schmerzen das Gesamtbild.",
+            "en": "Fatigue alone is non-specific, but together with pain it strengthens the overall picture."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fertility",
+      "domain": "fertility",
+      "text": {
+        "de": "Versuchst du seit über 12 Monaten erfolglos, schwanger zu werden?",
+        "en": "Have you been trying to get pregnant for over 12 months without success?"
+      },
+      "why": {
+        "de": "Bei 25–50 % der Frauen mit unerfülltem Kinderwunsch wird Endometriose gefunden.",
+        "en": "Endometriosis is found in 25–50% of women with infertility."
+      },
+      "options": [
+        {
+          "points": null,
+          "label": {
+            "de": "Nein / kein Thema",
+            "en": "No / not relevant"
+          },
+          "summary": null
+        },
+        {
+          "points": 2,
+          "label": {
+            "de": "Ja",
+            "en": "Yes"
+          },
+          "summary": {
+            "de": "Ich versuche seit über 12 Monaten erfolglos, schwanger zu werden.",
+            "en": "I have been trying to conceive for over 12 months without success."
+          },
+          "meaning": {
+            "de": "Bei unerfülltem Kinderwunsch sollte Endometriose gezielt mit abgeklärt werden.",
+            "en": "With infertility, endometriosis should be specifically investigated."
+          }
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "domain": "fertility",
+      "text": {
+        "de": "Hat deine Mutter oder Schwester Endometriose?",
+        "en": "Does your mother or sister have endometriosis?"
+      },
+      "why": {
+        "de": "Endometriose ist teilweise erblich: Bei Verwandten ersten Grades ist das Risiko erhöht.",
+        "en": "Endometriosis is partly hereditary: the risk is higher for first-degree relatives."
+      },
+      "options": [
+        {
+          "points": 1,
+          "label": {
+            "de": "Ja",
+            "en": "Yes"
+          },
+          "summary": {
+            "de": "In meiner Familie (Mutter/Schwester) gibt es Endometriose.",
+            "en": "My mother or sister has endometriosis."
+          },
+          "meaning": {
+            "de": "Eine familiäre Häufung erhöht die Wahrscheinlichkeit – ist aber allein kein Beweis.",
+            "en": "A family history increases the likelihood – but is not proof on its own."
+          }
+        },
+        {
+          "points": 0,
+          "label": {
+            "de": "Nein",
+            "en": "No"
+          },
+          "summary": null
+        },
+        {
+          "points": null,
+          "label": {
+            "de": "Weiß ich nicht",
+            "en": "I don't know"
+          },
+          "summary": null
+        }
+      ]
+    }
+  ],
+  "bands": [
+    {
+      "max": 0.25,
+      "color": "#15803D",
+      "title": {
+        "de": "Wenige typische Hinweise",
+        "en": "Few typical signs"
+      },
+      "text": {
+        "de": "Deine Antworten zeigen nur wenige der typischen Merkmale. Das schließt Endometriose nicht aus – wenn du dir Sorgen machst oder sich etwas verändert, sprich es trotzdem an.",
+        "en": "Your answers show only a few typical features. That does not rule out endometriosis – if you're worried or things change, raise it anyway."
+      }
+    },
+    {
+      "max": 0.5,
+      "color": "#CA8A04",
+      "title": {
+        "de": "Mehrere typische Hinweise",
+        "en": "Several typical signs"
+      },
+      "text": {
+        "de": "Mehrere deiner Beschwerden passen zu Endometriose. Eine gynäkologische Abklärung ist sinnvoll – nimm die Zusammenfassung unten mit.",
+        "en": "Several of your symptoms fit endometriosis. A gynaecological assessment makes sense – take the summary below with you."
+      }
+    },
+    {
+      "max": 1,
+      "color": "#B91C1C",
+      "title": {
+        "de": "Viele typische Hinweise",
+        "en": "Many typical signs"
+      },
+      "text": {
+        "de": "Viele deiner Beschwerden entsprechen dem typischen Bild. Bitte lass das zeitnah abklären – am besten bei einer Gynäkologin mit Endometriose-Erfahrung oder in einem Endometriosezentrum.",
+        "en": "Many of your symptoms match the typical picture. Please get this assessed soon – ideally by a gynaecologist experienced in endometriosis or at an endometriosis centre."
+      }
+    }
+  ],
+  "ui": {
+    "de": {
+      "intro": "11 Fragen, ca. 3 Minuten. Statt nur Zahlen fragen wir, was die Beschwerden mit deinem Alltag machen – das ist vergleichbarer, weil jede Person Schmerz anders empfindet.",
+      "notDiagnosis": "Kein Diagnose-Tool und kein validierter Test. Es ordnet deine Beschwerden anhand der in Leitlinien genannten Symptome ein.",
+      "start": "Check starten",
+      "question": "Frage",
+      "of": "von",
+      "why": "Warum fragen wir das?",
+      "back": "Zurück",
+      "next": "Weiter",
+      "resultEyebrow": "Dein Ergebnis",
+      "signs": "typische Hinweise",
+      "profile": "Dein Profil nach Bereichen",
+      "profileHint": "Je voller der Balken, desto ausgeprägter sind die Hinweise in diesem Bereich.",
+      "painCompare": "Dein Schmerz im Vergleich",
+      "you": "Du",
+      "typical": "Übliche Regelschmerzen",
+      "evaluate": "Abklärung empfohlen",
+      "meaning": "Was deine Antworten bedeuten",
+      "noMeaning": "Keine deiner Antworten ist auffällig.",
+      "doctor": "Für dein Arztgespräch",
+      "doctorHint": "Diese Beschreibung übersetzt deine Antworten in konkrete, vergleichbare Sätze. Du kannst sie kopieren oder vorlesen.",
+      "copy": "Text kopieren",
+      "copied": "Kopiert!",
+      "restart": "Neu starten",
+      "painLine": "Meine Regelschmerzen liegen an den schlimmsten Tagen bei {{value}}/10 ({{label}}: {{function}})"
+    },
+    "en": {
+      "intro": "11 questions, about 3 minutes. Instead of just numbers we ask what your symptoms do to your day – that's more comparable, because everyone experiences pain differently.",
+      "notDiagnosis": "Not a diagnostic tool and not a validated test. It places your symptoms in context based on symptoms named in guidelines.",
+      "start": "Start check",
+      "question": "Question",
+      "of": "of",
+      "why": "Why do we ask?",
+      "back": "Back",
+      "next": "Next",
+      "resultEyebrow": "Your result",
+      "signs": "typical signs",
+      "profile": "Your profile by area",
+      "profileHint": "The fuller the bar, the more pronounced the signs in that area.",
+      "painCompare": "Your pain in comparison",
+      "you": "You",
+      "typical": "Common period pain",
+      "evaluate": "Assessment recommended",
+      "meaning": "What your answers mean",
+      "noMeaning": "None of your answers stand out.",
+      "doctor": "For your doctor's appointment",
+      "doctorHint": "This description translates your answers into concrete, comparable sentences. Copy it or read it out.",
+      "copy": "Copy text",
+      "copied": "Copied!",
+      "restart": "Start over",
+      "painLine": "On the worst days my period pain is {{value}}/10 ({{label}}: {{function}})"
+    }
+  }
+}

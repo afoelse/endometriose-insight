@@ -17,6 +17,7 @@ const Products = lazy(() => import('./pages/Products.jsx'));
 const Impressum = lazy(() => import('./pages/Impressum.jsx'));
 const Datenschutz = lazy(() => import('./pages/Datenschutz.jsx'));
 const Quellen = lazy(() => import('./pages/Quellen.jsx'));
+const Facts = lazy(() => import('./pages/Facts.jsx'));
 const NotFound = lazy(() => import('./pages/NotFound.jsx'));
 
 function App() {
@@ -32,6 +33,7 @@ function App() {
         <Route path="/faq" element={<FAQ />} />
         <Route path="/artikel" element={<Articles />} />
         <Route path="/artikel/:slug" element={<ArticleReader />} />
+        <Route path="/zahlen" element={<Facts />} />
         <Route path="/ernaehrung" element={<Nutrition />} />
         <Route path="/produkte" element={<Products />} />
         <Route path="/impressum" element={<Impressum />} />
