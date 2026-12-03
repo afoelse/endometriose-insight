@@ -16,7 +16,7 @@
     "articles": "Artikel",
     "nutrition": "Ernährung",
     "products": "Produkt-Ratgeber",
-    "cta": "Symptome prüfen",
+    "cta": "Symptom-Check",
     "toggleMenu": "Menü öffnen/schließen",
     "desc": {
       "whatIs": "Die Erkrankung einfach erklärt",
@@ -26,9 +26,22 @@
       "nutrition": "Entzündungsarm essen, Mythen & Fakten",
       "products": "Wärme, TENS, Periodenprodukte & mehr",
       "costCalc": "Was kostet welche Behandlung?",
-      "facts": "Animierte Grafiken & Fakten"
+      "facts": "Animierte Grafiken & Fakten",
+      "symptomCheck": "11 Fragen mit verständlicher Auswertung",
+      "diary": "Schmerzen erfassen, Muster erkennen",
+      "doctorPrep": "Checkliste & Formulierungen",
+      "decision": "Welche Behandlung passt zu mir?",
+      "help": "Beratungsstellen & Selbsthilfe"
     },
-    "facts": "In Zahlen"
+    "facts": "In Zahlen",
+    "understand": "Verstehen",
+    "treat": "Behandeln",
+    "act": "Aktiv werden",
+    "symptomCheck": "Symptom-Check",
+    "diary": "Symptom-Tagebuch",
+    "doctorPrep": "Arztgespräch vorbereiten",
+    "decision": "Entscheidungshilfe",
+    "help": "Hilfe & Kontakte"
   },
   "footer": {
     "tagline": "Endometriose Insight | Stand: Juli 2026",
@@ -447,5 +460,9 @@
     "faq": "Antworten auf die häufigsten Fragen – kurz und ausführlich, mit Quellen.",
     "sources": "Woher unsere Informationen stammen und wie wir mit Evidenz umgehen.",
     "privacy": "Kurz gesagt: Wir tracken nichts. Deine Daten bleiben auf deinem Gerät."
+  },
+  "next": {
+    "eyebrow": "Wie geht es weiter?",
+    "title": "Dein nächster Schritt"
   }
 }

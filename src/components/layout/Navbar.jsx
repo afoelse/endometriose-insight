@@ -1,17 +1,17 @@
 import { useEffect, useRef, useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import Logo from './Logo.jsx';
 import LanguageToggle from '../features/LanguageToggle.jsx';
-import { NAV_GROUPS } from './navConfig.js';
+import { NAV_GROUPS, isItemActive } from './navConfig.js';
 
 
 function Dropdown({ group, t }) {
   const [open, setOpen] = useState(false);
   const ref = useRef(null);
   const location = useLocation();
-  const isActive = group.items.some((i) => location.pathname.startsWith(i.to));
+  const isActive = group.items.some((i) => isItemActive(i.to, location));
 
   useEffect(() => {
     if (!open) return;
@@ -25,7 +25,7 @@ function Dropdown({ group, t }) {
     };
   }, [open]);
 
-  useEffect(() => setOpen(false), [location.pathname]);
+  useEffect(() => setOpen(false), [location.pathname, location.search]);
 
   return (
     <div ref={ref} className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
@@ -34,7 +34,7 @@ function Dropdown({ group, t }) {
         aria-expanded={open}
         aria-haspopup="true"
         onClick={() => setOpen((o) => !o)}
-        className={`flex h-10 items-center gap-1 rounded-sm px-4 font-display text-sm font-semibold transition-colors
+        className={`flex h-10 items-center gap-1 whitespace-nowrap rounded-sm px-4 font-display text-sm font-semibold transition-colors
           ${isActive ? 'text-primary' : 'text-ink hover:bg-bg-section'}`}
       >
         {t(`nav.${group.key}`)}
@@ -44,15 +44,14 @@ function Dropdown({ group, t }) {
         <div className="absolute left-0 top-full pt-2 z-50">
           <div className="w-72 rounded-md border border-border bg-bg-card p-2 shadow-lg animate-fade-up">
             {group.items.map((item) => (
-              <NavLink
+              <Link
                 key={item.to}
                 to={item.to}
-                className={({ isActive: a }) =>
-                  `block rounded-sm px-4 py-2 transition-colors ${a ? 'bg-primary-soft' : 'hover:bg-bg-section'}`}
+                className={`block rounded-sm px-4 py-2 transition-colors ${isItemActive(item.to, location) ? 'bg-primary-soft' : 'hover:bg-bg-section'}`}
               >
                 <span className="block font-display text-sm font-semibold text-ink">{t(`nav.${item.key}`)}</span>
                 <span className="block text-xs text-text-muted">{t(`nav.desc.${item.key}`)}</span>
-              </NavLink>
+              </Link>
             ))}
           </div>
         </div>
@@ -73,7 +72,7 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => setMenuOpen(false), [location.pathname]);
+  useEffect(() => setMenuOpen(false), [location.pathname, location.search]);
 
   const topLink = ({ isActive }) =>
     `flex h-10 items-center rounded-sm px-4 font-display text-sm font-semibold transition-colors
@@ -99,12 +98,12 @@ export default function Navbar() {
 
         <div className="hidden lg:flex items-center gap-4">
           <LanguageToggle />
-          <NavLink
-            to="/tools"
-            className="inline-flex h-10 items-center rounded-sm bg-ink px-4 font-display text-sm font-semibold text-white hover:bg-primary-dark transition-colors"
+          <Link
+            to="/tools?tool=symptomChecker"
+            className="inline-flex h-10 items-center whitespace-nowrap rounded-sm bg-ink px-4 font-display text-sm font-semibold text-white hover:bg-primary-dark transition-colors"
           >
             {t('nav.cta')}
-          </NavLink>
+          </Link>
         </div>
 
         <button
@@ -132,14 +131,13 @@ export default function Navbar() {
                   <p className="eyebrow mb-2">{t(`nav.${g.key}`)}</p>
                   <div className="grid gap-1">
                     {g.items.map((item) => (
-                      <NavLink
+                      <Link
                         key={item.to}
                         to={item.to}
-                        className={({ isActive }) =>
-                          `rounded-sm px-4 py-2 font-display font-semibold ${isActive ? 'bg-primary-soft text-primary' : 'text-ink'}`}
+                        className={`rounded-sm px-4 py-2 font-display font-semibold ${isItemActive(item.to, location) ? 'bg-primary-soft text-primary' : 'text-ink'}`}
                       >
                         {t(`nav.${item.key}`)}
-                      </NavLink>
+                      </Link>
                     ))}
                   </div>
                 </>

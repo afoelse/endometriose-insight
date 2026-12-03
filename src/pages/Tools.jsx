@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Tabs from '../components/ui/Tabs.jsx';
 import SymptomChecker from '../components/features/SymptomChecker.jsx';
@@ -13,7 +14,11 @@ const TOOL_KEYS = ['symptomChecker', 'decisionTree', 'diary', 'checklist', 'reso
 
 export default function Tools() {
   const { t } = useTranslation();
-  const [active, setActive] = useState('symptomChecker');
+  const [params, setParams] = useSearchParams();
+  const fromUrl = TOOL_KEYS.includes(params.get('tool')) ? params.get('tool') : 'symptomChecker';
+  const [active, setActiveState] = useState(fromUrl);
+  useEffect(() => setActiveState(fromUrl), [fromUrl]);
+  const setActive = (id) => { setActiveState(id); setParams({ tool: id }, { replace: true }); };
 
   const tabs = TOOL_KEYS.map((key) => ({ id: key, label: t(`tools.${key}.title`) }));
 

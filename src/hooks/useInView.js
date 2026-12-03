@@ -37,24 +37,21 @@ export function useScrollProgress() {
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
-    let frame = 0;
+    // Computed directly on scroll (cheap: one rect read); React skips re-renders when unchanged.
     const update = () => {
-      frame = 0;
       const el = ref.current;
       if (!el) return;
       const rect = el.getBoundingClientRect();
       const total = rect.height - window.innerHeight;
       const p = total > 0 ? -rect.top / total : 0;
-      setProgress(Math.min(1, Math.max(0, p)));
+      setProgress(Math.round(Math.min(1, Math.max(0, p)) * 1000) / 1000);
     };
-    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
     update();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
     return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', onScroll);
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
     };
   }, []);
 

@@ -16,7 +16,7 @@
     "articles": "Articles",
     "nutrition": "Nutrition",
     "products": "Product guide",
-    "cta": "Check symptoms",
+    "cta": "Symptom check",
     "toggleMenu": "Toggle menu",
     "desc": {
       "whatIs": "The condition explained simply",
@@ -26,9 +26,22 @@
       "nutrition": "Anti-inflammatory eating, myths & facts",
       "products": "Heat, TENS, period products & more",
       "costCalc": "What does each treatment cost?",
-      "facts": "Animated charts & facts"
+      "facts": "Animated charts & facts",
+      "symptomCheck": "11 questions with clear results",
+      "diary": "Log pain, spot patterns",
+      "doctorPrep": "Checklist & phrasing",
+      "decision": "Which treatment suits me?",
+      "help": "Counselling & self-help"
     },
-    "facts": "In numbers"
+    "facts": "In numbers",
+    "understand": "Understand",
+    "treat": "Treat",
+    "act": "Take action",
+    "symptomCheck": "Symptom check",
+    "diary": "Symptom diary",
+    "doctorPrep": "Prepare your appointment",
+    "decision": "Decision aid",
+    "help": "Help & contacts"
   },
   "footer": {
     "tagline": "Endometriosis Insight | As of: July 2026",
@@ -447,5 +460,9 @@
     "faq": "Answers to the most common questions – short and detailed, with sources.",
     "sources": "Where our information comes from and how we handle evidence.",
     "privacy": "In short: we track nothing. Your data stays on your device."
+  },
+  "next": {
+    "eyebrow": "What next?",
+    "title": "Your next step"
   }
 }

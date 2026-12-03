@@ -1,0 +1,176 @@
+{
+  "de": {
+    "chapters": ["Der Satz", "Was passiert", "Die Zahlen", "Erkennst du dich?", "Was hilft", "Dein Weg"],
+    "hero": {
+      "kicker": "Eine Geschichte, die 1 von 10 kennt",
+      "line1": "„Das ist doch",
+      "line2": "normal.“",
+      "sub": "Diesen Satz hören Menschen mit Endometriose im Schnitt über zehn Jahre lang. Bis jemand genauer hinsieht. Diese Seite sieht genauer hin.",
+      "cta": "Geschichte beginnen",
+      "skip": "Direkt zum Symptom-Check",
+      "scroll": "Scrollen"
+    },
+    "quotes": {
+      "eyebrow": "Kapitel 1 · Der Satz",
+      "items": ["„Stell dich nicht so an.“", "„Regelschmerzen hat jede.“", "„Nimm halt eine Tablette.“", "„Das ist bestimmt psychisch.“", "„Warte, bis du Kinder hast.“"],
+      "turn": "Nichts davon stimmt.",
+      "turnSub": "Schmerzen, die dich ausbremsen, sind nicht normal. Sie haben oft einen Namen: Endometriose."
+    },
+    "what": {
+      "eyebrow": "Kapitel 2 · Was passiert",
+      "title": "Gewebe am falschen Ort",
+      "intro": "In drei Schritten erklärt, ohne Medizinstudium:",
+      "steps": [
+        { "title": "Es wächst, wo es nicht hingehört", "text": "Gewebe, das der Gebärmutterschleimhaut ähnelt, siedelt sich außerhalb der Gebärmutter an: am Bauchfell, an Eierstöcken, Darm oder Blase." },
+        { "title": "Es reagiert auf den Zyklus", "text": "Jeden Monat reagieren die Herde auf die Hormone, können aber nicht abfließen. Es entstehen Entzündungen." },
+        { "title": "Es verursacht Schmerz und Narben", "text": "Entzündungen reizen Nerven, Narben verkleben Organe. Das erklärt Schmerzen, auch außerhalb der Periode." }
+      ],
+      "more": "Ausführlich verstehen"
+    },
+    "numbers": {
+      "eyebrow": "Kapitel 3 · Die Zahlen",
+      "title": "Du bist nicht allein. Bei Weitem nicht.",
+      "a": "Betroffene weltweit",
+      "b": "Jahre bis zur Diagnose (DE/AT)",
+      "c": "Stunden Arbeitszeit pro Woche verloren",
+      "grid": "1 von 10 Frauen im gebärfähigen Alter",
+      "more": "Alle Zahlen als Grafiken"
+    },
+    "check": {
+      "eyebrow": "Kapitel 4 · Erkennst du dich?",
+      "title": "Drei schnelle Fragen",
+      "intro": "Tippe an, was auf dich zutrifft. Keine Daten werden gespeichert.",
+      "items": [
+        "Schmerzmittel helfen bei meinen Regelschmerzen kaum.",
+        "Ich falle wegen Unterleibsschmerzen in Schule oder Job aus.",
+        "Stuhlgang, Wasserlassen oder Sex tun mir weh."
+      ],
+      "r0": "Tippe auf die Aussagen, die passen.",
+      "r1": "Ein Hinweis. Behalte es im Blick und dokumentiere deine Beschwerden.",
+      "r2": "Zwei typische Hinweise. Eine ärztliche Abklärung ist sinnvoll.",
+      "r3": "Alle drei sind typische Warnsignale. Bitte lass das abklären.",
+      "cta": "Ausführlicher Check mit Auswertung",
+      "of": "von 3"
+    },
+    "help": {
+      "eyebrow": "Kapitel 5 · Was hilft",
+      "title": "Endometriose ist nicht heilbar. Aber gut behandelbar.",
+      "pillars": [
+        { "title": "Schmerz lindern", "text": "Schmerzmittel richtig einsetzen, Wärme, TENS, Bewegung.", "to": "/produkte", "link": "Produkt-Ratgeber" },
+        { "title": "Hormone regulieren", "text": "Gestagene, Pille im Langzyklus, Hormonspirale: bremsen die Herde.", "to": "/behandlungen", "link": "Alle Therapien" },
+        { "title": "Herde entfernen", "text": "Bauchspiegelung: Diagnose und Behandlung in einem Eingriff.", "to": "/diagnostik", "link": "Diagnostik" },
+        { "title": "Den Alltag stärken", "text": "Ernährung, Psyche, Physiotherapie: oft unterschätzt.", "to": "/ernaehrung", "link": "Ernährung" }
+      ]
+    },
+    "path": {
+      "eyebrow": "Kapitel 6 · Dein Weg",
+      "title": "Dein nächster Schritt",
+      "intro": "Egal wo du gerade stehst: Hier geht es weiter.",
+      "steps": [
+        { "title": "Symptome einordnen", "text": "11 Fragen mit Auswertung und Text fürs Arztgespräch.", "to": "/tools?tool=symptomChecker" },
+        { "title": "Beschwerden dokumentieren", "text": "Tagebuch mit Schmerzskala und Monatsauswertung.", "to": "/tools?tool=diary" },
+        { "title": "Arzttermin vorbereiten", "text": "Checkliste, Fragen und Formulierungen.", "to": "/tools?tool=checklist" },
+        { "title": "Behandlung finden", "text": "Entscheidungshilfe mit Wirksamkeitsvergleich.", "to": "/tools?tool=decisionTree" }
+      ]
+    },
+    "read": {
+      "eyebrow": "Weiterlesen",
+      "title": "In Ruhe lesen oder vorlesen lassen",
+      "all": "Alle Artikel"
+    },
+    "myths": {
+      "eyebrow": "Mythos oder Fakt?",
+      "title": "Teste dein Wissen",
+      "hint": "Tippe auf eine Karte, um sie umzudrehen.",
+      "myth": "Mythos",
+      "reveal": "Auflösung"
+    }
+  },
+  "en": {
+    "chapters": ["The phrase", "What happens", "The numbers", "Sound familiar?", "What helps", "Your path"],
+    "hero": {
+      "kicker": "A story 1 in 10 knows",
+      "line1": "“That's just",
+      "line2": "normal.”",
+      "sub": "People with endometriosis hear this phrase for over ten years on average. Until someone takes a closer look. This site takes a closer look.",
+      "cta": "Begin the story",
+      "skip": "Go straight to the symptom check",
+      "scroll": "Scroll"
+    },
+    "quotes": {
+      "eyebrow": "Chapter 1 · The phrase",
+      "items": ["“Stop making a fuss.”", "“Everyone has period pain.”", "“Just take a pill.”", "“It's probably psychological.”", "“Wait until you have kids.”"],
+      "turn": "None of it is true.",
+      "turnSub": "Pain that holds you back is not normal. It often has a name: endometriosis."
+    },
+    "what": {
+      "eyebrow": "Chapter 2 · What happens",
+      "title": "Tissue in the wrong place",
+      "intro": "Explained in three steps, no medical degree needed:",
+      "steps": [
+        { "title": "It grows where it doesn't belong", "text": "Tissue similar to the uterine lining settles outside the uterus: on the peritoneum, ovaries, bowel or bladder." },
+        { "title": "It responds to the cycle", "text": "Every month the lesions respond to hormones but cannot drain. Inflammation develops." },
+        { "title": "It causes pain and scarring", "text": "Inflammation irritates nerves, scars bind organs together. That explains pain, even outside your period." }
+      ],
+      "more": "Understand in depth"
+    },
+    "numbers": {
+      "eyebrow": "Chapter 3 · The numbers",
+      "title": "You're not alone. Far from it.",
+      "a": "people affected worldwide",
+      "b": "years to diagnosis (DE/AT)",
+      "c": "working hours lost per week",
+      "grid": "1 in 10 women of reproductive age",
+      "more": "All numbers as charts"
+    },
+    "check": {
+      "eyebrow": "Chapter 4 · Sound familiar?",
+      "title": "Three quick questions",
+      "intro": "Tap what applies to you. Nothing is stored.",
+      "items": [
+        "Painkillers barely help my period pain.",
+        "I miss school or work because of pelvic pain.",
+        "Bowel movements, urination or sex hurt."
+      ],
+      "r0": "Tap the statements that apply.",
+      "r1": "One sign. Keep an eye on it and document your symptoms.",
+      "r2": "Two typical signs. A medical assessment makes sense.",
+      "r3": "All three are typical warning signs. Please get this checked.",
+      "cta": "Detailed check with results",
+      "of": "of 3"
+    },
+    "help": {
+      "eyebrow": "Chapter 5 · What helps",
+      "title": "Endometriosis can't be cured. But it can be treated well.",
+      "pillars": [
+        { "title": "Relieve pain", "text": "Using painkillers correctly, heat, TENS, movement.", "to": "/produkte", "link": "Product guide" },
+        { "title": "Regulate hormones", "text": "Progestins, continuous pill, hormonal IUD: they slow the lesions.", "to": "/behandlungen", "link": "All therapies" },
+        { "title": "Remove lesions", "text": "Laparoscopy: diagnosis and treatment in one procedure.", "to": "/diagnostik", "link": "Diagnostics" },
+        { "title": "Strengthen daily life", "text": "Nutrition, mental health, physiotherapy: often underestimated.", "to": "/ernaehrung", "link": "Nutrition" }
+      ]
+    },
+    "path": {
+      "eyebrow": "Chapter 6 · Your path",
+      "title": "Your next step",
+      "intro": "Wherever you are right now, this is where it continues.",
+      "steps": [
+        { "title": "Assess symptoms", "text": "11 questions with results and a text for your doctor.", "to": "/tools?tool=symptomChecker" },
+        { "title": "Document symptoms", "text": "Diary with pain scale and monthly summary.", "to": "/tools?tool=diary" },
+        { "title": "Prepare your appointment", "text": "Checklist, questions and phrasing.", "to": "/tools?tool=checklist" },
+        { "title": "Find treatment", "text": "Decision aid with efficacy comparison.", "to": "/tools?tool=decisionTree" }
+      ]
+    },
+    "read": {
+      "eyebrow": "Keep reading",
+      "title": "Read at your pace or listen",
+      "all": "All articles"
+    },
+    "myths": {
+      "eyebrow": "Myth or fact?",
+      "title": "Test your knowledge",
+      "hint": "Tap a card to flip it.",
+      "myth": "Myth",
+      "reveal": "Answer"
+    }
+  }
+}

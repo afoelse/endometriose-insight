@@ -16,28 +16,25 @@ export default function Footer() {
 
   return (
     <footer className="mt-24 bg-ink text-white">
-      <div className="container-page py-16 grid gap-12 md:grid-cols-12">
-        <div className="md:col-span-4">
+      <div className="container-page py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-7">
+        <div className="sm:col-span-2 lg:col-span-2">
           <Logo inverted />
           <p className="mt-4 text-sm text-white/70 max-w-xs">{t('footer.about')}</p>
           <p className="mt-4 text-xs font-mono text-white/50">{t('footer.tagline')}</p>
         </div>
 
         {NAV_GROUPS.filter((g) => g.items).map((g) => (
-          <div key={g.key} className="md:col-span-2">
+          <div key={g.key} className="">
             <p className="font-display text-sm font-bold mb-4 text-highlight">{t(`nav.${g.key}`)}</p>
             <ul className="space-y-2 text-sm">
               {g.items.map((i) => (
                 <li key={i.to}><Link to={i.to} className={linkCls}>{t(`nav.${i.key}`)}</Link></li>
               ))}
-              {g.key === 'guides' && (
-                <li><Link to="/tools" className={linkCls}>{t('nav.tools')}</Link></li>
-              )}
             </ul>
           </div>
         ))}
 
-        <div className="md:col-span-2">
+        <div className="">
           <p className="font-display text-sm font-bold mb-4 text-highlight">{t('footer.resources')}</p>
           <ul className="space-y-2 text-sm">
             {EXTERNAL.map((e) => (
@@ -50,7 +47,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className="md:col-span-2">
+        <div className="">
           <p className="font-display text-sm font-bold mb-4 text-highlight">{t('footer.legal')}</p>
           <ul className="space-y-2 text-sm">
             <li><Link to="/impressum" className={linkCls}>{t('footer.impressum')}</Link></li>
