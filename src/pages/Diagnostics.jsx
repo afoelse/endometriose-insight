@@ -6,6 +6,7 @@ import diagnosticsData from '../data/diagnostics.json';
 import Card from '../components/ui/Card.jsx';
 import SourceButton from '../components/features/SourceButton.jsx';
 import Checklist from '../components/features/Checklist.jsx';
+import PageHeader from '../components/ui/PageHeader.jsx';
 
 const ICONS = { ClipboardList, Waves, ScanSearch, Stethoscope };
 
@@ -14,10 +15,9 @@ export default function Diagnostics() {
   const lang = i18n.resolvedLanguage === 'en' ? 'en' : 'de';
 
   return (
-    <div className="max-w-content mx-auto px-4 md:px-6 py-12 space-y-16">
-      <header className="text-center max-w-text mx-auto">
-        <h1 className="font-display font-bold text-3xl md:text-4xl text-text">{t('diagnostics.pageTitle')}</h1>
-      </header>
+    <div>
+      <PageHeader eyebrow={t('nav.knowledge')} icon={Stethoscope} title={t('diagnostics.pageTitle')} intro={t('pageIntro.diagnostics')} />
+      <div className="container-page py-16 space-y-16">
 
       <section>
         <h2 className="font-display font-semibold text-2xl text-text mb-6 text-center">
@@ -76,6 +76,7 @@ export default function Diagnostics() {
         </h2>
         <Checklist />
       </section>
+      </div>
     </div>
   );
 }

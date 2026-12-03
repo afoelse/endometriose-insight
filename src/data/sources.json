@@ -249,6 +249,54 @@
       "title": "Genetic determinants of endometriosis and their effects on the disease spectrum",
       "meta": "Nature Genetics, 2023; 55:1475-1489",
       "url": "https://doi.org/10.1038/s41588-023-01490-5"
+    },
+    {
+      "id": "Akin_ObstetGynecol_2001",
+      "label": "Akin et al. (2001)",
+      "org": "Obstetrics & Gynecology",
+      "title": "Continuous low-level topical heat in the treatment of dysmenorrhea",
+      "meta": "Obstet Gynecol. 2001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Akin+continuous+low-level+topical+heat+dysmenorrhea"
+    },
+    {
+      "id": "Mira_EJOG_2015",
+      "label": "Mira et al. (2015)",
+      "org": "Eur J Obstet Gynecol Reprod Biol",
+      "title": "Effectiveness of complementary pain treatment for women with deep endometriosis through TENS: randomized controlled trial",
+      "meta": "Eur J Obstet Gynecol Reprod Biol. 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mira+TENS+deep+endometriosis+randomized"
+    },
+    {
+      "id": "Nirgianakis_ReprodSci_2022",
+      "label": "Nirgianakis et al. (2022)",
+      "org": "Reproductive Sciences",
+      "title": "Effectiveness of dietary interventions in the treatment of endometriosis: a systematic review",
+      "meta": "Reprod Sci. 2022;29(1):26–42",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nirgianakis+dietary+interventions+endometriosis+systematic+review"
+    },
+    {
+      "id": "Moore_ANZJOG_2017",
+      "label": "Moore et al. (2017)",
+      "org": "Aust N Z J Obstet Gynaecol",
+      "title": "Endometriosis in patients with irritable bowel syndrome: response to the low FODMAP diet",
+      "meta": "Aust N Z J Obstet Gynaecol. 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Moore+endometriosis+irritable+bowel+syndrome+low+FODMAP"
+    },
+    {
+      "id": "Armour_BMC_2019",
+      "label": "Armour et al. (2019)",
+      "org": "BMC Complementary and Alternative Medicine",
+      "title": "Self-management strategies amongst Australian women with endometriosis: a national online survey",
+      "meta": "BMC Complement Altern Med. 2019;19:17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Armour+self-management+strategies+women+endometriosis+national+online+survey"
+    },
+    {
+      "id": "Kalaitzopoulos_RBE_2021",
+      "label": "Kalaitzopoulos et al. (2021)",
+      "org": "Reprod Biol Endocrinol",
+      "title": "Effect of vitamin D supplementation on endometriosis: a systematic review",
+      "meta": "Reprod Biol Endocrinol. 2021;19:134",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kalaitzopoulos+vitamin+D+supplementation+endometriosis"
     }
   ]
 }

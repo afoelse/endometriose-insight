@@ -27,23 +27,23 @@ export default function TreatmentCard({ treatment }) {
 
   return (
     <Card className="flex flex-col gap-4">
-      <div className="flex items-start justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <span className="shrink-0 w-10 h-10 rounded-full bg-primary-light/20 flex items-center justify-center text-primary">
-            <Icon size={20} aria-hidden="true" />
-          </span>
-          <h3 className="font-display font-semibold text-lg text-text">{treatment.name[lang]}</h3>
-        </div>
+      <div className="flex items-start justify-between gap-4">
+        <span className="shrink-0 w-12 h-12 rounded-md bg-ink flex items-center justify-center text-highlight">
+          <Icon size={24} aria-hidden="true" />
+        </span>
         <Badge variant={COVERED_VARIANT[String(covered)]} className="shrink-0">
           {t('costs.gkv')} {coveredLabel === t('costs.yes') ? '✓' : coveredLabel}
         </Badge>
+      </div>
+      <div>
+        <h3 className="font-display font-bold text-xl text-ink">{treatment.name[lang]}</h3>
       </div>
 
       <p className="text-sm text-text-muted">{treatment.shortDesc[lang]}</p>
 
       <div className="border-t border-border pt-3">
         <p className="text-xs font-display font-semibold text-text-muted uppercase tracking-wide mb-1">
-          ✅ {t('treatments.howItWorks')}
+          {t('treatments.howItWorks')}
         </p>
         <p className="text-sm text-text">{treatment.howItWorks[lang]}</p>
       </div>
@@ -70,7 +70,7 @@ export default function TreatmentCard({ treatment }) {
       </div>
 
       <div className="flex items-start gap-2 text-sm">
-        <Wallet size={16} className="text-accent shrink-0 mt-0.5" aria-hidden="true" />
+        <Wallet size={16} className="text-primary shrink-0 mt-0.5" aria-hidden="true" />
         <p className="text-text-muted">{treatment.costs[`note_${lang}`]}</p>
       </div>
 
@@ -82,14 +82,14 @@ export default function TreatmentCard({ treatment }) {
         </div>
       )}
 
-      <AccordionItem title={`⚠️ ${t('treatments.sideEffects')}`}>
+      <AccordionItem title={t('treatments.sideEffects')}>
         {treatment.sideEffects[lang]}
       </AccordionItem>
 
       {treatment.suitedFor && (
         <div className="border-t border-border pt-3">
           <p className="text-xs font-display font-semibold text-text-muted uppercase tracking-wide mb-2">
-            🤔 {t('treatments.suitedFor')}
+            {t('treatments.suitedFor')}
           </p>
           <ul className="space-y-1 text-sm text-text-muted list-disc list-inside">
             {treatment.suitedFor[lang].map((point) => (
@@ -100,7 +100,7 @@ export default function TreatmentCard({ treatment }) {
       )}
 
       {treatment.note && (
-        <p className="text-xs italic text-text-muted bg-bg-section rounded-md p-2">{treatment.note[lang]}</p>
+        <p className="text-xs italic text-text-muted bg-bg-section rounded-sm p-4">{treatment.note[lang]}</p>
       )}
 
       <div className="border-t border-border pt-3">

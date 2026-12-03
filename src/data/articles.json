@@ -1,0 +1,496 @@
+{
+  "articles": [
+    {
+      "slug": "endometriose-verstehen",
+      "tone": "violet",
+      "icon": "BookOpen",
+      "date": "2026-11-20",
+      "category": { "de": "Grundlagen", "en": "Basics" },
+      "title": { "de": "Endometriose verstehen: Mehr als starke Regelschmerzen", "en": "Understanding endometriosis: more than painful periods" },
+      "excerpt": {
+        "de": "Was im Körper passiert, warum die Erkrankung so unterschiedlich verläuft und weshalb Schmerzen kein Maßstab für die Ausdehnung sind.",
+        "en": "What happens in the body, why the disease varies so much, and why pain is not a measure of how widespread it is."
+      },
+      "sections": [
+        {
+          "id": "was-passiert",
+          "heading": { "de": "Was im Körper passiert", "en": "What happens in the body" },
+          "body": {
+            "de": [
+              "Bei Endometriose wächst Gewebe, das der Gebärmutterschleimhaut ähnelt, außerhalb der Gebärmutter – zum Beispiel am Bauchfell, an den Eierstöcken, am Darm oder an der Blase. Diese Herde reagieren auf die zyklischen Hormonschwankungen.",
+              "Anders als die Schleimhaut in der Gebärmutter kann das Gewebe nicht einfach mit der Periode abfließen. Es entstehen lokale Entzündungen, Narben und Verwachsungen, die Organe miteinander verkleben können."
+            ],
+            "en": [
+              "In endometriosis, tissue similar to the lining of the uterus grows outside the uterus – for example on the peritoneum, the ovaries, the bowel or the bladder. These lesions respond to cyclical hormone changes.",
+              "Unlike the uterine lining, this tissue cannot simply leave the body with the period. The result is local inflammation, scarring and adhesions that can bind organs together."
+            ]
+          }
+        },
+        {
+          "id": "chronisch-entzuendlich",
+          "heading": { "de": "Eine chronisch-entzündliche Erkrankung", "en": "A chronic inflammatory disease" },
+          "body": {
+            "de": [
+              "Endometriose wird heute als chronisch-entzündliche, östrogenabhängige Erkrankung verstanden. Die Herde bilden eigene Nervenfasern und Botenstoffe, die Schmerzen verstärken. Mit der Zeit kann das Nervensystem empfindlicher werden – Fachleute sprechen von zentraler Sensibilisierung.",
+              "Das erklärt, warum manche Betroffene auch außerhalb der Periode Schmerzen haben und warum Schmerzen nach einer Operation nicht immer vollständig verschwinden."
+            ],
+            "en": [
+              "Endometriosis is now understood as a chronic, inflammatory, oestrogen-dependent disease. Lesions develop their own nerve fibres and messenger substances that amplify pain. Over time the nervous system can become more sensitive – experts call this central sensitisation.",
+              "This explains why some people have pain outside their period, and why pain does not always disappear completely after surgery."
+            ]
+          },
+          "callout": {
+            "de": "Wichtig: Die Stärke der Schmerzen sagt nichts über die Ausdehnung der Erkrankung aus. Kleine Herde können starke Beschwerden verursachen – und umgekehrt.",
+            "en": "Important: the severity of pain says nothing about how widespread the disease is. Small lesions can cause severe symptoms – and vice versa."
+          }
+        },
+        {
+          "id": "formen",
+          "heading": { "de": "Die drei Hauptformen", "en": "The three main forms" },
+          "body": {
+            "de": ["Ärztinnen und Ärzte unterscheiden typischerweise drei Erscheinungsformen, die auch gemeinsam auftreten können:"],
+            "en": ["Doctors typically distinguish three forms, which can also occur together:"]
+          },
+          "list": {
+            "de": [
+              "Oberflächliche (peritoneale) Endometriose: kleine Herde auf dem Bauchfell – die häufigste Form.",
+              "Ovarielle Endometriome: mit altem Blut gefüllte Zysten am Eierstock, oft „Schokoladenzysten“ genannt.",
+              "Tief infiltrierende Endometriose: Herde, die mehr als 5 mm ins Gewebe wachsen, z. B. in Darm, Blase oder Bänder."
+            ],
+            "en": [
+              "Superficial (peritoneal) endometriosis: small lesions on the peritoneum – the most common form.",
+              "Ovarian endometriomas: cysts on the ovary filled with old blood, often called “chocolate cysts”.",
+              "Deep infiltrating endometriosis: lesions growing more than 5 mm into tissue, e.g. bowel, bladder or ligaments."
+            ]
+          }
+        },
+        {
+          "id": "adenomyose",
+          "heading": { "de": "Die „Schwester“: Adenomyose", "en": "The “sister condition”: adenomyosis" },
+          "body": {
+            "de": [
+              "Bei der Adenomyose wächst schleimhautähnliches Gewebe in die Muskelschicht der Gebärmutter. Sie tritt häufig gemeinsam mit Endometriose auf und verursacht ähnliche Beschwerden wie starke, schmerzhafte Blutungen.",
+              "Adenomyose lässt sich oft im Ultraschall oder MRT erkennen. Wenn du Symptome hast, lohnt es sich, gezielt danach zu fragen."
+            ],
+            "en": [
+              "In adenomyosis, lining-like tissue grows into the muscle layer of the uterus. It often occurs together with endometriosis and causes similar symptoms such as heavy, painful bleeding.",
+              "Adenomyosis can often be seen on ultrasound or MRI. If you have symptoms, it is worth asking about it specifically."
+            ]
+          }
+        },
+        {
+          "id": "ursachen",
+          "heading": { "de": "Was wir über die Ursachen wissen", "en": "What we know about the causes" },
+          "body": {
+            "de": [
+              "Die genauen Ursachen sind noch nicht geklärt. Diskutiert werden die rückwärts gerichtete Menstruation, Immunfaktoren, hormonelle Einflüsse und eine genetische Veranlagung. Große genetische Studien haben dutzende Risikoregionen im Erbgut identifiziert.",
+              "Klar ist: Endometriose ist nicht selbst verschuldet. Weder Lebensstil noch Stress „verursachen“ die Erkrankung."
+            ],
+            "en": [
+              "The exact causes are not yet known. Retrograde menstruation, immune factors, hormonal influences and genetic predisposition are all discussed. Large genetic studies have identified dozens of risk regions in the genome.",
+              "What is clear: endometriosis is not self-inflicted. Neither lifestyle nor stress “causes” the disease."
+            ]
+          }
+        }
+      ],
+      "sources": ["Zondervan_NEJM_2020", "DGGG_S2k_2020", "ESHRE_2022", "Rahmioglu_NatGenet_2023"]
+    },
+    {
+      "slug": "weg-zur-diagnose",
+      "tone": "teal",
+      "icon": "Stethoscope",
+      "date": "2026-11-12",
+      "category": { "de": "Diagnose", "en": "Diagnosis" },
+      "title": { "de": "Der lange Weg zur Diagnose – und wie du ihn verkürzen kannst", "en": "The long road to diagnosis – and how to shorten it" },
+      "excerpt": {
+        "de": "Im Schnitt dauert es Jahre bis zur Diagnose. Warum das so ist, welche Untersuchungen es gibt und was du selbst tun kannst.",
+        "en": "On average, diagnosis takes years. Why that is, which tests exist, and what you can do yourself."
+      },
+      "sections": [
+        {
+          "id": "warum-so-lange",
+          "heading": { "de": "Warum es so lange dauert", "en": "Why it takes so long" },
+          "body": {
+            "de": [
+              "Regelschmerzen gelten oft als „normal“. Viele Betroffene hören jahrelang, sie seien eben empfindlich. Dazu kommen unspezifische Symptome wie Verdauungsbeschwerden oder Erschöpfung, die zunächst anderen Erkrankungen zugeordnet werden.",
+              "Studien zeigen eine durchschnittliche Verzögerung von mehreren Jahren zwischen ersten Symptomen und Diagnose – mit großen Unterschieden zwischen Ländern und Versorgungssystemen."
+            ],
+            "en": [
+              "Period pain is often considered “normal”. Many people are told for years that they are simply sensitive. Non-specific symptoms such as digestive problems or fatigue are often attributed to other conditions first.",
+              "Studies show an average delay of several years between first symptoms and diagnosis – with big differences between countries and healthcare systems."
+            ]
+          }
+        },
+        {
+          "id": "untersuchungen",
+          "heading": { "de": "Welche Untersuchungen es gibt", "en": "Which examinations exist" },
+          "body": {
+            "de": [
+              "Aktuelle Leitlinien betonen, dass die Diagnose nicht mehr zwingend eine Operation erfordert. Eine Kombination aus Anamnese, gynäkologischer Untersuchung und Bildgebung kann bereits eine klinische Diagnose ermöglichen und eine Behandlung starten lassen."
+            ],
+            "en": [
+              "Current guidelines emphasise that diagnosis no longer necessarily requires surgery. A combination of medical history, gynaecological examination and imaging can already allow a clinical diagnosis and the start of treatment."
+            ]
+          },
+          "list": {
+            "de": [
+              "Ausführliches Gespräch über Zyklus, Schmerzen und Beschwerden",
+              "Gynäkologische Tastuntersuchung",
+              "Transvaginaler Ultraschall – bei erfahrenen Untersuchenden sehr aussagekräftig für Endometriome und tiefe Herde",
+              "MRT bei Verdacht auf tief infiltrierende Endometriose",
+              "Bauchspiegelung (Laparoskopie) mit Gewebeprobe – wenn nötig oder wenn ohnehin operiert wird"
+            ],
+            "en": [
+              "Detailed conversation about your cycle, pain and symptoms",
+              "Gynaecological palpation exam",
+              "Transvaginal ultrasound – very informative for endometriomas and deep lesions when done by experienced examiners",
+              "MRI if deep infiltrating endometriosis is suspected",
+              "Laparoscopy with biopsy – when necessary or when surgery is performed anyway"
+            ]
+          },
+          "callout": {
+            "de": "Ein unauffälliger Ultraschall schließt Endometriose nicht aus. Oberflächliche Herde sind in der Bildgebung oft unsichtbar.",
+            "en": "A normal ultrasound does not rule out endometriosis. Superficial lesions are often invisible on imaging."
+          }
+        },
+        {
+          "id": "selbst-tun",
+          "heading": { "de": "Was du selbst tun kannst", "en": "What you can do yourself" },
+          "body": {
+            "de": [
+              "Du kannst den Weg zur Diagnose aktiv verkürzen. Am wirksamsten sind gute Dokumentation und die Wahl der richtigen Anlaufstelle."
+            ],
+            "en": [
+              "You can actively shorten the road to diagnosis. Good documentation and choosing the right place to go are the most effective steps."
+            ]
+          },
+          "list": {
+            "de": [
+              "Führe 2–3 Monate ein Symptomtagebuch (z. B. mit unserem Tagebuch-Tool).",
+              "Notiere, welche Schmerzmittel du nimmst und wie gut sie wirken.",
+              "Frage gezielt: „Könnte das Endometriose oder Adenomyose sein?“",
+              "Lass dich bei anhaltendem Verdacht an ein zertifiziertes Endometriosezentrum überweisen.",
+              "Hol dir eine Zweitmeinung, wenn du dich nicht ernst genommen fühlst."
+            ],
+            "en": [
+              "Keep a symptom diary for 2–3 months (e.g. with our diary tool).",
+              "Write down which painkillers you take and how well they work.",
+              "Ask directly: “Could this be endometriosis or adenomyosis?”",
+              "If suspicion persists, ask for a referral to a certified endometriosis centre.",
+              "Get a second opinion if you do not feel taken seriously."
+            ]
+          }
+        },
+        {
+          "id": "zentren",
+          "heading": { "de": "Endometriosezentren", "en": "Endometriosis centres" },
+          "body": {
+            "de": [
+              "In Deutschland, Österreich und der Schweiz gibt es zertifizierte Endometriosezentren mit spezialisierter Diagnostik und interdisziplinären Teams. Eine Übersicht findest du bei der Endometriose-Vereinigung Deutschland."
+            ],
+            "en": [
+              "Germany, Austria and Switzerland have certified endometriosis centres with specialised diagnostics and interdisciplinary teams. The German Endometriosis Association provides an overview."
+            ]
+          }
+        }
+      ],
+      "sources": ["ESHRE_2022", "NICE_NG73_2024", "Guerriero_UltrasoundOG_2016", "Ballard_BJOG_2006"]
+    },
+    {
+      "slug": "arztgespraech-vorbereiten",
+      "tone": "yellow",
+      "icon": "MessageCircle",
+      "date": "2026-11-05",
+      "category": { "de": "Alltag", "en": "Everyday life" },
+      "title": { "de": "Gut vorbereitet ins Arztgespräch", "en": "Well prepared for your doctor's appointment" },
+      "excerpt": {
+        "de": "Mit der richtigen Vorbereitung wirst du eher ernst genommen. Konkrete Formulierungen, Fragen und eine Checkliste.",
+        "en": "With the right preparation you are more likely to be taken seriously. Concrete phrases, questions and a checklist."
+      },
+      "sections": [
+        {
+          "id": "vorher",
+          "heading": { "de": "Vor dem Termin", "en": "Before the appointment" },
+          "body": {
+            "de": [
+              "Arzttermine sind oft kurz. Je klarer du deine Beschwerden beschreiben kannst, desto schneller entsteht ein vollständiges Bild. Schreib dir das Wichtigste auf – in der Situation selbst vergisst man schnell Details."
+            ],
+            "en": [
+              "Appointments are often short. The more clearly you can describe your symptoms, the sooner a complete picture emerges. Write down the most important points – it is easy to forget details in the moment."
+            ]
+          },
+          "list": {
+            "de": [
+              "Wann haben die Beschwerden begonnen?",
+              "Wie stark sind die Schmerzen auf einer Skala von 0–10 – und an wie vielen Tagen pro Monat?",
+              "Schmerzen beim Sex, Stuhlgang oder Wasserlassen?",
+              "Fehltage in Schule, Studium oder Job?",
+              "Was hast du bereits ausprobiert, und was hat geholfen?"
+            ],
+            "en": [
+              "When did your symptoms start?",
+              "How strong is the pain on a 0–10 scale – and on how many days per month?",
+              "Pain during sex, bowel movements or urination?",
+              "Days missed at school, university or work?",
+              "What have you already tried, and what helped?"
+            ]
+          }
+        },
+        {
+          "id": "formulierungen",
+          "heading": { "de": "Formulierungen, die helfen", "en": "Phrases that help" },
+          "body": {
+            "de": [
+              "Beschreibe die Auswirkungen auf deinen Alltag, nicht nur die Schmerzen. „Ich kann an zwei Tagen pro Monat nicht arbeiten, obwohl ich Ibuprofen nehme“ ist für Ärztinnen und Ärzte aussagekräftiger als „Ich habe starke Regelschmerzen“.",
+              "Du darfst direkt fragen: „Ich möchte Endometriose abklären lassen. Welche Schritte schlagen Sie vor?“ Und wenn etwas abgelehnt wird: „Können Sie das bitte in meiner Akte dokumentieren?“"
+            ],
+            "en": [
+              "Describe the impact on your daily life, not just the pain. “I cannot work two days a month even though I take ibuprofen” tells a doctor more than “I have bad period pain”.",
+              "You are allowed to ask directly: “I would like endometriosis to be investigated. What steps do you suggest?” And if something is declined: “Could you please document that in my records?”"
+            ]
+          },
+          "callout": {
+            "de": "Du kennst deinen Körper am besten. Eine Begleitperson kann helfen, sich Dinge zu merken und dich zu unterstützen.",
+            "en": "You know your body best. Bringing someone along can help you remember things and support you."
+          }
+        },
+        {
+          "id": "fragen",
+          "heading": { "de": "Fragen zur Behandlung", "en": "Questions about treatment" },
+          "body": { "de": ["Wenn es um Therapieoptionen geht, helfen diese Fragen bei einer gemeinsamen Entscheidung:"], "en": ["When discussing treatment options, these questions support shared decision-making:"] },
+          "list": {
+            "de": [
+              "Welche Optionen gibt es – auch ohne Hormone oder OP?",
+              "Wie schnell wirkt die Behandlung, und woran merke ich, dass sie hilft?",
+              "Welche Nebenwirkungen sind häufig, welche selten aber wichtig?",
+              "Wie wirkt sich das auf einen späteren Kinderwunsch aus?",
+              "Wann sollten wir die Behandlung überprüfen?"
+            ],
+            "en": [
+              "What options are there – including without hormones or surgery?",
+              "How quickly does treatment work, and how will I know it is helping?",
+              "Which side effects are common, and which are rare but important?",
+              "How does this affect a future wish to have children?",
+              "When should we review the treatment?"
+            ]
+          }
+        }
+      ],
+      "sources": ["ESHRE_2022", "NICE_NG73_2024"]
+    },
+    {
+      "slug": "schmerzen-im-alltag",
+      "tone": "rose",
+      "icon": "Flame",
+      "date": "2026-10-28",
+      "category": { "de": "Selbsthilfe", "en": "Self-care" },
+      "title": { "de": "Schmerzmanagement im Alltag: Was wirklich hilft", "en": "Managing pain day to day: what really helps" },
+      "excerpt": {
+        "de": "Von Wärme über Bewegung bis zur richtigen Einnahme von Schmerzmitteln – evidenzbasierte Strategien für schlechte Tage.",
+        "en": "From heat and movement to taking painkillers correctly – evidence-based strategies for bad days."
+      },
+      "sections": [
+        {
+          "id": "schmerzmittel",
+          "heading": { "de": "Schmerzmittel richtig einsetzen", "en": "Using painkillers correctly" },
+          "body": {
+            "de": [
+              "Nicht-steroidale Antirheumatika (NSAR) wie Ibuprofen oder Naproxen hemmen Botenstoffe, die Schmerzen und Krämpfe auslösen. Sie wirken am besten, wenn sie früh eingenommen werden – also schon bei ersten Anzeichen oder kurz vor Beginn der Periode.",
+              "Halte dich an die Höchstdosis und sprich mit deiner Ärztin oder deinem Arzt, wenn du an vielen Tagen im Monat Schmerzmittel brauchst. Das ist ein wichtiges Signal, die Behandlung anzupassen."
+            ],
+            "en": [
+              "Non-steroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen or naproxen block messenger substances that cause pain and cramps. They work best when taken early – at the first signs or shortly before your period starts.",
+              "Stick to the maximum dose and talk to your doctor if you need painkillers on many days a month. That is an important signal to adjust treatment."
+            ]
+          }
+        },
+        {
+          "id": "waerme",
+          "heading": { "de": "Wärme und TENS", "en": "Heat and TENS" },
+          "body": {
+            "de": [
+              "Wärme entspannt die Muskulatur und kann Krämpfe lindern. In Studien zu Regelschmerzen war kontinuierliche, niedrige Wärme ähnlich wirksam wie gängige Schmerzmittel.",
+              "TENS-Geräte geben schwache elektrische Impulse über Klebeelektroden ab und können die Schmerzweiterleitung dämpfen. Sie sind rezeptfrei erhältlich und werden bei ärztlicher Verordnung teilweise von der Krankenkasse übernommen."
+            ],
+            "en": [
+              "Heat relaxes muscles and can ease cramps. In studies on period pain, continuous low-level heat was about as effective as common painkillers.",
+              "TENS devices deliver mild electrical pulses through adhesive pads and can dampen pain signalling. They are available without prescription and may be partly covered by health insurance when prescribed."
+            ]
+          }
+        },
+        {
+          "id": "bewegung",
+          "heading": { "de": "Sanfte Bewegung und Beckenboden", "en": "Gentle movement and pelvic floor" },
+          "body": {
+            "de": [
+              "Chronische Schmerzen führen oft zu einer verspannten Beckenbodenmuskulatur, die wiederum Schmerzen verstärkt. Spezialisierte Beckenboden-Physiotherapie kann diesen Kreislauf durchbrechen.",
+              "Regelmäßige, moderate Bewegung – Spaziergänge, Yoga, Schwimmen – wirkt entzündungshemmend und stimmungsaufhellend. An schlechten Tagen ist Ruhe aber völlig in Ordnung."
+            ],
+            "en": [
+              "Chronic pain often leads to a tense pelvic floor, which in turn amplifies pain. Specialised pelvic floor physiotherapy can break this cycle.",
+              "Regular moderate exercise – walking, yoga, swimming – has anti-inflammatory and mood-lifting effects. On bad days, however, rest is completely fine."
+            ]
+          }
+        },
+        {
+          "id": "notfallplan",
+          "heading": { "de": "Dein Plan für schlechte Tage", "en": "Your plan for bad days" },
+          "body": { "de": ["Ein vorbereiteter Plan nimmt Druck aus akuten Situationen:"], "en": ["A prepared plan takes the pressure off acute situations:"] },
+          "list": {
+            "de": [
+              "Schmerzmittel, Wärmflasche und bequeme Kleidung griffbereit halten",
+              "Mit Arbeitgeber oder Schule vorab über flexible Lösungen sprechen",
+              "Eine vertraute Person informieren, die einspringen kann",
+              "Atemübungen oder eine Entspannungs-App vorbereiten"
+            ],
+            "en": [
+              "Keep painkillers, a hot water bottle and comfortable clothing within reach",
+              "Discuss flexible arrangements with your employer or school in advance",
+              "Inform a trusted person who can step in",
+              "Have breathing exercises or a relaxation app ready"
+            ]
+          },
+          "callout": {
+            "de": "Sofort ärztliche Hilfe: bei plötzlichen, sehr starken Schmerzen, Fieber, Ohnmacht oder starker Blutung.",
+            "en": "Seek immediate medical help for sudden, very severe pain, fever, fainting or heavy bleeding."
+          }
+        }
+      ],
+      "sources": ["Marjoribanks_Cochrane_2015", "Harris_AJE_2013", "Williams_Cochrane_2012", "Akin_ObstetGynecol_2001", "Mira_EJOG_2015"]
+    },
+    {
+      "slug": "kinderwunsch",
+      "tone": "teal",
+      "icon": "Baby",
+      "date": "2026-10-15",
+      "category": { "de": "Kinderwunsch", "en": "Fertility" },
+      "title": { "de": "Endometriose und Kinderwunsch: Was du wissen solltest", "en": "Endometriosis and the wish to have children: what to know" },
+      "excerpt": {
+        "de": "Endometriose kann die Fruchtbarkeit beeinflussen – bedeutet aber nicht automatisch Unfruchtbarkeit. Ein realistischer Überblick.",
+        "en": "Endometriosis can affect fertility – but it does not automatically mean infertility. A realistic overview."
+      },
+      "sections": [
+        {
+          "id": "zusammenhang",
+          "heading": { "de": "Wie Endometriose die Fruchtbarkeit beeinflusst", "en": "How endometriosis affects fertility" },
+          "body": {
+            "de": [
+              "Entzündungen, Verwachsungen an Eileitern und Eierstöcken oder Endometriome können die Fruchtbarkeit einschränken. Schätzungen zufolge ist etwa ein Drittel bis die Hälfte der Betroffenen betroffen.",
+              "Gleichzeitig werden viele Menschen mit Endometriose auf natürlichem Weg schwanger. Die Diagnose allein ist kein Grund, die Familienplanung aufzugeben."
+            ],
+            "en": [
+              "Inflammation, adhesions on the fallopian tubes and ovaries, or endometriomas can reduce fertility. Estimates suggest about a third to half of those affected are impacted.",
+              "At the same time, many people with endometriosis conceive naturally. The diagnosis alone is no reason to give up family planning."
+            ]
+          }
+        },
+        {
+          "id": "optionen",
+          "heading": { "de": "Mögliche Wege", "en": "Possible paths" },
+          "body": { "de": ["Welche Option sinnvoll ist, hängt von Alter, Befund, Eizellreserve und Partnerfaktoren ab:"], "en": ["Which option makes sense depends on age, findings, ovarian reserve and partner factors:"] },
+          "list": {
+            "de": [
+              "Abwarten und natürlich versuchen – bei leichter Endometriose und jüngerem Alter",
+              "Operative Entfernung von Herden – kann bei bestimmten Befunden die Chancen verbessern",
+              "Insemination (IUI) – bei leichter Endometriose und offenen Eileitern",
+              "In-vitro-Fertilisation (IVF/ICSI) – bei höherem Alter, schweren Befunden oder nach erfolglosen Versuchen",
+              "Social Freezing – Einfrieren von Eizellen vor geplanten Operationen am Eierstock"
+            ],
+            "en": [
+              "Waiting and trying naturally – with mild endometriosis and younger age",
+              "Surgical removal of lesions – can improve chances with certain findings",
+              "Intrauterine insemination (IUI) – with mild endometriosis and open tubes",
+              "In vitro fertilisation (IVF/ICSI) – with older age, severe findings or after unsuccessful attempts",
+              "Egg freezing – before planned ovarian surgery"
+            ]
+          },
+          "callout": {
+            "de": "Operationen an Endometriomen können die Eizellreserve verringern. Lass dir vor einem Eingriff den AMH-Wert bestimmen und die Vor- und Nachteile erklären.",
+            "en": "Surgery on endometriomas can reduce ovarian reserve. Ask for your AMH level and an explanation of pros and cons before any procedure."
+          }
+        },
+        {
+          "id": "kosten",
+          "heading": { "de": "Kosten und Unterstützung", "en": "Costs and support" },
+          "body": {
+            "de": [
+              "In Deutschland übernehmen gesetzliche Krankenkassen unter bestimmten Voraussetzungen 50 % der Kosten für bis zu drei IVF-Zyklen; manche Kassen und Bundesländer zahlen zusätzlich. Unser Kostenrechner gibt dir einen Überblick.",
+              "Kinderwunschbehandlungen sind emotional belastend. Psychosoziale Beratung ist ausdrücklich empfohlen und oft kostenlos."
+            ],
+            "en": [
+              "In Germany, statutory health insurance covers 50% of costs for up to three IVF cycles under certain conditions; some insurers and federal states pay more. Our cost calculator gives you an overview.",
+              "Fertility treatment is emotionally demanding. Psychosocial counselling is explicitly recommended and often free."
+            ]
+          }
+        }
+      ],
+      "sources": ["ASRM_2022", "ESHRE_2022", "Donnez_Lancet_2004", "Zondervan_NEJM_2020"]
+    },
+    {
+      "slug": "psyche-und-endometriose",
+      "tone": "ink",
+      "icon": "Brain",
+      "date": "2026-10-02",
+      "category": { "de": "Psyche", "en": "Mental health" },
+      "title": { "de": "Endometriose und Psyche: Die unsichtbare Last", "en": "Endometriosis and mental health: the invisible burden" },
+      "excerpt": {
+        "de": "Chronische Schmerzen verändern das Leben. Warum psychische Gesundheit Teil der Behandlung ist – und wo du Unterstützung findest.",
+        "en": "Chronic pain changes lives. Why mental health is part of treatment – and where to find support."
+      },
+      "sections": [
+        {
+          "id": "belastung",
+          "heading": { "de": "Mehr als körperliche Schmerzen", "en": "More than physical pain" },
+          "body": {
+            "de": [
+              "Viele Betroffene berichten von Erschöpfung, Rückzug, Problemen in Beziehungen und Sorgen um Job oder Ausbildung. Dazu kommt oft die Erfahrung, jahrelang nicht ernst genommen worden zu sein.",
+              "Depressive Verstimmungen und Ängste treten bei chronischen Schmerzen häufiger auf. Das ist keine Schwäche, sondern eine nachvollziehbare Reaktion auf eine anhaltende Belastung."
+            ],
+            "en": [
+              "Many people report exhaustion, withdrawal, relationship problems and worries about work or education. Added to this is often the experience of not being taken seriously for years.",
+              "Low mood and anxiety are more common with chronic pain. This is not weakness but an understandable response to ongoing strain."
+            ]
+          }
+        },
+        {
+          "id": "schmerz-und-stress",
+          "heading": { "de": "Schmerz und Stress beeinflussen sich gegenseitig", "en": "Pain and stress influence each other" },
+          "body": {
+            "de": [
+              "Stress verursacht keine Endometriose, kann aber die Schmerzwahrnehmung verstärken. Umgekehrt erhöhen Schmerzen den Stress. Psychologische Verfahren setzen genau an diesem Kreislauf an.",
+              "Kognitive Verhaltenstherapie, Achtsamkeitsprogramme und Schmerzbewältigungstrainings können helfen, besser mit Schmerzen umzugehen und Lebensqualität zurückzugewinnen."
+            ],
+            "en": [
+              "Stress does not cause endometriosis but can amplify pain perception. Conversely, pain increases stress. Psychological approaches target exactly this cycle.",
+              "Cognitive behavioural therapy, mindfulness programmes and pain coping training can help you manage pain better and regain quality of life."
+            ]
+          }
+        },
+        {
+          "id": "unterstuetzung",
+          "heading": { "de": "Wo du Unterstützung findest", "en": "Where to find support" },
+          "body": { "de": ["Du musst das nicht allein tragen:"], "en": ["You do not have to carry this alone:"] },
+          "list": {
+            "de": [
+              "Psychotherapie – in Deutschland über die Terminservicestellen (116 117) erreichbar",
+              "Selbsthilfegruppen der Endometriose-Vereinigung, vor Ort und online",
+              "Multimodale Schmerztherapie in spezialisierten Zentren",
+              "Gespräche mit Menschen, denen du vertraust"
+            ],
+            "en": [
+              "Psychotherapy – in Germany accessible via the appointment service (116 117)",
+              "Support groups of the Endometriosis Association, in person and online",
+              "Multimodal pain therapy in specialised centres",
+              "Conversations with people you trust"
+            ]
+          },
+          "callout": {
+            "de": "In einer akuten Krise: Telefonseelsorge 0800 111 0 111 oder 0800 111 0 222 – kostenlos, anonym, rund um die Uhr. Im Notfall 112.",
+            "en": "In an acute crisis (Germany): Telefonseelsorge 0800 111 0 111 or 0800 111 0 222 – free, anonymous, 24/7. In an emergency call 112."
+          }
+        }
+      ],
+      "sources": ["Moradi_IJCP_2014", "Williams_Cochrane_2012", "ESHRE_2022"]
+    }
+  ]
+}

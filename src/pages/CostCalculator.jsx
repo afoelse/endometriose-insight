@@ -6,6 +6,8 @@ import CostTable from '../components/features/CostTable.jsx';
 import Card from '../components/ui/Card.jsx';
 import SourceButton from '../components/features/SourceButton.jsx';
 import usePDFExport from '../hooks/usePDFExport.js';
+import PageHeader from '../components/ui/PageHeader.jsx';
+import { Calculator } from 'lucide-react';
 
 export default function CostCalculator() {
   const { t, i18n } = useTranslation();
@@ -52,10 +54,9 @@ export default function CostCalculator() {
   }, [selectedTreatments, months, lang, t]);
 
   return (
-    <div className="max-w-content mx-auto px-4 md:px-6 py-12">
-      <header className="text-center max-w-text mx-auto mb-10">
-        <h1 className="font-display font-bold text-3xl md:text-4xl text-text">{t('calculator.pageTitle')}</h1>
-      </header>
+    <div>
+      <PageHeader eyebrow={t('nav.guides')} icon={Calculator} title={t('calculator.pageTitle')} intro={t('pageIntro.costCalc')} />
+      <div className="container-page py-16">
 
       <div className="grid lg:grid-cols-[380px_1fr] gap-10">
         <Card>
@@ -71,7 +72,7 @@ export default function CostCalculator() {
               <div className="grid sm:grid-cols-2 gap-4">
                 {rows.map((row) => (
                   <Card key={row.id}>
-                    <p className="font-display font-semibold text-text mb-2">📋 {row.name}</p>
+                    <p className="font-display font-semibold text-text mb-2">{row.name}</p>
                     <div className="text-sm space-y-1">
                       <p>
                         <span className="text-text-muted">{t('costs.gkv')}: </span>
@@ -81,7 +82,7 @@ export default function CostCalculator() {
                         <span className="text-text-muted">{t('costs.selfPay')}: </span>
                         <span className="font-mono font-medium text-accent">€{row.selfAnnual.toLocaleString()} / {t('costs.annual')}</span>
                       </p>
-                      <p className="text-text-muted">📈 {t('treatments.efficacy')}: {row.efficacyLabel}</p>
+                      <p className="text-text-muted">{t('treatments.efficacy')}: {row.efficacyLabel}</p>
                       <p className="text-text-muted">⏱️ {t('treatments.onset')}: {row.onsetLabel}</p>
                     </div>
                   </Card>
@@ -99,7 +100,7 @@ export default function CostCalculator() {
           )}
 
           <Card className="bg-bg-section border-none">
-            <p className="font-display font-semibold text-text mb-2">💡 {t('calculator.disclaimerTitle')}</p>
+            <p className="font-display font-semibold text-text mb-2">{t('calculator.disclaimerTitle')}</p>
             <ul className="text-sm text-text-muted space-y-1 list-disc list-inside">
               <li>{t('calculator.disclaimer1')}</li>
               <li>{t('calculator.disclaimer2')}</li>
@@ -111,6 +112,7 @@ export default function CostCalculator() {
 
           <SourceButton ids={['DGGG_S2k_2020', 'ESHRE_2022']} />
         </div>
+      </div>
       </div>
     </div>
   );

@@ -6,6 +6,8 @@ import DecisionTree from '../components/features/DecisionTree.jsx';
 import SymptomDiary from '../components/features/SymptomDiary.jsx';
 import Checklist from '../components/features/Checklist.jsx';
 import Resources from '../components/features/Resources.jsx';
+import PageHeader from '../components/ui/PageHeader.jsx';
+import { Wrench } from 'lucide-react';
 
 const TOOL_KEYS = ['symptomChecker', 'decisionTree', 'diary', 'checklist', 'resources'];
 
@@ -16,12 +18,11 @@ export default function Tools() {
   const tabs = TOOL_KEYS.map((key) => ({ id: key, label: t(`tools.${key}.title`) }));
 
   return (
-    <div className="max-w-content mx-auto px-4 md:px-6 py-12">
-      <header className="text-center max-w-text mx-auto mb-8">
-        <h1 className="font-display font-bold text-3xl md:text-4xl text-text">{t('tools.pageTitle')}</h1>
-      </header>
+    <div>
+      <PageHeader eyebrow={t('nav.tools')} icon={Wrench} title={t('tools.pageTitle')} intro={t('pageIntro.tools')} />
+      <div className="container-page py-16">
 
-      <Tabs tabs={tabs} active={active} onChange={setActive} className="justify-center mb-10" />
+      <Tabs tabs={tabs} active={active} onChange={setActive} className="mb-8" />
 
       <div>
         {active === 'symptomChecker' && <SymptomChecker />}
@@ -34,6 +35,7 @@ export default function Tools() {
         {active === 'diary' && <SymptomDiary />}
         {active === 'checklist' && <Checklist extended />}
         {active === 'resources' && <Resources />}
+      </div>
       </div>
     </div>
   );

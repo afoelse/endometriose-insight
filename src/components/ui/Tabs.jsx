@@ -1,22 +1,26 @@
 export default function Tabs({ tabs, active, onChange, className = '' }) {
   return (
-    <div className={`flex flex-wrap gap-2 ${className}`} role="tablist">
-      {tabs.map((tab) => (
-        <button
-          key={tab.id}
-          type="button"
-          role="tab"
-          aria-selected={active === tab.id}
-          onClick={() => onChange(tab.id)}
-          className={`px-4 py-2 rounded-full text-sm font-display font-medium transition-colors duration-200
-            focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary
-            ${active === tab.id
-              ? 'bg-primary text-white'
-              : 'bg-bg-section text-text-muted hover:bg-primary-light/30'}`}
-        >
-          {tab.label}
-        </button>
-      ))}
+    <div className={`flex ${className}`}>
+      <div
+        className="inline-flex max-w-full gap-1 overflow-x-auto rounded-md border border-border bg-bg-card p-1 shadow-sm"
+        role="tablist"
+      >
+        {tabs.map((tab) => (
+          <button
+            key={tab.id}
+            type="button"
+            role="tab"
+            aria-selected={active === tab.id}
+            onClick={() => onChange(tab.id)}
+            className={`h-10 shrink-0 whitespace-nowrap px-4 rounded-sm text-sm font-display font-semibold transition-colors duration-200
+              ${active === tab.id
+                ? 'bg-ink text-white'
+                : 'text-text-muted hover:bg-bg-section hover:text-ink'}`}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </div>
     </div>
   );
 }

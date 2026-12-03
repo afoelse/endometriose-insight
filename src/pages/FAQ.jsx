@@ -4,6 +4,8 @@ import { Search } from 'lucide-react';
 import faqData from '../data/faq.json';
 import { Accordion, AccordionItem } from '../components/ui/Accordion.jsx';
 import SourceButton from '../components/features/SourceButton.jsx';
+import PageHeader from '../components/ui/PageHeader.jsx';
+import { HelpCircle } from 'lucide-react';
 
 export default function FAQ() {
   const { t, i18n } = useTranslation();
@@ -21,10 +23,9 @@ export default function FAQ() {
   }, [query, lang]);
 
   return (
-    <div className="max-w-content mx-auto px-4 md:px-6 py-12">
-      <header className="text-center max-w-text mx-auto mb-8">
-        <h1 className="font-display font-bold text-3xl md:text-4xl text-text">{t('faq.pageTitle')}</h1>
-      </header>
+    <div>
+      <PageHeader eyebrow={t('nav.faq')} icon={HelpCircle} title={t('faq.pageTitle')} intro={t('pageIntro.faq')} />
+      <div className="container-page py-16">
 
       <div className="max-w-2xl mx-auto mb-8">
         <div className="relative">
@@ -47,7 +48,7 @@ export default function FAQ() {
         ) : (
           <Accordion>
             {filtered.map((f) => (
-              <AccordionItem key={f.id} title={`❓ ${f.question[lang]}`}>
+              <AccordionItem key={f.id} title={f.question[lang]}>
                 <p className="font-medium text-text mb-2">▶ {f.short[lang]}</p>
                 <p className="mb-3">▼ {f.detail[lang]}</p>
                 <SourceButton ids={f.sources} />
@@ -55,6 +56,7 @@ export default function FAQ() {
             ))}
           </Accordion>
         )}
+      </div>
       </div>
     </div>
   );

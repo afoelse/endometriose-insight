@@ -1,0 +1,93 @@
+{
+  "principles": [
+    {
+      "icon": "Leaf",
+      "title": { "de": "Mediterran & pflanzenbetont", "en": "Mediterranean & plant-forward" },
+      "text": {
+        "de": "Viel Gemüse, Obst, Hülsenfrüchte, Vollkorn, Nüsse und Olivenöl. Dieses Muster wirkt entzündungsdämpfend und ist für die allgemeine Gesundheit am besten belegt.",
+        "en": "Plenty of vegetables, fruit, legumes, whole grains, nuts and olive oil. This pattern dampens inflammation and has the best evidence for overall health."
+      }
+    },
+    {
+      "icon": "Fish",
+      "title": { "de": "Omega-3-Fettsäuren", "en": "Omega-3 fatty acids" },
+      "text": {
+        "de": "Fetter Seefisch (Lachs, Hering, Makrele), Leinöl, Walnüsse und Chiasamen liefern Omega-3. In Beobachtungsstudien war eine hohe Zufuhr mit geringerem Endometriose-Risiko verbunden.",
+        "en": "Oily fish (salmon, herring, mackerel), flaxseed oil, walnuts and chia seeds provide omega-3. In observational studies, high intake was linked to lower endometriosis risk."
+      }
+    },
+    {
+      "icon": "Wheat",
+      "title": { "de": "Ballaststoffe für den Darm", "en": "Fibre for the gut" },
+      "text": {
+        "de": "Ballaststoffe fördern eine gesunde Darmflora und unterstützen die Ausscheidung überschüssiger Östrogene. Steigere die Menge langsam, wenn du zu Blähungen neigst.",
+        "en": "Fibre supports a healthy gut microbiome and helps excrete excess oestrogen. Increase intake slowly if you are prone to bloating."
+      }
+    },
+    {
+      "icon": "NotebookPen",
+      "title": { "de": "Individuelle Auslöser finden", "en": "Find your personal triggers" },
+      "text": {
+        "de": "Viele Betroffene haben Darmbeschwerden („Endo-Belly“). Ein Ernährungs- und Symptomtagebuch hilft, persönliche Auslöser zu erkennen, statt pauschal Lebensmittel zu streichen.",
+        "en": "Many people have bowel symptoms (“endo belly”). A food and symptom diary helps identify personal triggers instead of cutting foods across the board."
+      }
+    }
+  ],
+  "foods": {
+    "more": [
+      { "name": { "de": "Gemüse & Blattgrün", "en": "Vegetables & leafy greens" }, "why": { "de": "Antioxidantien, Folat, Ballaststoffe", "en": "Antioxidants, folate, fibre" }, "evidence": "moderate" },
+      { "name": { "de": "Fetter Seefisch", "en": "Oily fish" }, "why": { "de": "Omega-3 (EPA/DHA), Vitamin D", "en": "Omega-3 (EPA/DHA), vitamin D" }, "evidence": "moderate" },
+      { "name": { "de": "Hülsenfrüchte", "en": "Legumes" }, "why": { "de": "Pflanzliches Eiweiß, Ballaststoffe, Magnesium", "en": "Plant protein, fibre, magnesium" }, "evidence": "low" },
+      { "name": { "de": "Vollkorn & Hafer", "en": "Whole grains & oats" }, "why": { "de": "Ballaststoffe, B-Vitamine, stabiler Blutzucker", "en": "Fibre, B vitamins, stable blood sugar" }, "evidence": "low" },
+      { "name": { "de": "Nüsse & Samen", "en": "Nuts & seeds" }, "why": { "de": "Gesunde Fette, Magnesium, Vitamin E", "en": "Healthy fats, magnesium, vitamin E" }, "evidence": "low" },
+      { "name": { "de": "Olivenöl (nativ extra)", "en": "Extra virgin olive oil" }, "why": { "de": "Entzündungshemmende Polyphenole", "en": "Anti-inflammatory polyphenols" }, "evidence": "low" },
+      { "name": { "de": "Beeren & Zitrusfrüchte", "en": "Berries & citrus" }, "why": { "de": "Vitamin C, Polyphenole", "en": "Vitamin C, polyphenols" }, "evidence": "low" }
+    ],
+    "less": [
+      { "name": { "de": "Rotes & verarbeitetes Fleisch", "en": "Red & processed meat" }, "why": { "de": "Hoher Konsum war mit erhöhtem Risiko verbunden", "en": "High intake was linked to higher risk" }, "evidence": "moderate" },
+      { "name": { "de": "Transfette", "en": "Trans fats" }, "why": { "de": "In Frittiertem & Fertiggebäck; mit höherem Risiko assoziiert", "en": "In fried food & packaged baked goods; associated with higher risk" }, "evidence": "moderate" },
+      { "name": { "de": "Alkohol", "en": "Alcohol" }, "why": { "de": "Kann Östrogenspiegel und Entzündung erhöhen", "en": "May increase oestrogen levels and inflammation" }, "evidence": "low" },
+      { "name": { "de": "Stark verarbeitete Lebensmittel", "en": "Ultra-processed foods" }, "why": { "de": "Viel Zucker, Salz, ungünstige Fette", "en": "High in sugar, salt, unfavourable fats" }, "evidence": "low" },
+      { "name": { "de": "Koffein (in großen Mengen)", "en": "Caffeine (in large amounts)" }, "why": { "de": "Daten widersprüchlich; bei Darmbeschwerden testen", "en": "Data mixed; test if you have bowel symptoms" }, "evidence": "verylow" }
+    ]
+  },
+  "supplements": [
+    { "name": { "de": "Vitamin D", "en": "Vitamin D" }, "evidence": "low", "note": { "de": "Bei nachgewiesenem Mangel sinnvoll. Für Schmerzlinderung uneinheitliche Ergebnisse. Spiegel vorher bestimmen lassen.", "en": "Useful if deficiency is confirmed. Mixed results for pain relief. Have your level checked first." } },
+    { "name": { "de": "Omega-3 (Fischöl/Algenöl)", "en": "Omega-3 (fish/algae oil)" }, "evidence": "low", "note": { "de": "Kleine Studien zeigen mögliche Schmerzreduktion bei Regelschmerzen. Vorsicht bei Blutverdünnern.", "en": "Small studies suggest possible pain reduction for period pain. Caution with blood thinners." } },
+    { "name": { "de": "Magnesium", "en": "Magnesium" }, "evidence": "verylow", "note": { "de": "Kann bei Muskelkrämpfen helfen; für Endometriose kaum untersucht. Hohe Dosen führen zu Durchfall.", "en": "May help muscle cramps; barely studied for endometriosis. High doses cause diarrhoea." } },
+    { "name": { "de": "Kurkuma / Curcumin", "en": "Turmeric / curcumin" }, "evidence": "verylow", "note": { "de": "Entzündungshemmend im Labor, klinische Daten fehlen. Wechselwirkungen mit Medikamenten möglich.", "en": "Anti-inflammatory in the lab, clinical data lacking. Possible interactions with medication." } },
+    { "name": { "de": "N-Acetylcystein (NAC)", "en": "N-acetylcysteine (NAC)" }, "evidence": "verylow", "note": { "de": "Erste kleine Studien zu Endometriomen, Ergebnisse noch nicht ausreichend belastbar.", "en": "First small studies on endometriomas, results not yet robust." } }
+  ],
+  "day": [
+    { "meal": { "de": "Frühstück", "en": "Breakfast" }, "idea": { "de": "Haferflocken mit Beeren, Walnüssen und geschrotetem Leinsamen", "en": "Oats with berries, walnuts and ground flaxseed" } },
+    { "meal": { "de": "Mittagessen", "en": "Lunch" }, "idea": { "de": "Linsen-Bowl mit Ofengemüse, Spinat, Feta und Olivenöl-Zitronen-Dressing", "en": "Lentil bowl with roasted vegetables, spinach, feta and olive oil lemon dressing" } },
+    { "meal": { "de": "Snack", "en": "Snack" }, "idea": { "de": "Naturjoghurt oder Sojajoghurt mit Kiwi und Kürbiskernen", "en": "Plain or soy yoghurt with kiwi and pumpkin seeds" } },
+    { "meal": { "de": "Abendessen", "en": "Dinner" }, "idea": { "de": "Ofenlachs mit Süßkartoffel und Brokkoli; vegetarisch: Tofu mit Sesam", "en": "Baked salmon with sweet potato and broccoli; vegetarian: tofu with sesame" } },
+    { "meal": { "de": "Getränke", "en": "Drinks" }, "idea": { "de": "Wasser, Ingwer- oder Kamillentee; Kaffee in Maßen", "en": "Water, ginger or chamomile tea; coffee in moderation" } }
+  ],
+  "myths": [
+    {
+      "myth": { "de": "„Glutenfrei heilt Endometriose.“", "en": "“Going gluten-free cures endometriosis.”" },
+      "fact": { "de": "Eine Befragung zeigte Besserung bei manchen Betroffenen, aber es gibt keine kontrollierten Studien. Ohne Zöliakie ist ein dauerhafter Verzicht nicht nötig – ein begleiteter Test kann sinnvoll sein.", "en": "One survey showed improvement in some people, but there are no controlled trials. Without coeliac disease a permanent ban is not necessary – a supervised trial may be worthwhile." }
+    },
+    {
+      "myth": { "de": "„Soja ist wegen der Phytoöstrogene gefährlich.“", "en": "“Soy is dangerous because of phytoestrogens.”" },
+      "fact": { "de": "Phytoöstrogene wirken deutlich schwächer als körpereigenes Östrogen. Normale Mengen Soja gelten nach aktuellem Wissen als unbedenklich.", "en": "Phytoestrogens are far weaker than the body's own oestrogen. Normal amounts of soy are considered safe based on current knowledge." }
+    },
+    {
+      "myth": { "de": "„Milchprodukte müssen komplett weg.“", "en": "“Dairy must go completely.”" },
+      "fact": { "de": "Einige Beobachtungsdaten deuten sogar auf ein geringeres Risiko bei höherem Milchkonsum hin. Streiche Milch nur, wenn du eine Unverträglichkeit bemerkst.", "en": "Some observational data even suggest lower risk with higher dairy intake. Only cut dairy if you notice an intolerance." }
+    },
+    {
+      "myth": { "de": "„Mit der richtigen Diät verschwindet die Endometriose.“", "en": "“The right diet makes endometriosis disappear.”" },
+      "fact": { "de": "Ernährung kann Beschwerden lindern und das Wohlbefinden verbessern, ersetzt aber keine medizinische Behandlung.", "en": "Diet can ease symptoms and improve wellbeing, but it does not replace medical treatment." }
+    }
+  ],
+  "fodmap": {
+    "title": { "de": "Low-FODMAP bei Darmbeschwerden", "en": "Low-FODMAP for bowel symptoms" },
+    "text": {
+      "de": "FODMAPs sind schwer verdauliche Kohlenhydrate (z. B. in Zwiebeln, Knoblauch, Weizen, Hülsenfrüchten, manchem Obst). Bei Betroffenen mit Reizdarm-ähnlichen Beschwerden besserten sich in einer Studie die Symptome unter einer Low-FODMAP-Ernährung deutlich. Wichtig: Die Diät ist nur für 2–6 Wochen gedacht, danach werden Lebensmittel schrittweise wieder eingeführt – idealerweise mit ernährungstherapeutischer Begleitung.",
+      "en": "FODMAPs are poorly digestible carbohydrates (e.g. in onions, garlic, wheat, legumes, some fruit). In people with IBS-like symptoms, one study found clear improvement on a low-FODMAP diet. Important: the diet is meant for only 2–6 weeks, after which foods are gradually reintroduced – ideally with support from a dietitian."
+    }
+  }
+}

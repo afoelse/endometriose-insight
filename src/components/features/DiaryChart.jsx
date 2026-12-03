@@ -8,7 +8,7 @@ function daysInMonth(year, month) {
   return new Date(year, month + 1, 0).getDate();
 }
 
-const PAIN_COLORS = ['#F0EBF8', '#DDD6F0', '#B49DD4', '#7C5CBF', '#5A3D9A'];
+const PAIN_COLORS = ['#F1ECFE', '#C4B5FD', '#8B5CF6', '#5B21B6', '#3B0F7A'];
 
 function painColor(pain) {
   if (pain == null) return PAIN_COLORS[0];

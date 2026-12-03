@@ -1,15 +1,23 @@
+import { lazy } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/layout/Layout.jsx';
 import Home from './pages/Home.jsx';
-import WhatIsEndo from './pages/WhatIsEndo.jsx';
-import Diagnostics from './pages/Diagnostics.jsx';
-import Treatments from './pages/Treatments.jsx';
-import CostCalculator from './pages/CostCalculator.jsx';
-import Tools from './pages/Tools.jsx';
-import FAQ from './pages/FAQ.jsx';
-import Impressum from './pages/Impressum.jsx';
-import Datenschutz from './pages/Datenschutz.jsx';
-import Quellen from './pages/Quellen.jsx';
+
+// Route-level code splitting keeps the initial bundle small (Recharts, jsPDF etc. load on demand).
+const WhatIsEndo = lazy(() => import('./pages/WhatIsEndo.jsx'));
+const Diagnostics = lazy(() => import('./pages/Diagnostics.jsx'));
+const Treatments = lazy(() => import('./pages/Treatments.jsx'));
+const CostCalculator = lazy(() => import('./pages/CostCalculator.jsx'));
+const Tools = lazy(() => import('./pages/Tools.jsx'));
+const FAQ = lazy(() => import('./pages/FAQ.jsx'));
+const Articles = lazy(() => import('./pages/Articles.jsx'));
+const ArticleReader = lazy(() => import('./pages/ArticleReader.jsx'));
+const Nutrition = lazy(() => import('./pages/Nutrition.jsx'));
+const Products = lazy(() => import('./pages/Products.jsx'));
+const Impressum = lazy(() => import('./pages/Impressum.jsx'));
+const Datenschutz = lazy(() => import('./pages/Datenschutz.jsx'));
+const Quellen = lazy(() => import('./pages/Quellen.jsx'));
+const NotFound = lazy(() => import('./pages/NotFound.jsx'));
 
 function App() {
   return (
@@ -22,9 +30,14 @@ function App() {
         <Route path="/kostenrechner" element={<CostCalculator />} />
         <Route path="/tools" element={<Tools />} />
         <Route path="/faq" element={<FAQ />} />
+        <Route path="/artikel" element={<Articles />} />
+        <Route path="/artikel/:slug" element={<ArticleReader />} />
+        <Route path="/ernaehrung" element={<Nutrition />} />
+        <Route path="/produkte" element={<Products />} />
         <Route path="/impressum" element={<Impressum />} />
         <Route path="/datenschutz" element={<Datenschutz />} />
         <Route path="/quellen" element={<Quellen />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   );

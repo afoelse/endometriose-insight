@@ -1,0 +1,181 @@
+{
+  "categories": ["all", "pain", "period", "comfort", "digital", "movement"],
+  "products": [
+    {
+      "id": "heat-classic",
+      "category": "pain",
+      "icon": "Flame",
+      "name": { "de": "Wärmflasche & Kirschkernkissen", "en": "Hot water bottle & cherry stone pillow" },
+      "desc": { "de": "Der Klassiker: entspannt die Muskulatur und lindert Krämpfe – günstig und sofort verfügbar.", "en": "The classic: relaxes muscles and eases cramps – cheap and instantly available." },
+      "lookFor": {
+        "de": ["Bezug aus Stoff gegen Verbrennungen", "Wärmflasche nicht mit kochendem Wasser füllen", "Längliche Form für Bauch und Rücken"],
+        "en": ["Fabric cover to prevent burns", "Don't fill with boiling water", "Elongated shape for belly and back"]
+      },
+      "price": "€",
+      "evidence": "moderate",
+      "caution": { "de": "Nie direkt auf die Haut und nicht beim Einschlafen auf höchster Stufe – Verbrennungsgefahr (Erythema ab igne).", "en": "Never directly on skin and not on the highest setting while falling asleep – burn risk (erythema ab igne)." }
+    },
+    {
+      "id": "heat-patch",
+      "category": "pain",
+      "icon": "Thermometer",
+      "name": { "de": "Selbstwärmende Wärmepflaster", "en": "Self-heating heat patches" },
+      "desc": { "de": "Kleben unter der Kleidung und geben mehrere Stunden konstante, niedrige Wärme ab – ideal unterwegs.", "en": "Stick under clothing and deliver constant low-level heat for hours – ideal on the go." },
+      "lookFor": {
+        "de": ["Wärmedauer von 8–12 Stunden", "Hautfreundlicher Kleber", "Dünn genug für Alltagskleidung"],
+        "en": ["8–12 hours of warmth", "Skin-friendly adhesive", "Thin enough for everyday clothes"]
+      },
+      "price": "€",
+      "evidence": "moderate",
+      "caution": { "de": "Nicht mit anderen Wärmequellen kombinieren, nicht auf gereizter Haut verwenden.", "en": "Do not combine with other heat sources; do not use on irritated skin." }
+    },
+    {
+      "id": "heat-belt",
+      "category": "pain",
+      "icon": "Zap",
+      "name": { "de": "Elektrischer Wärmegürtel", "en": "Electric heat belt" },
+      "desc": { "de": "Akkubetriebene Gürtel mit regelbarer Temperatur, teilweise mit Vibrationsmassage – mobil einsetzbar.", "en": "Battery-powered belts with adjustable temperature, some with vibration massage – usable on the move." },
+      "lookFor": {
+        "de": ["Mehrere Temperaturstufen & Abschaltautomatik", "Waschbarer Bezug", "CE-Kennzeichnung"],
+        "en": ["Several temperature levels & auto shut-off", "Washable cover", "CE marking"]
+      },
+      "price": "€€",
+      "evidence": "low",
+      "caution": { "de": "Auf Abschaltautomatik achten.", "en": "Make sure it has an auto shut-off." }
+    },
+    {
+      "id": "tens",
+      "category": "pain",
+      "icon": "Activity",
+      "name": { "de": "TENS-Gerät", "en": "TENS device" },
+      "desc": { "de": "Sendet schwache elektrische Impulse über Klebeelektroden und kann die Schmerzweiterleitung dämpfen. In einer Studie zu tiefer Endometriose ergänzend wirksam.", "en": "Sends mild electrical pulses through adhesive pads and can dampen pain signalling. Shown to be a useful add-on in a study on deep endometriosis." },
+      "lookFor": {
+        "de": ["Medizinprodukt mit CE-Kennzeichnung", "Programme speziell für Regel-/Unterleibsschmerzen", "Nachkaufbare Elektroden"],
+        "en": ["Medical device with CE marking", "Programmes for period/pelvic pain", "Replacement pads available"]
+      },
+      "price": "€€",
+      "evidence": "moderate",
+      "insurance": { "de": "Kann ärztlich verordnet werden (Hilfsmittelverzeichnis) – frag deine Krankenkasse.", "en": "Can be prescribed by a doctor in Germany (aids directory) – ask your insurer." },
+      "caution": { "de": "Nicht bei Herzschrittmacher, in der Schwangerschaft nur nach ärztlicher Rücksprache.", "en": "Not with a pacemaker; during pregnancy only after medical advice." }
+    },
+    {
+      "id": "period-underwear",
+      "category": "period",
+      "icon": "Shirt",
+      "name": { "de": "Periodenunterwäsche", "en": "Period underwear" },
+      "desc": { "de": "Saugfähige Slips, die Binden ersetzen oder ergänzen – angenehm bei Schmerzen, wenn Tampons oder Tassen unangenehm sind.", "en": "Absorbent underwear that replaces or supplements pads – comfortable when tampons or cups are painful." },
+      "lookFor": {
+        "de": ["Saugstärke passend zur Blutung (heavy/overnight)", "Unabhängig geprüft auf Schadstoffe (z. B. OEKO-TEX)", "Hoher Bund für Druckentlastung"],
+        "en": ["Absorbency matched to your flow (heavy/overnight)", "Independently tested for harmful substances (e.g. OEKO-TEX)", "High waist to relieve pressure"]
+      },
+      "price": "€€",
+      "evidence": "na"
+    },
+    {
+      "id": "cup",
+      "category": "period",
+      "icon": "Droplet",
+      "name": { "de": "Menstruationstasse", "en": "Menstrual cup" },
+      "desc": { "de": "Wiederverwendbare Silikontasse – nachhaltig und günstig auf Dauer. Bei starken Unterleibsschmerzen nicht für alle geeignet.", "en": "Reusable silicone cup – sustainable and cheap in the long run. Not suitable for everyone with severe pelvic pain." },
+      "lookFor": {
+        "de": ["Weiches medizinisches Silikon", "Größe nach Blutungsstärke und Beckenboden", "Ggf. Disc-Variante bei tiefem Muttermund"],
+        "en": ["Soft medical-grade silicone", "Size by flow and pelvic floor", "Consider a disc if your cervix is low"]
+      },
+      "price": "€",
+      "evidence": "na",
+      "caution": { "de": "Mit Hormonspirale/Kupferspirale: Sog beim Entfernen kann die Spirale verschieben – vorher mit der Gynäkologin besprechen. Bei Schmerzen beim Einführen lieber Alternativen wählen.", "en": "With a hormonal/copper IUD: suction during removal can dislodge the IUD – discuss with your gynaecologist first. If insertion is painful, choose alternatives." }
+    },
+    {
+      "id": "pads",
+      "category": "period",
+      "icon": "Layers",
+      "name": { "de": "Binden & Tampons aus Bio-Baumwolle", "en": "Organic cotton pads & tampons" },
+      "desc": { "de": "Eine Option bei empfindlicher, gereizter Haut. Nachtbinden mit Flügeln geben Sicherheit bei starker Blutung.", "en": "An option for sensitive, irritated skin. Night pads with wings give security with heavy bleeding." },
+      "lookFor": {
+        "de": ["Ohne Duftstoffe", "Passende Saugstärke – Tampons so klein wie möglich", "Tampons spätestens nach 8 Stunden wechseln"],
+        "en": ["Fragrance-free", "Right absorbency – tampons as small as possible", "Change tampons within 8 hours"]
+      },
+      "price": "€",
+      "evidence": "na"
+    },
+    {
+      "id": "clothing",
+      "category": "comfort",
+      "icon": "Shirt",
+      "name": { "de": "Bequeme Kleidung für „Endo-Belly“", "en": "Comfortable clothing for “endo belly”" },
+      "desc": { "de": "Weiche, dehnbare Bünde und lockere Schnitte nehmen Druck vom aufgeblähten Bauch.", "en": "Soft, stretchy waistbands and loose cuts take pressure off a bloated belly." },
+      "lookFor": {
+        "de": ["Breite, weiche Bündchen statt Knopf", "Atmungsaktive Naturfasern", "High-Waist-Leggings mit wenig Kompression"],
+        "en": ["Wide, soft waistbands instead of buttons", "Breathable natural fibres", "High-waist leggings with light compression"]
+      },
+      "price": "€–€€",
+      "evidence": "na"
+    },
+    {
+      "id": "pillow",
+      "category": "comfort",
+      "icon": "BedDouble",
+      "name": { "de": "Lagerungs- & Seitenschläferkissen", "en": "Positioning & side-sleeper pillow" },
+      "desc": { "de": "Ein Kissen zwischen den Knien oder unter den Beinen entlastet Becken und unteren Rücken – für besseren Schlaf an schlechten Tagen.", "en": "A pillow between the knees or under the legs relieves the pelvis and lower back – for better sleep on bad days." },
+      "lookFor": {
+        "de": ["Waschbarer Bezug", "Mittlere Festigkeit", "Lange Form (Body Pillow) für Seitenlage"],
+        "en": ["Washable cover", "Medium firmness", "Long body pillow for side sleeping"]
+      },
+      "price": "€€",
+      "evidence": "na"
+    },
+    {
+      "id": "tracker-app",
+      "category": "digital",
+      "icon": "Smartphone",
+      "name": { "de": "Symptom- & Zyklus-Tracker", "en": "Symptom & cycle tracker" },
+      "desc": { "de": "Erfasst Schmerzen, Blutung, Verdauung und Stimmung – ideal zur Vorbereitung von Arztterminen.", "en": "Tracks pain, bleeding, digestion and mood – ideal for preparing doctor's appointments." },
+      "lookFor": {
+        "de": ["DSGVO-konform, Server in der EU", "Lokale Speicherung oder Ende-zu-Ende-Verschlüsselung", "Export als PDF/CSV für die Praxis", "Keine Weitergabe an Werbepartner"],
+        "en": ["GDPR compliant, servers in the EU", "Local storage or end-to-end encryption", "PDF/CSV export for your doctor", "No sharing with advertisers"]
+      },
+      "price": "0–€",
+      "evidence": "na",
+      "insurance": { "de": "Prüfe im DiGA-Verzeichnis des BfArM, ob es aktuell eine verordnungsfähige App für Endometriose gibt – DiGA sind auf Rezept kostenlos.", "en": "Check the German BfArM DiGA directory for a currently listed endometriosis app – DiGAs are free on prescription in Germany." }
+    },
+    {
+      "id": "relax-app",
+      "category": "digital",
+      "icon": "Headphones",
+      "name": { "de": "Atem- & Entspannungs-Apps", "en": "Breathing & relaxation apps" },
+      "desc": { "de": "Geführte Atemübungen, Body-Scan und Achtsamkeit können die Schmerzverarbeitung positiv beeinflussen.", "en": "Guided breathing, body scans and mindfulness can positively influence pain processing." },
+      "lookFor": {
+        "de": ["Kurze Einheiten (5–10 Minuten)", "Offline nutzbar", "Kostenlose Testphase vor dem Abo", "Krankenkassen-Präventionskurse (§ 20 SGB V) werden oft bezuschusst"],
+        "en": ["Short sessions (5–10 minutes)", "Usable offline", "Free trial before subscribing", "Health-insurance prevention courses are often subsidised in Germany"]
+      },
+      "price": "0–€€",
+      "evidence": "low"
+    },
+    {
+      "id": "yoga",
+      "category": "movement",
+      "icon": "PersonStanding",
+      "name": { "de": "Yogamatte & Bolster", "en": "Yoga mat & bolster" },
+      "desc": { "de": "Sanftes Yoga und Dehnübungen können Schmerzen lindern und den Beckenboden entspannen. Ein Bolster ermöglicht entlastende Positionen.", "en": "Gentle yoga and stretching can ease pain and relax the pelvic floor. A bolster enables restorative positions." },
+      "lookFor": {
+        "de": ["Mindestens 6 mm Dicke für Gelenkkomfort", "Rutschfest", "Bolster mit abnehmbarem Bezug"],
+        "en": ["At least 6 mm thick for joint comfort", "Non-slip", "Bolster with removable cover"]
+      },
+      "price": "€–€€",
+      "evidence": "low"
+    },
+    {
+      "id": "massage-ball",
+      "category": "movement",
+      "icon": "Circle",
+      "name": { "de": "Faszien- & Massageball", "en": "Fascia & massage ball" },
+      "desc": { "de": "Löst Verspannungen in Hüfte, Gesäß und unterem Rücken, die oft durch Schonhaltung entstehen.", "en": "Releases tension in hips, glutes and lower back that often develops from guarding posture." },
+      "lookFor": {
+        "de": ["Mittlere Härte für Einsteiger", "Größe 8–12 cm", "Anleitung einer Physiotherapeutin nutzen"],
+        "en": ["Medium firmness for beginners", "8–12 cm size", "Use guidance from a physiotherapist"]
+      },
+      "price": "€",
+      "evidence": "verylow"
+    }
+  ]
+}

@@ -10,7 +10,23 @@
     "treatments": "Behandlungen",
     "costCalc": "Kostenrechner",
     "tools": "Tools",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "knowledge": "Wissen",
+    "guides": "Ratgeber",
+    "articles": "Artikel",
+    "nutrition": "Ernährung",
+    "products": "Produkt-Ratgeber",
+    "cta": "Symptome prüfen",
+    "toggleMenu": "Menü öffnen/schließen",
+    "desc": {
+      "whatIs": "Die Erkrankung einfach erklärt",
+      "diagnostics": "Untersuchungen & Weg zur Diagnose",
+      "treatments": "Alle Therapien im Vergleich",
+      "articles": "Ausführlich lesen oder vorlesen lassen",
+      "nutrition": "Entzündungsarm essen, Mythen & Fakten",
+      "products": "Wärme, TENS, Periodenprodukte & mehr",
+      "costCalc": "Was kostet welche Behandlung?"
+    }
   },
   "footer": {
     "tagline": "Endometriose Insight | Stand: Juli 2026",
@@ -24,7 +40,8 @@
     "copyright": "© 2026 Endometriose Insight — Alle Inhalte unter CC BY-NC 4.0",
     "assocLink": "Endometriose-Vereinigung e.V.",
     "dgggLink": "DGGG Leitlinien",
-    "eshreLink": "ESHRE Guidelines"
+    "eshreLink": "ESHRE Guidelines",
+    "about": "Unabhängige, evidenzbasierte Informationen zu Endometriose – verständlich, zweisprachig und ohne Werbung."
   },
   "disclaimer": {
     "title": "Wichtiger Hinweis",
@@ -47,11 +64,32 @@
   },
   "home": {
     "quickAccess": {
-      "title": "Schnellzugang",
-      "symptomChecker": { "title": "Symptom-Checker", "desc": "Finde heraus, ob deine Symptome passen" },
-      "whatIs": { "title": "Was ist Endometriose?", "desc": "Einfach erklärt, ohne Medizinstudium" },
-      "treatments": { "title": "Behandlungen", "desc": "Alle Optionen im Vergleich" },
-      "costCalc": { "title": "Kostenrechner", "desc": "Was kostet welche Behandlung wirklich?" }
+      "title": "Wo möchtest du starten?",
+      "symptomChecker": {
+        "title": "Symptom-Checker",
+        "desc": "Finde heraus, ob deine Symptome passen"
+      },
+      "whatIs": {
+        "title": "Was ist Endometriose?",
+        "desc": "Einfach erklärt, ohne Medizinstudium"
+      },
+      "treatments": {
+        "title": "Behandlungen",
+        "desc": "Alle Optionen im Vergleich"
+      },
+      "costCalc": {
+        "title": "Kostenrechner",
+        "desc": "Was kostet welche Behandlung wirklich?"
+      },
+      "eyebrow": "Schnellzugang",
+      "nutrition": {
+        "title": "Ernährung",
+        "desc": "Entzündungsarm essen – Mythen und Fakten"
+      },
+      "products": {
+        "title": "Produkt-Ratgeber",
+        "desc": "Wärme, TENS, Periodenprodukte & Apps"
+      }
     },
     "notAlone": {
       "title": "Du bist nicht allein",
@@ -61,6 +99,37 @@
       "stat2Source": "ESHRE (2022)",
       "stat3": "Häufigste Ursache für chronische Beckenschmerzen",
       "stat3Source": "DGGG S2k (2020)"
+    },
+    "hero": {
+      "eyebrow": "Evidenzbasiert · Unabhängig · Zweisprachig",
+      "titleA": "Endometriose verstehen.",
+      "titleB": "Ernst genommen werden.",
+      "ctaArticles": "Artikel lesen"
+    },
+    "stats": {
+      "stat1": "Etwa jede zehnte Frau im gebärfähigen Alter ist betroffen",
+      "stat1Source": "WHO (2023)",
+      "stat2": "dauert es im Schnitt bis zur Diagnose",
+      "stat2Source": "ESHRE (2022)",
+      "stat3": "Betroffene weltweit",
+      "stat3Source": "WHO (2023)"
+    },
+    "articles": {
+      "eyebrow": "Neu: Artikel zum Mitlesen",
+      "title": "Tiefer eintauchen",
+      "intro": "Ausführliche Artikel mit Vorlesefunktion – lies selbst oder lass dir vorlesen, während der aktuelle Absatz markiert wird.",
+      "all": "Alle Artikel"
+    },
+    "myths": {
+      "eyebrow": "Faktencheck",
+      "title": "Mythen, die sich hartnäckig halten",
+      "myth": "Mythos",
+      "fact": "Fakt"
+    },
+    "warnings": {
+      "title": "Wann du ärztlichen Rat suchen solltest",
+      "intro": "Wenn eines oder mehrere dieser Anzeichen auf dich zutreffen, sprich mit deiner Gynäkologin oder deinem Gynäkologen über Endometriose.",
+      "cta": "Symptom-Checker starten"
     }
   },
   "whatIs": {
@@ -174,7 +243,11 @@
     "colInvasive": "Invasivität",
     "colRecurrence": "Rückfallquote",
     "colCovered": "GKV erstattet?",
-    "invasive": { "low": "Niedrig", "medium": "Mittel", "high": "Hoch" },
+    "invasive": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch"
+    },
     "disclaimerTitle": "Hinweise zu den Kostenangaben",
     "disclaimer1": "Alle Beträge sind Richtwerte (Durchschnitt Deutschland, Stand Juli 2026)",
     "disclaimer2": "GKV-Kosten können je nach Kasse und individuellem Höchstbetrag variieren",
@@ -249,5 +322,120 @@
     "close": "Schließen",
     "loading": "Lädt...",
     "learnMore": "Mehr erfahren"
+  },
+  "evidence": {
+    "high": "Hohe Evidenz",
+    "moderate": "Mittlere Evidenz",
+    "low": "Geringe Evidenz",
+    "verylow": "Sehr geringe Evidenz",
+    "na": "Erfahrungswert"
+  },
+  "articles": {
+    "eyebrow": "Artikel zum Mitlesen",
+    "title": "Wissen, das du in Ruhe lesen kannst",
+    "intro": "Ausführliche, quellenbasierte Artikel rund um Endometriose – mit Inhaltsverzeichnis, anpassbarer Schriftgröße und Vorlesefunktion.",
+    "readAloudHint": "Tipp: Jeder Artikel kann vorgelesen werden – der aktuelle Absatz wird dabei hervorgehoben.",
+    "all": "Alle",
+    "minutes_one": "{{count}} Min. Lesezeit",
+    "minutes_other": "{{count}} Min. Lesezeit",
+    "read": "Lesen",
+    "back": "Alle Artikel",
+    "listen": "Vorlesen",
+    "pause": "Pause",
+    "resume": "Weiter",
+    "stop": "Stopp",
+    "speed": "Vorlesegeschwindigkeit",
+    "noSpeech": "Vorlesen wird von diesem Browser nicht unterstützt",
+    "fontSize": "Schriftgröße",
+    "smaller": "Schrift verkleinern",
+    "larger": "Schrift vergrößern",
+    "toc": "Inhalt",
+    "more": "Weiterlesen"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Diese Seite existiert nicht oder wurde verschoben.",
+    "cta": "Zur Startseite"
+  },
+  "nutrition": {
+    "eyebrow": "Ernährungs-Ratgeber",
+    "title": "Essen, das dir guttut",
+    "intro": "Was die Forschung über Ernährung und Endometriose weiß – und was nicht. Praktische Tipps, ein Beispieltag und die häufigsten Mythen.",
+    "honest": {
+      "title": "Ehrlich gesagt: Keine Diät heilt Endometriose",
+      "text": "Die Studienlage ist begrenzt, meist handelt es sich um Beobachtungsstudien. Eine ausgewogene, entzündungsarme Ernährung kann aber Beschwerden lindern, die Verdauung verbessern und das Wohlbefinden stärken."
+    },
+    "tabs": {
+      "basics": "Grundlagen",
+      "foods": "Lebensmittel",
+      "supplements": "Nahrungsergänzung",
+      "day": "Beispieltag",
+      "myths": "Mythen"
+    },
+    "basics": {
+      "title": "Vier Prinzipien",
+      "intro": "Statt strenger Verbote: ein flexibles Muster, das sich an der Mittelmeerküche orientiert."
+    },
+    "foods": {
+      "title": "Eher mehr – eher weniger",
+      "intro": "Orientierung, kein starres Regelwerk. Die Evidenz-Badges zeigen, wie gut ein Zusammenhang belegt ist.",
+      "more": "Eher mehr",
+      "less": "Eher weniger"
+    },
+    "supplements": {
+      "title": "Nahrungsergänzungsmittel",
+      "intro": "Viele Präparate werden beworben – belegt ist wenig. Sprich vor der Einnahme mit deiner Ärztin oder deinem Arzt, besonders wenn du Medikamente nimmst."
+    },
+    "day": {
+      "title": "Ein Beispieltag",
+      "intro": "Inspiration für einen entzündungsarmen Tag – einfach, alltagstauglich und anpassbar."
+    },
+    "myths": {
+      "title": "Ernährungsmythen im Faktencheck"
+    },
+    "diaryCta": {
+      "title": "Finde deine persönlichen Auslöser",
+      "text": "Notiere Mahlzeiten und Beschwerden im Symptom-Tagebuch – so erkennst du Muster, statt pauschal zu verzichten.",
+      "button": "Zum Tagebuch"
+    }
+  },
+  "products": {
+    "eyebrow": "Produkt-Ratgeber",
+    "title": "Hilfsmittel für den Alltag",
+    "intro": "Von Wärme bis Tracking-App: Welche Produktarten helfen können, worauf du beim Kauf achten solltest und wann die Krankenkasse zahlt.",
+    "lookFor": "Darauf achten",
+    "categories": {
+      "all": "Alle",
+      "pain": "Wärme & Schmerz",
+      "period": "Periode",
+      "comfort": "Komfort",
+      "digital": "Apps & Digitales",
+      "movement": "Bewegung"
+    },
+    "principles": {
+      "independent": {
+        "title": "Unabhängig",
+        "text": "Keine Marken, keine Affiliate-Links, keine Werbung."
+      },
+      "evidence": {
+        "title": "Evidenz-Check",
+        "text": "Jede Kategorie mit ehrlicher Einschätzung der Studienlage."
+      },
+      "price": {
+        "title": "Kosten im Blick",
+        "text": "Preisspannen und Hinweise zur Kostenübernahme."
+      }
+    },
+    "priceLegend": "Preisspanne: € = bis ca. 20 €, €€ = ca. 20–80 €, €€€ = über 80 €. Erfahrungswert = kaum Studien, aber von vielen Betroffenen als hilfreich beschrieben."
+  },
+  "pageIntro": {
+    "whatIs": "Was im Körper passiert, wie häufig Endometriose ist und welche Symptome typisch sind – verständlich erklärt.",
+    "diagnostics": "Vom ersten Gespräch bis zur Bildgebung: welche Untersuchungen es gibt und was sie zeigen können.",
+    "treatments": "Schmerzmittel, Hormone, Operation und ergänzende Verfahren im ehrlichen Vergleich – mit Wirksamkeit, Nebenwirkungen und Kosten.",
+    "costCalc": "Schätze ab, welche Kosten bei verschiedenen Behandlungen auf dich zukommen – gesetzlich oder privat versichert.",
+    "tools": "Interaktive Werkzeuge für deinen Alltag: Symptome einschätzen, Tagebuch führen und Arzttermine vorbereiten.",
+    "faq": "Antworten auf die häufigsten Fragen – kurz und ausführlich, mit Quellen.",
+    "sources": "Woher unsere Informationen stammen und wie wir mit Evidenz umgehen.",
+    "privacy": "Kurz gesagt: Wir tracken nichts. Deine Daten bleiben auf deinem Gerät."
   }
 }

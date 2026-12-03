@@ -9,12 +9,14 @@ export default function DisclaimerBox({ variant = 'info', className = '' }) {
   return (
     <div
       role="note"
-      className={`flex items-start gap-3 rounded-md border p-4
-        ${isMedical ? 'bg-warning/10 border-warning/40' : 'bg-primary-light/15 border-primary/30'} ${className}`}
+      className={`flex items-start gap-4 rounded-md border-l-4 p-6 text-left
+        ${isMedical ? 'bg-highlight-soft border-highlight' : 'bg-primary-soft border-primary'} ${className}`}
     >
-      <Icon size={20} className={`shrink-0 mt-0.5 ${isMedical ? 'text-warning' : 'text-primary'}`} aria-hidden="true" />
+      <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-sm ${isMedical ? 'bg-highlight text-ink' : 'bg-primary text-white'}`}>
+        <Icon size={16} aria-hidden="true" />
+      </span>
       <div>
-        <p className="font-display font-semibold text-text mb-1">
+        <p className="font-display font-bold text-ink mb-1">
           {isMedical ? t('disclaimer.medicalTitle') : t('disclaimer.title')}
         </p>
         <p className="text-sm text-text-muted">

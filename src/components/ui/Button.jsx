@@ -1,15 +1,17 @@
+// Radii follow the 8px scale: sm → 8px, md/lg → 16px.
 const VARIANTS = {
-  primary: 'bg-primary text-white hover:bg-primary-dark',
-  accent: 'bg-accent text-white hover:brightness-95',
-  secondary: 'bg-secondary text-white hover:brightness-95',
-  outline: 'bg-transparent text-primary border border-primary hover:bg-bg-section',
-  ghost: 'bg-transparent text-text hover:bg-bg-section',
+  primary: 'bg-primary text-white hover:bg-primary-dark shadow-sm',
+  accent: 'bg-highlight text-ink hover:brightness-95 shadow-sm',
+  dark: 'bg-ink text-white hover:bg-primary-dark',
+  secondary: 'bg-secondary text-white hover:brightness-110',
+  outline: 'bg-bg-card text-ink border-2 border-ink hover:bg-ink hover:text-white',
+  ghost: 'bg-transparent text-ink hover:bg-bg-section',
 };
 
 const SIZES = {
-  sm: 'px-3 py-1.5 text-sm',
-  md: 'px-5 py-2.5 text-base',
-  lg: 'px-7 py-3.5 text-lg',
+  sm: 'h-8 px-4 text-sm rounded-sm',
+  md: 'h-12 px-6 text-base rounded-md',
+  lg: 'h-14 px-8 text-base md:text-lg rounded-md',
 };
 
 export default function Button({
@@ -22,9 +24,9 @@ export default function Button({
 }) {
   return (
     <Component
-      className={`inline-flex items-center justify-center gap-2 rounded-full font-display font-medium
-        transition-colors duration-200 ease-out focus-visible:outline focus-visible:outline-2
-        focus-visible:outline-offset-2 focus-visible:outline-primary disabled:opacity-50 disabled:cursor-not-allowed
+      className={`inline-flex items-center justify-center gap-2 font-display font-semibold
+        transition-all duration-200 ease-out active:translate-y-px
+        disabled:opacity-50 disabled:cursor-not-allowed
         ${VARIANTS[variant]} ${SIZES[size]} ${className}`}
       {...props}
     >

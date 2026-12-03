@@ -1,12 +1,15 @@
 import { useTranslation } from 'react-i18next';
+import PageHeader from '../components/ui/PageHeader.jsx';
+import { Lock } from 'lucide-react';
 
 export default function Datenschutz() {
   const { t, i18n } = useTranslation();
   const isDe = i18n.resolvedLanguage !== 'en';
 
   return (
-    <div className="max-w-text mx-auto px-4 md:px-6 py-12">
-      <h1 className="font-display font-bold text-3xl text-text mb-6">{t('footer.privacy')}</h1>
+    <div>
+      <PageHeader eyebrow={t('footer.legal')} icon={Lock} title={t('footer.privacy')} intro={t('pageIntro.privacy')} />
+      <div className="max-w-text mx-auto px-4 md:px-8 py-16">
       {isDe ? (
         <div className="space-y-4 text-text-muted text-sm">
           <p>Diese Website erhebt keine personenbezogenen Daten über Server oder Dritte.</p>
@@ -24,6 +27,7 @@ export default function Datenschutz() {
           <p><strong className="text-text">Cookies:</strong> This website does not use cookies that require consent.</p>
         </div>
       )}
+      </div>
     </div>
   );
 }

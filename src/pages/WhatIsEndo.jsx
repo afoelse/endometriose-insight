@@ -4,12 +4,14 @@ import DisclaimerBox from '../components/features/DisclaimerBox.jsx';
 import SourceButton from '../components/features/SourceButton.jsx';
 import { Accordion, AccordionItem } from '../components/ui/Accordion.jsx';
 import Card from '../components/ui/Card.jsx';
+import PageHeader from '../components/ui/PageHeader.jsx';
+import { BookOpen } from 'lucide-react';
 
 const FREQUENCY_DOT = {
-  veryCommon: '🔴',
-  common: '🟡',
-  occasional: '🟠',
-  possible: '⚪',
+  veryCommon: 'bg-accent',
+  common: 'bg-highlight',
+  occasional: 'bg-primary-light',
+  possible: 'bg-border-strong',
 };
 
 function DiagramSVG({ lang }) {
@@ -17,16 +19,16 @@ function DiagramSVG({ lang }) {
   const labelLesions = lang === 'en' ? 'Endometriosis lesions (purple)' : 'Endometriose-Herde (violett)';
   return (
     <svg viewBox="0 0 240 200" className="w-full max-w-xs mx-auto" role="img" aria-label={labelLesions}>
-      <ellipse cx="120" cy="70" rx="42" ry="52" fill="#F5D0C5" stroke="#E8927C" strokeWidth="2" />
-      <path d="M78 70 C 50 80, 40 110, 55 130" fill="none" stroke="#E8927C" strokeWidth="10" strokeLinecap="round" />
-      <path d="M162 70 C 190 80, 200 110, 185 130" fill="none" stroke="#E8927C" strokeWidth="10" strokeLinecap="round" />
-      <circle cx="55" cy="132" r="12" fill="#B49DD4" />
-      <circle cx="185" cy="132" r="12" fill="#B49DD4" />
-      <circle cx="95" cy="150" r="6" fill="#7C5CBF" />
-      <circle cx="145" cy="160" r="5" fill="#7C5CBF" />
-      <circle cx="120" cy="175" r="4" fill="#7C5CBF" />
-      <text x="120" y="45" textAnchor="middle" fontSize="10" fill="#5A3D9A" fontFamily="sans-serif">{labelUterus}</text>
-      <text x="120" y="192" textAnchor="middle" fontSize="8" fill="#6B6580" fontFamily="sans-serif">{labelLesions}</text>
+      <ellipse cx="120" cy="70" rx="42" ry="52" fill="#FCE7F3" stroke="#BE185D" strokeWidth="2" />
+      <path d="M78 70 C 50 80, 40 110, 55 130" fill="none" stroke="#BE185D" strokeWidth="10" strokeLinecap="round" />
+      <path d="M162 70 C 190 80, 200 110, 185 130" fill="none" stroke="#BE185D" strokeWidth="10" strokeLinecap="round" />
+      <circle cx="55" cy="132" r="12" fill="#C4B5FD" />
+      <circle cx="185" cy="132" r="12" fill="#C4B5FD" />
+      <circle cx="95" cy="150" r="6" fill="#5B21B6" />
+      <circle cx="145" cy="160" r="5" fill="#5B21B6" />
+      <circle cx="120" cy="175" r="4" fill="#5B21B6" />
+      <text x="120" y="45" textAnchor="middle" fontSize="10" fill="#3B0F7A" fontFamily="sans-serif">{labelUterus}</text>
+      <text x="120" y="192" textAnchor="middle" fontSize="8" fill="#4A4661" fontFamily="sans-serif">{labelLesions}</text>
     </svg>
   );
 }
@@ -36,10 +38,9 @@ export default function WhatIsEndo() {
   const lang = i18n.resolvedLanguage === 'en' ? 'en' : 'de';
 
   return (
-    <div className="max-w-content mx-auto px-4 md:px-6 py-12 space-y-16">
-      <header className="text-center max-w-text mx-auto">
-        <h1 className="font-display font-bold text-3xl md:text-4xl text-text">{t('whatIs.pageTitle')}</h1>
-      </header>
+    <div>
+      <PageHeader eyebrow={t('nav.knowledge')} icon={BookOpen} title={t('whatIs.pageTitle')} intro={t('pageIntro.whatIs')} />
+      <div className="container-page py-16 space-y-16">
 
       <section className="grid md:grid-cols-2 gap-8 items-center max-w-4xl mx-auto">
         <div>
@@ -56,7 +57,7 @@ export default function WhatIsEndo() {
 
       <section className="max-w-4xl mx-auto">
         <h2 className="font-display font-semibold text-2xl text-text mb-6 text-center">
-          📊 {t('whatIs.epidemiology.title')}
+          {t('whatIs.epidemiology.title')}
         </h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {['fact1', 'fact2', 'fact3', 'fact4', 'fact5'].map((key) => (
@@ -73,7 +74,7 @@ export default function WhatIsEndo() {
             <Card key={symptom.id} className="p-0 overflow-hidden">
               <AccordionItem
                 title={symptom.name[lang]}
-                badge={<span aria-hidden="true">{FREQUENCY_DOT[symptom.frequency]}</span>}
+                badge={<span aria-hidden="true" className={`inline-block h-3 w-3 shrink-0 rounded-full ${FREQUENCY_DOT[symptom.frequency]}`} />}
               >
                 {symptom.detail[lang]}
               </AccordionItem>
@@ -116,13 +117,14 @@ export default function WhatIsEndo() {
         <h2 className="font-display font-semibold text-2xl text-text mb-6 text-center">{t('whatIs.myths.title')}</h2>
         <Accordion>
           {symptomsData.myths.map((m) => (
-            <AccordionItem key={m.myth.de} title={`❌ ${m.myth[lang]}`}>
-              <p className="mb-2">✅ {m.fact[lang]}</p>
+            <AccordionItem key={m.myth.de} title={m.myth[lang]}>
+              <p className="mb-2"><span className="font-display font-bold text-success">{lang === 'en' ? 'Fact: ' : 'Fakt: '}</span>{m.fact[lang]}</p>
               <SourceButton ids={m.sources} />
             </AccordionItem>
           ))}
         </Accordion>
       </section>
+      </div>
     </div>
   );
 }

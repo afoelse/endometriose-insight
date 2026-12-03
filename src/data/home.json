@@ -1,0 +1,28 @@
+{
+  "myths": [
+    {
+      "myth": { "de": "Starke Regelschmerzen sind normal.", "en": "Severe period pain is normal." },
+      "fact": { "de": "Schmerzen, die Alltag, Schule oder Arbeit einschränken oder trotz Schmerzmitteln bleiben, sind nicht normal und sollten abgeklärt werden.", "en": "Pain that disrupts daily life, school or work, or persists despite painkillers, is not normal and should be investigated." }
+    },
+    {
+      "myth": { "de": "Eine Schwangerschaft heilt Endometriose.", "en": "Pregnancy cures endometriosis." },
+      "fact": { "de": "Schwangerschaft kann Beschwerden vorübergehend lindern, heilt aber nicht. Symptome kehren häufig zurück.", "en": "Pregnancy may ease symptoms temporarily but does not cure. Symptoms often return." }
+    },
+    {
+      "myth": { "de": "Ohne OP keine Diagnose.", "en": "No diagnosis without surgery." },
+      "fact": { "de": "Aktuelle Leitlinien erlauben eine klinische Diagnose über Anamnese, Untersuchung und Ultraschall – und einen Therapiestart ohne Operation.", "en": "Current guidelines allow a clinical diagnosis via history, examination and ultrasound – and starting treatment without surgery." }
+    },
+    {
+      "myth": { "de": "Endometriose betrifft nur Erwachsene.", "en": "Endometriosis only affects adults." },
+      "fact": { "de": "Beschwerden beginnen oft schon im Teenageralter. Gerade junge Menschen werden häufig nicht ernst genommen.", "en": "Symptoms often start in the teenage years. Young people in particular are often not taken seriously." }
+    }
+  ],
+  "warnings": [
+    { "de": "Regelschmerzen, die trotz Schmerzmitteln nicht besser werden", "en": "Period pain that does not improve with painkillers" },
+    { "de": "Schmerzen beim oder nach dem Geschlechtsverkehr", "en": "Pain during or after sex" },
+    { "de": "Schmerzen beim Stuhlgang oder Wasserlassen während der Periode", "en": "Painful bowel movements or urination during your period" },
+    { "de": "Blut im Stuhl oder Urin zyklusabhängig", "en": "Cyclical blood in stool or urine" },
+    { "de": "Unerfüllter Kinderwunsch seit über 12 Monaten", "en": "Unfulfilled wish for a child for over 12 months" },
+    { "de": "Fehltage in Schule oder Job wegen Unterleibsschmerzen", "en": "Missing school or work due to pelvic pain" }
+  ]
+}

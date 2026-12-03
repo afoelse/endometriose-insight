@@ -1,84 +1,172 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { Search, BookOpen, Pill, Calculator, Users } from 'lucide-react';
-import AwarenessRing from '../components/features/AwarenessRing.jsx';
-import DisclaimerBox from '../components/features/DisclaimerBox.jsx';
+import {
+  Search, BookOpen, Pill, Calculator, Salad, ShoppingBag, ArrowRight, ArrowUpRight, CircleCheck, CircleX, Siren, Volume2,
+} from 'lucide-react';
+import homeData from '../data/home.json';
+import articlesData from '../data/articles.json';
+import useLang from '../hooks/useLang.js';
 import Button from '../components/ui/Button.jsx';
 import Card from '../components/ui/Card.jsx';
+import ArticleCard from '../components/features/ArticleCard.jsx';
+import DisclaimerBox from '../components/features/DisclaimerBox.jsx';
+
+const QUICK = [
+  { to: '/tools', icon: Search, key: 'symptomChecker', tone: 'bg-highlight text-ink' },
+  { to: '/was-ist-endometriose', icon: BookOpen, key: 'whatIs', tone: 'bg-primary text-white' },
+  { to: '/behandlungen', icon: Pill, key: 'treatments', tone: 'bg-secondary text-white' },
+  { to: '/ernaehrung', icon: Salad, key: 'nutrition', tone: 'bg-secondary-soft text-secondary' },
+  { to: '/produkte', icon: ShoppingBag, key: 'products', tone: 'bg-accent-soft text-accent' },
+  { to: '/kostenrechner', icon: Calculator, key: 'costCalc', tone: 'bg-ink text-white' },
+];
+
+const STATS = [
+  { value: '1 : 10', key: 'stat1' },
+  { value: '7 J.', valueEn: '7 yrs', key: 'stat2' },
+  { value: '190 Mio.', valueEn: '190 M', key: 'stat3' },
+];
 
 export default function Home() {
   const { t } = useTranslation();
-
-  const quickAccess = [
-    { to: '/tools', icon: Search, key: 'symptomChecker' },
-    { to: '/was-ist-endometriose', icon: BookOpen, key: 'whatIs' },
-    { to: '/behandlungen', icon: Pill, key: 'treatments' },
-    { to: '/kostenrechner', icon: Calculator, key: 'costCalc' },
-  ];
+  const lang = useLang();
+  const latest = articlesData.articles.slice(0, 3);
 
   return (
     <div>
-      <section className="max-w-content mx-auto px-4 md:px-6 pt-14 pb-10 text-center">
-        <AwarenessRing className="w-24 h-24 md:w-28 md:h-28 mx-auto mb-6" />
-        <h1 className="font-display font-bold text-4xl md:text-5xl text-text max-w-3xl mx-auto whitespace-pre-line leading-tight">
-          {t('hero.title')}
-        </h1>
-        <p className="text-lg text-text-muted max-w-text mx-auto mt-6">{t('hero.subtitle')}</p>
-        <div className="flex flex-wrap items-center justify-center gap-4 mt-8">
-          <Button as={Link} to="/tools" variant="accent" size="lg">
-            {t('hero.cta.symptoms')}
-          </Button>
-          <Button as={Link} to="/behandlungen" variant="outline" size="lg">
-            {t('hero.cta.treatments')}
-          </Button>
+      {/* Hero */}
+      <section className="relative overflow-hidden border-b border-border bg-bg-card">
+        <div className="container-page grid gap-12 py-16 md:py-24 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+          <div className="animate-fade-up">
+            <p className="eyebrow mb-6">
+              <span className="h-2 w-2 rounded-full bg-highlight ring-4 ring-highlight-soft" aria-hidden="true" />
+              {t('home.hero.eyebrow')}
+            </p>
+            <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight text-ink md:text-7xl">
+              {t('home.hero.titleA')} <span className="marker">{t('home.hero.titleB')}</span>
+            </h1>
+            <p className="mt-8 max-w-xl text-lg text-text-muted md:text-xl">{t('hero.subtitle')}</p>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Button as={Link} to="/tools" size="lg">
+                {t('hero.cta.symptoms')} <ArrowRight size={20} aria-hidden="true" />
+              </Button>
+              <Button as={Link} to="/artikel" variant="outline" size="lg">
+                {t('home.hero.ctaArticles')}
+              </Button>
+            </div>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+            {STATS.map((s, i) => (
+              <div
+                key={s.key}
+                className={`rounded-lg p-6 animate-fade-up ${i === 0 ? 'bg-ink text-white xl:col-span-2' : i === 1 ? 'bg-primary text-white' : 'bg-highlight text-ink'}`}
+                style={{ animationDelay: `${(i + 1) * 100}ms` }}
+              >
+                <p className="font-display text-5xl font-extrabold tracking-tight">{lang === 'en' && s.valueEn ? s.valueEn : s.value}</p>
+                <p className="mt-2 font-medium">{t(`home.stats.${s.key}`)}</p>
+                <p className="mt-2 font-mono text-xs opacity-70">{t(`home.stats.${s.key}Source`)}</p>
+              </div>
+            ))}
+          </div>
         </div>
-        <p className="text-xs text-text-muted mt-4">{t('hero.statsSource')}</p>
       </section>
 
-      <section className="max-w-content mx-auto px-4 md:px-6 py-10">
-        <h2 className="font-display font-semibold text-2xl text-text text-center mb-8">
-          {t('home.quickAccess.title')}
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-3xl mx-auto">
-          {quickAccess.map(({ to, icon: Icon, key }) => (
-            <Card as={Link} to={to} key={key} className="hover:shadow-md transition-shadow duration-200 flex gap-4 items-start">
-              <span className="shrink-0 w-11 h-11 rounded-full bg-primary-light/20 flex items-center justify-center text-primary">
-                <Icon size={22} aria-hidden="true" />
-              </span>
+      {/* Quick access */}
+      <section className="container-page py-24">
+        <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow mb-2">{t('home.quickAccess.eyebrow')}</p>
+            <h2 className="font-display text-3xl font-bold md:text-4xl">{t('home.quickAccess.title')}</h2>
+          </div>
+        </div>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {QUICK.map(({ to, icon: Icon, key, tone }) => (
+            <Card as={Link} to={to} key={key} className="flex flex-col gap-6">
+              <div className="flex items-start justify-between">
+                <span className={`flex h-12 w-12 items-center justify-center rounded-md ${tone}`}>
+                  <Icon size={24} aria-hidden="true" />
+                </span>
+                <ArrowUpRight size={24} className="text-border-strong transition-all group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+              </div>
               <div>
-                <h3 className="font-display font-semibold text-text">{t(`home.quickAccess.${key}.title`)}</h3>
-                <p className="text-sm text-text-muted mt-1">{t(`home.quickAccess.${key}.desc`)}</p>
+                <h3 className="font-display text-xl font-bold">{t(`home.quickAccess.${key}.title`)}</h3>
+                <p className="mt-2 text-text-muted">{t(`home.quickAccess.${key}.desc`)}</p>
               </div>
             </Card>
           ))}
         </div>
       </section>
 
-      <section className="bg-bg-section py-14">
-        <div className="max-w-content mx-auto px-4 md:px-6 text-center">
-          <Users size={32} className="mx-auto text-primary mb-3" aria-hidden="true" />
-          <h2 className="font-display font-semibold text-2xl text-text mb-8">{t('home.notAlone.title')}</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
-            <div>
-              <p className="font-display font-bold text-3xl text-primary">190M</p>
-              <p className="text-sm text-text mt-1">{t('home.notAlone.stat1')}</p>
-              <p className="text-xs text-text-muted mt-1">{t('home.notAlone.stat1Source')}</p>
+      {/* Articles */}
+      <section className="border-y border-border bg-bg-section">
+        <div className="container-page py-24">
+          <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
+            <div className="max-w-2xl">
+              <p className="eyebrow mb-2"><Volume2 size={16} aria-hidden="true" /> {t('home.articles.eyebrow')}</p>
+              <h2 className="font-display text-3xl font-bold md:text-4xl">{t('home.articles.title')}</h2>
+              <p className="mt-4 text-text-muted">{t('home.articles.intro')}</p>
             </div>
-            <div>
-              <p className="font-display font-bold text-3xl text-primary">Ø 7</p>
-              <p className="text-sm text-text mt-1">{t('home.notAlone.stat2')}</p>
-              <p className="text-xs text-text-muted mt-1">{t('home.notAlone.stat2Source')}</p>
-            </div>
-            <div>
-              <p className="font-display font-bold text-3xl text-primary">#1</p>
-              <p className="text-sm text-text mt-1">{t('home.notAlone.stat3')}</p>
-              <p className="text-xs text-text-muted mt-1">{t('home.notAlone.stat3Source')}</p>
-            </div>
+            <Button as={Link} to="/artikel" variant="outline">{t('home.articles.all')} <ArrowRight size={16} aria-hidden="true" /></Button>
+          </div>
+          <div className="grid gap-6 md:grid-cols-3">
+            {latest.map((a) => <ArticleCard key={a.slug} article={a} />)}
           </div>
         </div>
       </section>
 
-      <section className="max-w-content mx-auto px-4 md:px-6 py-10">
+      {/* Myths vs facts */}
+      <section className="container-page py-24">
+        <div className="mb-12 max-w-2xl">
+          <p className="eyebrow mb-2">{t('home.myths.eyebrow')}</p>
+          <h2 className="font-display text-3xl font-bold md:text-4xl">{t('home.myths.title')}</h2>
+        </div>
+        <div className="grid gap-6 md:grid-cols-2">
+          {homeData.myths.map((m) => (
+            <Card key={m.myth.de} className="p-0 overflow-hidden">
+              <div className="flex items-start gap-4 border-b border-border p-6">
+                <CircleX size={24} className="mt-0.5 shrink-0 text-error" aria-hidden="true" />
+                <div>
+                  <p className="font-display text-xs font-bold uppercase tracking-wider text-error">{t('home.myths.myth')}</p>
+                  <p className="mt-1 font-display text-lg font-bold line-through decoration-error/40 decoration-2">{m.myth[lang]}</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4 p-6">
+                <CircleCheck size={24} className="mt-0.5 shrink-0 text-success" aria-hidden="true" />
+                <div>
+                  <p className="font-display text-xs font-bold uppercase tracking-wider text-success">{t('home.myths.fact')}</p>
+                  <p className="mt-1 text-text-muted">{m.fact[lang]}</p>
+                </div>
+              </div>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Warning signs */}
+      <section className="container-page pb-24">
+        <div className="grid gap-12 rounded-xl bg-ink p-8 text-white md:p-16 lg:grid-cols-[1fr_1.2fr]">
+          <div>
+            <span className="flex h-12 w-12 items-center justify-center rounded-md bg-highlight text-ink">
+              <Siren size={24} aria-hidden="true" />
+            </span>
+            <h2 className="mt-6 font-display text-3xl font-bold text-white md:text-4xl">{t('home.warnings.title')}</h2>
+            <p className="mt-4 text-white/70">{t('home.warnings.intro')}</p>
+            <Button as={Link} to="/tools" variant="accent" className="mt-8">
+              {t('home.warnings.cta')} <ArrowRight size={16} aria-hidden="true" />
+            </Button>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {homeData.warnings.map((w, i) => (
+              <li key={w.de} className="flex gap-4 rounded-md border border-white/10 bg-white/5 p-4">
+                <span className="font-mono text-sm text-highlight">{String(i + 1).padStart(2, '0')}</span>
+                <span className="text-sm text-white/90">{w[lang]}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="container-page">
         <DisclaimerBox variant="info" />
       </section>
     </div>

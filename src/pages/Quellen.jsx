@@ -1,6 +1,8 @@
 import { useTranslation } from 'react-i18next';
 import { ExternalLink } from 'lucide-react';
 import sourcesData from '../data/sources.json';
+import PageHeader from '../components/ui/PageHeader.jsx';
+import { Library } from 'lucide-react';
 
 export default function Quellen() {
   const { t, i18n } = useTranslation();
@@ -8,8 +10,9 @@ export default function Quellen() {
   const allSources = [...sourcesData.guidelines, ...sourcesData.studies];
 
   return (
-    <div className="max-w-3xl mx-auto px-4 md:px-6 py-12">
-      <h1 className="font-display font-bold text-3xl text-text mb-6">{t('footer.sourcesMethodology')}</h1>
+    <div>
+      <PageHeader eyebrow={t('footer.legal')} icon={Library} title={t('footer.sourcesMethodology')} intro={t('pageIntro.sources')} />
+      <div className="max-w-3xl mx-auto px-4 md:px-8 py-16">
 
       <div className="space-y-3 text-text-muted text-sm mb-10">
         {isDe ? (
@@ -42,6 +45,7 @@ export default function Quellen() {
           </li>
         ))}
       </ul>
+      </div>
     </div>
   );
 }

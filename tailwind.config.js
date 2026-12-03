@@ -1,74 +1,85 @@
 /** @type {import('tailwindcss').Config} */
+// Design system: clean, high-contrast. All radii and spacing follow an 8px grid.
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#7C5CBF',
-          light: '#B49DD4',
-          dark: '#5A3D9A',
+          DEFAULT: '#5B21B6', // violet — 9.6:1 on white
+          dark: '#3B0F7A',
+          light: '#C4B5FD',
+          soft: '#F1ECFE',
         },
-        secondary: '#6BB5A6',
+        secondary: {
+          DEFAULT: '#0F766E', // teal — 5.5:1 on white
+          soft: '#E6F4F2',
+        },
         accent: {
-          DEFAULT: '#E8927C',
-          soft: '#F5D0C5',
+          DEFAULT: '#BE185D', // rose — 6.0:1 on white
+          soft: '#FCE7F3',
         },
+        highlight: {
+          DEFAULT: '#FFD43B', // endometriosis awareness yellow (use with ink text)
+          soft: '#FFF6D1',
+        },
+        ink: '#120E24',
         bg: {
-          DEFAULT: '#F8F6FB',
+          DEFAULT: '#FAFAFC',
           card: '#FFFFFF',
-          section: '#F0EBF8',
+          section: '#F3F1F9',
         },
         text: {
-          DEFAULT: '#2D2840',
-          muted: '#6B6580',
+          DEFAULT: '#120E24',
+          muted: '#4A4661',
         },
-        border: '#DDD6F0',
-        success: '#4CAF7C',
-        warning: '#E8B84B',
-        error: '#D96B6B',
-        source: '#4A7DBF',
+        border: {
+          DEFAULT: '#E4E1EE',
+          strong: '#C9C4D9',
+        },
+        success: '#15803D',
+        warning: '#B45309',
+        error: '#B91C1C',
+        source: '#1D4ED8',
       },
       fontFamily: {
-        display: ['Poppins', 'sans-serif'],
-        body: ['Lato', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
-      },
-      fontSize: {
-        xs: '0.75rem',
-        sm: '0.875rem',
-        base: '1rem',
-        lg: '1.125rem',
-        xl: '1.25rem',
-        '2xl': '1.5rem',
-        '3xl': '1.875rem',
-        '4xl': '2.25rem',
-        '5xl': '3rem',
+        display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        body: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['Newsreader', 'Georgia', 'serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
       },
       borderRadius: {
-        sm: '4px',
-        md: '8px',
-        lg: '16px',
-        xl: '24px',
+        none: '0',
+        sm: '8px',
+        DEFAULT: '8px',
+        md: '16px',
+        lg: '24px',
+        xl: '32px',
         full: '9999px',
       },
       boxShadow: {
-        sm: '0 1px 3px rgba(124,92,191,0.08)',
-        md: '0 4px 12px rgba(124,92,191,0.12)',
-        lg: '0 8px 24px rgba(124,92,191,0.16)',
+        sm: '0 1px 2px rgba(18,14,36,0.06)',
+        md: '0 8px 24px -8px rgba(18,14,36,0.14)',
+        lg: '0 24px 48px -16px rgba(18,14,36,0.20)',
       },
       maxWidth: {
         content: '1200px',
         text: '720px',
+        read: '680px',
       },
       keyframes: {
         pulseRing: {
           '0%, 100%': { transform: 'scale(1)', opacity: '0.6' },
           '50%': { transform: 'scale(1.08)', opacity: '1' },
         },
+        fadeUp: {
+          '0%': { opacity: '0', transform: 'translateY(8px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
       },
       animation: {
         'pulse-ring': 'pulseRing 3s ease-in-out infinite',
+        'fade-up': 'fadeUp 400ms ease-out both',
       },
     },
   },

@@ -10,7 +10,23 @@
     "treatments": "Treatments",
     "costCalc": "Cost Calculator",
     "tools": "Tools",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "knowledge": "Knowledge",
+    "guides": "Guides",
+    "articles": "Articles",
+    "nutrition": "Nutrition",
+    "products": "Product guide",
+    "cta": "Check symptoms",
+    "toggleMenu": "Toggle menu",
+    "desc": {
+      "whatIs": "The condition explained simply",
+      "diagnostics": "Examinations & the road to diagnosis",
+      "treatments": "All therapies compared",
+      "articles": "Read in depth or listen aloud",
+      "nutrition": "Anti-inflammatory eating, myths & facts",
+      "products": "Heat, TENS, period products & more",
+      "costCalc": "What does each treatment cost?"
+    }
   },
   "footer": {
     "tagline": "Endometriosis Insight | As of: July 2026",
@@ -24,7 +40,8 @@
     "copyright": "© 2026 Endometriosis Insight — All content under CC BY-NC 4.0",
     "assocLink": "Endometriose-Vereinigung e.V.",
     "dgggLink": "DGGG Guidelines",
-    "eshreLink": "ESHRE Guidelines"
+    "eshreLink": "ESHRE Guidelines",
+    "about": "Independent, evidence-based information on endometriosis – clear, bilingual and ad-free."
   },
   "disclaimer": {
     "title": "Important Notice",
@@ -47,11 +64,32 @@
   },
   "home": {
     "quickAccess": {
-      "title": "Quick Access",
-      "symptomChecker": { "title": "Symptom Checker", "desc": "Find out if your symptoms match" },
-      "whatIs": { "title": "What is Endometriosis?", "desc": "Simply explained, no medical degree required" },
-      "treatments": { "title": "Treatments", "desc": "Compare all options" },
-      "costCalc": { "title": "Cost Calculator", "desc": "What does each treatment really cost?" }
+      "title": "Where would you like to start?",
+      "symptomChecker": {
+        "title": "Symptom Checker",
+        "desc": "Find out if your symptoms match"
+      },
+      "whatIs": {
+        "title": "What is Endometriosis?",
+        "desc": "Simply explained, no medical degree required"
+      },
+      "treatments": {
+        "title": "Treatments",
+        "desc": "Compare all options"
+      },
+      "costCalc": {
+        "title": "Cost Calculator",
+        "desc": "What does each treatment really cost?"
+      },
+      "eyebrow": "Quick access",
+      "nutrition": {
+        "title": "Nutrition",
+        "desc": "Anti-inflammatory eating – myths and facts"
+      },
+      "products": {
+        "title": "Product guide",
+        "desc": "Heat, TENS, period products & apps"
+      }
     },
     "notAlone": {
       "title": "You Are Not Alone",
@@ -61,6 +99,37 @@
       "stat2Source": "ESHRE (2022)",
       "stat3": "Most common cause of chronic pelvic pain",
       "stat3Source": "DGGG S2k (2020)"
+    },
+    "hero": {
+      "eyebrow": "Evidence-based · Independent · Bilingual",
+      "titleA": "Understand endometriosis.",
+      "titleB": "Be taken seriously.",
+      "ctaArticles": "Read articles"
+    },
+    "stats": {
+      "stat1": "About one in ten women of reproductive age is affected",
+      "stat1Source": "WHO (2023)",
+      "stat2": "average time to diagnosis",
+      "stat2Source": "ESHRE (2022)",
+      "stat3": "people affected worldwide",
+      "stat3Source": "WHO (2023)"
+    },
+    "articles": {
+      "eyebrow": "New: read-along articles",
+      "title": "Dive deeper",
+      "intro": "In-depth articles with read-aloud – read yourself or listen while the current paragraph is highlighted.",
+      "all": "All articles"
+    },
+    "myths": {
+      "eyebrow": "Fact check",
+      "title": "Myths that refuse to die",
+      "myth": "Myth",
+      "fact": "Fact"
+    },
+    "warnings": {
+      "title": "When to seek medical advice",
+      "intro": "If one or more of these signs apply to you, talk to your gynaecologist about endometriosis.",
+      "cta": "Start symptom checker"
     }
   },
   "whatIs": {
@@ -174,7 +243,11 @@
     "colInvasive": "Invasiveness",
     "colRecurrence": "Recurrence Rate",
     "colCovered": "GKV covered?",
-    "invasive": { "low": "Low", "medium": "Medium", "high": "High" },
+    "invasive": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
     "disclaimerTitle": "Notes on Cost Estimates",
     "disclaimer1": "All amounts are estimates (Germany average, as of July 2026)",
     "disclaimer2": "GKV costs may vary depending on insurer and individual maximum",
@@ -249,5 +322,120 @@
     "close": "Close",
     "loading": "Loading...",
     "learnMore": "Learn more"
+  },
+  "evidence": {
+    "high": "High evidence",
+    "moderate": "Moderate evidence",
+    "low": "Low evidence",
+    "verylow": "Very low evidence",
+    "na": "Experience-based"
+  },
+  "articles": {
+    "eyebrow": "Read-along articles",
+    "title": "Knowledge to read at your own pace",
+    "intro": "In-depth, source-based articles about endometriosis – with table of contents, adjustable font size and read-aloud.",
+    "readAloudHint": "Tip: every article can be read aloud – the current paragraph is highlighted as you listen.",
+    "all": "All",
+    "minutes_one": "{{count}} min read",
+    "minutes_other": "{{count}} min read",
+    "read": "Read",
+    "back": "All articles",
+    "listen": "Listen",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop",
+    "speed": "Reading speed",
+    "noSpeech": "Read-aloud is not supported in this browser",
+    "fontSize": "Font size",
+    "smaller": "Decrease font size",
+    "larger": "Increase font size",
+    "toc": "Contents",
+    "more": "Keep reading"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist or has moved.",
+    "cta": "Back to home"
+  },
+  "nutrition": {
+    "eyebrow": "Nutrition guide",
+    "title": "Food that does you good",
+    "intro": "What research knows about diet and endometriosis – and what it doesn't. Practical tips, a sample day and the most common myths.",
+    "honest": {
+      "title": "Honestly: no diet cures endometriosis",
+      "text": "Evidence is limited and mostly observational. But a balanced, anti-inflammatory diet can ease symptoms, improve digestion and boost wellbeing."
+    },
+    "tabs": {
+      "basics": "Basics",
+      "foods": "Foods",
+      "supplements": "Supplements",
+      "day": "Sample day",
+      "myths": "Myths"
+    },
+    "basics": {
+      "title": "Four principles",
+      "intro": "Instead of strict rules: a flexible pattern inspired by Mediterranean cuisine."
+    },
+    "foods": {
+      "title": "More of – less of",
+      "intro": "Guidance, not a rigid rulebook. The evidence badges show how well a link is supported.",
+      "more": "More of",
+      "less": "Less of"
+    },
+    "supplements": {
+      "title": "Supplements",
+      "intro": "Many products are promoted – little is proven. Talk to your doctor before taking any, especially if you take medication."
+    },
+    "day": {
+      "title": "A sample day",
+      "intro": "Inspiration for an anti-inflammatory day – simple, practical and adaptable."
+    },
+    "myths": {
+      "title": "Diet myths fact-checked"
+    },
+    "diaryCta": {
+      "title": "Find your personal triggers",
+      "text": "Log meals and symptoms in the symptom diary – spot patterns instead of cutting foods across the board.",
+      "button": "Open diary"
+    }
+  },
+  "products": {
+    "eyebrow": "Product guide",
+    "title": "Everyday aids",
+    "intro": "From heat to tracking apps: which product types can help, what to look for when buying, and when insurance pays.",
+    "lookFor": "What to look for",
+    "categories": {
+      "all": "All",
+      "pain": "Heat & pain",
+      "period": "Period",
+      "comfort": "Comfort",
+      "digital": "Apps & digital",
+      "movement": "Movement"
+    },
+    "principles": {
+      "independent": {
+        "title": "Independent",
+        "text": "No brands, no affiliate links, no advertising."
+      },
+      "evidence": {
+        "title": "Evidence check",
+        "text": "Every category with an honest look at the research."
+      },
+      "price": {
+        "title": "Costs in view",
+        "text": "Price ranges and notes on insurance coverage."
+      }
+    },
+    "priceLegend": "Price range: € = up to approx. €20, €€ = approx. €20–80, €€€ = over €80. Experience-based = few studies, but described as helpful by many people with endometriosis."
+  },
+  "pageIntro": {
+    "whatIs": "What happens in the body, how common endometriosis is and which symptoms are typical – explained clearly.",
+    "diagnostics": "From the first conversation to imaging: which examinations exist and what they can show.",
+    "treatments": "Painkillers, hormones, surgery and complementary approaches honestly compared – with efficacy, side effects and costs.",
+    "costCalc": "Estimate the costs of different treatments – with statutory or private insurance.",
+    "tools": "Interactive tools for everyday life: assess symptoms, keep a diary and prepare for appointments.",
+    "faq": "Answers to the most common questions – short and detailed, with sources.",
+    "sources": "Where our information comes from and how we handle evidence.",
+    "privacy": "In short: we track nothing. Your data stays on your device."
   }
 }
