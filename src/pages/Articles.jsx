@@ -33,7 +33,7 @@ export default function Articles() {
         </p>
       </PageHeader>
 
-      <div className="container-page py-16">
+      <div className="container-page py-8 md:py-16">
         <Tabs tabs={categories} active={active} onChange={setActive} className="mb-8" />
         {featured && (
           <div className="mb-8">

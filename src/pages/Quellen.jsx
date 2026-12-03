@@ -39,7 +39,7 @@ export default function Quellen() {
             <p className="text-text-muted">{src.org}</p>
             <p className="font-medium text-text">{src.title}</p>
             <p className="text-text-muted text-xs mb-1">{src.meta}</p>
-            <a href={src.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-source hover:underline text-xs">
+            <a href={src.url} target="_blank" rel="noopener noreferrer" className="inline-flex max-w-full items-center gap-1 break-all py-2 text-source hover:underline text-xs">
               {src.url} <ExternalLink size={12} />
             </a>
           </li>

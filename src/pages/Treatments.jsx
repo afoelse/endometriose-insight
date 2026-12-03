@@ -23,7 +23,7 @@ export default function Treatments() {
   return (
     <div>
       <PageHeader eyebrow={t('nav.knowledge')} icon={Pill} title={t('treatments.pageTitle')} intro={t('pageIntro.treatments')} />
-      <div className="container-page py-16">
+      <div className="container-page py-8 md:py-16">
         <DisclaimerBox variant="medical" className="mb-8" />
 
       <Tabs tabs={tabs} active={active} onChange={setActive} className="mb-8" />

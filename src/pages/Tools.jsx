@@ -10,7 +10,7 @@ import Resources from '../components/features/Resources.jsx';
 import PageHeader from '../components/ui/PageHeader.jsx';
 import { Wrench } from 'lucide-react';
 
-const TOOL_KEYS = ['symptomChecker', 'decisionTree', 'diary', 'checklist', 'resources'];
+const TOOL_KEYS = ['symptomChecker', 'diary', 'checklist', 'decisionTree', 'resources'];
 
 export default function Tools() {
   const { t } = useTranslation();
@@ -24,8 +24,8 @@ export default function Tools() {
 
   return (
     <div>
-      <PageHeader eyebrow={t('nav.tools')} icon={Wrench} title={t('tools.pageTitle')} intro={t('pageIntro.tools')} />
-      <div className="container-page py-16">
+      <PageHeader eyebrow={t('nav.act')} icon={Wrench} title={t('tools.pageTitle')} intro={t('pageIntro.tools')} />
+      <div className="container-page py-8 md:py-16">
 
       <Tabs tabs={tabs} active={active} onChange={setActive} className="mb-8" />
 

@@ -165,8 +165,8 @@ export default function ArticleReader() {
       </div>
 
       <header className={`${TONES[article.tone]}`}>
-        <div className="container-page py-16 md:py-24">
-          <Link to="/artikel" className="inline-flex items-center gap-2 text-sm font-display font-semibold opacity-80 hover:opacity-100">
+        <div className="container-page py-12 md:py-24">
+          <Link to="/artikel" className="inline-flex min-h-11 items-center gap-2 text-sm font-display font-semibold opacity-80 hover:opacity-100">
             <ArrowLeft size={16} aria-hidden="true" /> {t('articles.back')}
           </Link>
           <p className="mt-8 font-display text-xs font-bold uppercase tracking-[0.12em] opacity-80">{article.category[lang]}</p>
@@ -297,7 +297,7 @@ export default function ArticleReader() {
 
       {(prev || next) && (
         <section className="border-t border-border bg-bg-section">
-          <div className="container-page py-16">
+          <div className="container-page py-8 md:py-16">
             <h2 className="mb-8 font-display text-2xl font-bold">{t('articles.more')}</h2>
             <div className="grid gap-6 md:grid-cols-2">
               {[prev, next].filter(Boolean).map((a) => <ArticleCard key={a.slug} article={a} />)}

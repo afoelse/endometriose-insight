@@ -77,7 +77,7 @@ export default function Products() {
     <div>
       <PageHeader eyebrow={t('products.eyebrow')} icon={ShoppingBag} title={t('products.title')} intro={t('products.intro')} />
 
-      <div className="container-page py-16">
+      <div className="container-page py-8 md:py-16">
         <div className="mb-12 grid gap-4 md:grid-cols-3">
           {['independent', 'evidence', 'price'].map((k, i) => {
             const Icon = [ShieldCheck, Activity, BadgeEuro][i];

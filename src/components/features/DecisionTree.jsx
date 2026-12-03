@@ -8,6 +8,7 @@ import useLang from '../../hooks/useLang.js';
 import Card from '../ui/Card.jsx';
 import Button from '../ui/Button.jsx';
 import { painLevel } from './PainScale.jsx';
+import useScrollIntoViewOnChange from '../../hooks/useScrollIntoViewOnChange.js';
 
 const { decisionTree } = symptomsData;
 
@@ -49,6 +50,7 @@ export default function DecisionTree() {
   const [path, setPath] = useState([decisionTree.start]);
   const [resultId, setResultId] = useState(null);
   const [startPain, setStartPain] = useState(5);
+  const topRef = useScrollIntoViewOnChange(`${path.length}-${resultId}`);
 
   const nodeId = path[path.length - 1];
   const node = decisionTree.nodes[nodeId];
@@ -64,7 +66,7 @@ export default function DecisionTree() {
 
   if (!result) {
     return (
-      <Card className="mx-auto max-w-2xl md:p-8">
+      <Card ref={topRef} className="mx-auto max-w-2xl md:p-8">
         <p className="mb-2 text-xs font-semibold text-text-muted">{x.step} {path.length}</p>
         <div key={nodeId} className="animate-fade-up">
           <h3 className="mb-6 font-display text-xl font-bold md:text-2xl">{node.text[lang]}</h3>
@@ -97,7 +99,7 @@ export default function DecisionTree() {
   const hi = first?.efficacy.pain_reduction_max;
 
   return (
-    <div className="mx-auto grid max-w-3xl gap-6 animate-fade-up">
+    <div ref={topRef} className="mx-auto grid max-w-3xl gap-6 animate-fade-up">
       <Card className="md:p-8">
         <p className="eyebrow mb-2">{t('tools.decisionTree.recommendationTitle')}</p>
         <h3 className="font-display text-2xl font-extrabold">{recs.map((r) => r.name[lang]).join(' + ')}</h3>

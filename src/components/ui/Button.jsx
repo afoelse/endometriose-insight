@@ -9,9 +9,9 @@ const VARIANTS = {
 };
 
 const SIZES = {
-  sm: 'h-8 px-4 text-sm rounded-sm',
-  md: 'h-12 px-6 text-base rounded-md',
-  lg: 'h-14 px-8 text-base md:text-lg rounded-md',
+  sm: 'min-h-8 py-1 px-4 text-sm rounded-sm',
+  md: 'min-h-12 py-2 px-6 text-base rounded-md',
+  lg: 'min-h-14 py-3 px-8 text-base md:text-lg rounded-md',
 };
 
 export default function Button({
@@ -24,7 +24,7 @@ export default function Button({
 }) {
   return (
     <Component
-      className={`inline-flex items-center justify-center gap-2 font-display font-semibold
+      className={`inline-flex items-center justify-center gap-2 text-center leading-tight font-display font-semibold
         transition-all duration-200 ease-out active:translate-y-px
         disabled:opacity-50 disabled:cursor-not-allowed
         ${VARIANTS[variant]} ${SIZES[size]} ${className}`}

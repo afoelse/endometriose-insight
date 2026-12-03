@@ -56,7 +56,7 @@ export default function CostCalculator() {
   return (
     <div>
       <PageHeader eyebrow={t('nav.guides')} icon={Calculator} title={t('calculator.pageTitle')} intro={t('pageIntro.costCalc')} />
-      <div className="container-page py-16">
+      <div className="container-page py-8 md:py-16">
 
       <div className="grid lg:grid-cols-[380px_1fr] gap-10">
         <Card>

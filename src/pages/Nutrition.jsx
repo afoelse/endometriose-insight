@@ -36,14 +36,14 @@ export default function Nutrition() {
     <div>
       <PageHeader eyebrow={t('nutrition.eyebrow')} icon={Salad} title={t('nutrition.title')} intro={t('nutrition.intro')} />
 
-      <div className="container-page py-16">
-        <div className="mb-16 grid gap-6 rounded-xl bg-ink p-8 text-white md:grid-cols-[auto_1fr] md:items-center md:p-12">
-          <span className="flex h-16 w-16 items-center justify-center rounded-md bg-highlight text-ink">
-            <Sparkles size={32} aria-hidden="true" />
+      <div className="container-page py-8 md:py-16">
+        <div className="mb-8 grid grid-cols-[auto_1fr] items-start gap-4 rounded-lg bg-ink p-6 text-white md:mb-16 md:items-center md:gap-6 md:rounded-xl md:p-12">
+          <span className="flex h-10 w-10 items-center justify-center rounded-sm bg-highlight text-ink md:h-16 md:w-16 md:rounded-md">
+            <Sparkles size={24} aria-hidden="true" />
           </span>
           <div>
-            <h2 className="font-display text-2xl font-bold text-white">{t('nutrition.honest.title')}</h2>
-            <p className="mt-2 text-white/80">{t('nutrition.honest.text')}</p>
+            <h2 className="font-display text-lg font-bold text-white md:text-2xl">{t('nutrition.honest.title')}</h2>
+            <p className="mt-2 text-sm text-white/80 md:text-base">{t('nutrition.honest.text')}</p>
           </div>
         </div>
 

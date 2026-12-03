@@ -9,6 +9,7 @@ import PainScale, { painLevel, painReference } from './PainScale.jsx';
 import { StackedBar } from '../charts/AnimatedCharts.jsx';
 import DisclaimerBox from './DisclaimerBox.jsx';
 import SourceButton from './SourceButton.jsx';
+import useScrollIntoViewOnChange from '../../hooks/useScrollIntoViewOnChange.js';
 
 const { questions, domains, bands } = checker;
 
@@ -200,6 +201,7 @@ export default function SymptomChecker() {
   const [answers, setAnswers] = useState({});
   const [finished, setFinished] = useState(false);
   const [showWhy, setShowWhy] = useState(false);
+  const topRef = useScrollIntoViewOnChange(`${started}-${step}-${finished}`);
 
   const q = questions[step];
   const current = answers[q.id];
@@ -230,9 +232,10 @@ export default function SymptomChecker() {
     );
   }
 
-  if (finished) return <Result answers={answers} ui={ui} lang={lang} onRestart={restart} />;
+  if (finished) return <div ref={topRef}><Result answers={answers} ui={ui} lang={lang} onRestart={restart} /></div>;
 
   return (
+    <div ref={topRef}>
     <Card className="mx-auto max-w-2xl md:p-8">
       <div className="mb-2 flex justify-between text-xs font-semibold text-text-muted">
         <span>{ui.question} {step + 1} {ui.of} {questions.length}</span>
@@ -288,5 +291,6 @@ export default function SymptomChecker() {
         )}
       </div>
     </Card>
+    </div>
   );
 }

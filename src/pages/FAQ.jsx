@@ -25,7 +25,7 @@ export default function FAQ() {
   return (
     <div>
       <PageHeader eyebrow={t('nav.faq')} icon={HelpCircle} title={t('faq.pageTitle')} intro={t('pageIntro.faq')} />
-      <div className="container-page py-16">
+      <div className="container-page py-8 md:py-16">
 
       <div className="max-w-2xl mx-auto mb-8">
         <div className="relative">

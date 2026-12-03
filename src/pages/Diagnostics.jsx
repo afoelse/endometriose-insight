@@ -17,7 +17,7 @@ export default function Diagnostics() {
   return (
     <div>
       <PageHeader eyebrow={t('nav.knowledge')} icon={Stethoscope} title={t('diagnostics.pageTitle')} intro={t('pageIntro.diagnostics')} />
-      <div className="container-page py-16 space-y-16">
+      <div className="container-page py-8 md:py-16 space-y-16">
 
       <section>
         <h2 className="font-display font-semibold text-2xl text-text mb-6 text-center">

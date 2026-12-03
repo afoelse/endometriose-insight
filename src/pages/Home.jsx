@@ -108,16 +108,16 @@ function Quotes({ c }) {
             {c.items.map((q, i) => (
               <p
                 key={q}
-                className={`relative w-fit font-display text-2xl font-bold transition-all duration-500 sm:text-4xl md:text-5xl
+                className={`font-display text-2xl font-bold leading-snug transition-all duration-500 sm:text-4xl md:text-5xl
+                  ${['', 'md:ml-[6%]', 'md:ml-[12%]'][i % 3]}
                   ${i < shown ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}
-                style={{ marginLeft: `${(i % 3) * 6}%` }}
               >
-                {q}
                 <span
-                  className="absolute left-0 top-1/2 h-1 rounded-full bg-accent transition-all duration-500 md:h-1.5"
-                  style={{ width: i < shown - 1 || (turned && i < shown) ? '100%' : '0%' }}
-                  aria-hidden="true"
-                />
+                  className="line-through decoration-[4px] transition-[text-decoration-color] duration-500 md:decoration-[6px]"
+                  style={{ textDecorationColor: i < shown - 1 || (turned && i < shown) ? 'var(--color-accent)' : 'transparent' }}
+                >
+                  {q}
+                </span>
               </p>
             ))}
           </div>
@@ -188,7 +188,7 @@ function WhatHappens({ c }) {
                 </li>
               ))}
             </ol>
-            <Link to="/was-ist-endometriose" className="mt-6 inline-flex items-center gap-1 font-display font-semibold text-primary hover:underline">
+            <Link to="/was-ist-endometriose" className="mt-4 inline-flex min-h-11 items-center gap-1 font-display font-semibold text-primary hover:underline">
               {c.more} <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </div>
@@ -224,7 +224,7 @@ function Numbers({ c, lang }) {
             ))}
           </div>
           <Reveal delay={400}>
-            <Link to="/zahlen" className="mt-10 inline-flex items-center gap-1 font-display font-semibold text-primary hover:underline">
+            <Link to="/zahlen" className="mt-8 inline-flex min-h-11 items-center gap-1 font-display font-semibold text-primary hover:underline">
               {c.more} <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </Reveal>
@@ -252,7 +252,7 @@ function MiniCheck({ c }) {
           <h2 className="font-display text-4xl font-extrabold text-white md:text-6xl">{c.title}</h2>
           <p className="mt-4 text-lg text-white/75">{c.intro}</p>
         </Reveal>
-        <div className="mt-12 grid gap-4 md:grid-cols-3">
+        <div className="mt-8 grid gap-3 md:mt-12 md:grid-cols-3 md:gap-4">
           {c.items.map((item, i) => {
             const on = picked.includes(i);
             return (
@@ -261,13 +261,13 @@ function MiniCheck({ c }) {
                   type="button"
                   aria-pressed={on}
                   onClick={() => toggle(i)}
-                  className={`flex h-full w-full flex-col justify-between gap-8 rounded-lg border-2 p-6 text-left transition-all duration-300
+                  className={`flex h-full w-full items-center gap-4 rounded-lg border-2 p-4 text-left transition-all duration-300 md:flex-col md:items-start md:justify-between md:gap-8 md:p-6
                     ${on ? 'scale-[1.02] border-highlight bg-highlight text-ink' : 'border-white/20 bg-white/5 hover:border-white/50'}`}
                 >
-                  <span className={`flex h-8 w-8 items-center justify-center rounded-sm border-2 ${on ? 'border-ink bg-ink text-highlight' : 'border-white/40'}`}>
+                  <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border-2 ${on ? 'border-ink bg-ink text-highlight' : 'border-white/40'}`}>
                     {on && <Check size={16} aria-hidden="true" />}
                   </span>
-                  <span className="font-display text-xl font-bold">{item}</span>
+                  <span className="font-display text-lg font-bold md:text-xl">{item}</span>
                 </button>
               </Reveal>
             );
@@ -302,19 +302,21 @@ function Help({ c }) {
         <p className="eyebrow mb-4">{c.eyebrow}</p>
         <h2 className="font-display text-4xl font-extrabold md:text-6xl">{c.title}</h2>
       </Reveal>
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-8 grid gap-3 sm:grid-cols-2 sm:gap-6 md:mt-12 lg:grid-cols-4">
         {c.pillars.map((pl, i) => {
           const Icon = PILLAR_ICONS[i];
           return (
             <Reveal key={pl.title} delay={i * 120}>
-              <Link to={pl.to} className="group flex h-full flex-col rounded-lg border border-border bg-bg-card p-6 transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-md">
-                <span className="flex h-12 w-12 items-center justify-center rounded-md bg-ink text-highlight transition-transform group-hover:rotate-6">
+              <Link to={pl.to} className="group flex h-full gap-4 rounded-lg border border-border bg-bg-card p-4 transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-md sm:flex-col sm:gap-0 sm:p-6">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-ink text-highlight transition-transform group-hover:rotate-6">
                   <Icon size={24} aria-hidden="true" />
                 </span>
-                <h3 className="mt-6 font-display text-xl font-bold">{pl.title}</h3>
-                <p className="mt-2 flex-1 text-text-muted">{pl.text}</p>
-                <span className="mt-6 inline-flex items-center gap-1 font-display text-sm font-semibold text-primary">
-                  {pl.link} <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+                <span className="flex flex-1 flex-col">
+                  <h3 className="font-display text-lg font-bold sm:mt-6 sm:text-xl">{pl.title}</h3>
+                  <span className="mt-1 flex-1 text-sm text-text-muted sm:mt-2 sm:text-base">{pl.text}</span>
+                  <span className="mt-2 inline-flex items-center gap-1 font-display text-sm font-semibold text-primary sm:mt-6">
+                    {pl.link} <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+                  </span>
                 </span>
               </Link>
             </Reveal>
@@ -336,20 +338,22 @@ function Path({ c }) {
           <h2 className="font-display text-4xl font-extrabold md:text-6xl">{c.title}</h2>
           <p className="mt-4 text-lg text-ink/80">{c.intro}</p>
         </Reveal>
-        <ol className="relative mt-12 grid gap-4 md:grid-cols-4">
+        <ol className="relative mt-8 grid gap-3 md:mt-12 md:grid-cols-4 md:gap-4">
           <span className="absolute left-0 right-0 top-10 hidden h-0.5 bg-ink/20 md:block" aria-hidden="true" />
           {c.steps.map((s, i) => {
             const Icon = PATH_ICONS[i];
             return (
               <Reveal as="li" key={s.title} delay={i * 150} className="relative">
-                <Link to={s.to} className="group flex h-full flex-col rounded-lg bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
-                  <div className="flex items-center justify-between">
+                <Link to={s.to} className="group flex h-full items-center gap-4 rounded-lg bg-white p-4 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg md:flex-col md:items-stretch md:gap-0 md:p-6">
+                  <div className="flex shrink-0 items-center justify-between">
                     <span className="flex h-10 w-10 items-center justify-center rounded-sm bg-ink text-highlight"><Icon size={20} aria-hidden="true" /></span>
-                    <span className="font-mono text-sm text-text-muted">0{i + 1}</span>
+                    <span className="hidden font-mono text-sm text-text-muted md:inline">0{i + 1}</span>
                   </div>
-                  <h3 className="mt-6 font-display text-lg font-bold">{s.title}</h3>
-                  <p className="mt-2 flex-1 text-sm text-text-muted">{s.text}</p>
-                  <ArrowRight size={20} className="mt-4 text-primary transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                  <div className="flex flex-1 flex-col">
+                    <h3 className="font-display text-base font-bold md:mt-6 md:text-lg">{s.title}</h3>
+                    <p className="mt-1 flex-1 text-sm text-text-muted md:mt-2">{s.text}</p>
+                  </div>
+                  <ArrowRight size={20} className="shrink-0 text-primary transition-transform group-hover:translate-x-1 md:mt-4" aria-hidden="true" />
                 </Link>
               </Reveal>
             );
@@ -382,14 +386,14 @@ function MythCards({ c, lang }) {
                 type="button"
                 onClick={() => toggle(i)}
                 aria-pressed={on}
-                className="group h-72 w-full text-left [perspective:1200px]"
+                className="group h-56 w-full text-left [perspective:1200px] sm:h-72"
               >
                 <span
                   className="relative block h-full w-full transition-transform duration-700 [transform-style:preserve-3d]"
                   style={{ transform: on ? 'rotateY(180deg)' : 'none' }}
                 >
                   <span className="absolute inset-0 flex flex-col justify-between rounded-lg bg-ink p-6 text-white [backface-visibility:hidden]">
-                    <span className="font-display text-xs font-bold uppercase tracking-widest text-accent">{c.myth}</span>
+                    <span className="font-display text-xs font-bold uppercase tracking-widest text-[#F9A8D4]">{c.myth}</span>
                     <span className="font-display text-2xl font-bold">„{m.myth[lang].replace(/\.$/, '')}“</span>
                     <span className="inline-flex items-center gap-2 text-sm text-white/60"><Sparkles size={16} aria-hidden="true" /> {c.reveal}</span>
                   </span>

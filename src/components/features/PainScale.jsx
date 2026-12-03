@@ -17,7 +17,7 @@ export default function PainScale({ value, onChange, compact = false, label }) {
     <div>
       {!compact && <p className="mb-4 text-sm text-text-muted">{scale.intro[lang]}</p>}
 
-      <div role="radiogroup" aria-label={label} className="grid grid-cols-11 gap-1">
+      <div role="radiogroup" aria-label={label} className={`grid grid-cols-6 gap-2 ${compact ? '' : 'sm:grid-cols-11 sm:gap-1'}`}>
         {Array.from({ length: 11 }, (_, n) => {
           const l = painLevel(n);
           const selected = value === n;
@@ -40,7 +40,7 @@ export default function PainScale({ value, onChange, compact = false, label }) {
       </div>
 
       {/* Zone labels under the scale */}
-      <div className="mt-2 grid grid-cols-11 gap-1 text-[10px] font-semibold uppercase tracking-wide text-text-muted sm:text-xs">
+      <div className={`mt-2 hidden grid-cols-11 gap-1 text-xs font-semibold uppercase tracking-wide text-text-muted ${compact ? '' : 'sm:grid'}`}>
         {scale.levels.map((l) => (
           <span key={l.min} className="truncate text-center" style={{ gridColumn: `span ${l.max - l.min + 1}` }}>
             {l.label[lang]}

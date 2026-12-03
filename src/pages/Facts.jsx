@@ -96,7 +96,7 @@ export default function Facts() {
     <div>
       {/* Hero */}
       <header className="relative overflow-hidden border-b border-border bg-bg-card">
-        <div className="container-page py-16 md:py-24">
+        <div className="container-page py-12 md:py-24">
           <Reveal>
             <p className="eyebrow mb-4"><BarChart3 size={16} aria-hidden="true" /> {c.eyebrow}</p>
             <h1 className="max-w-4xl font-display text-4xl font-extrabold text-ink md:text-6xl">{c.title}</h1>

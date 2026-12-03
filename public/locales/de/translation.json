@@ -279,9 +279,9 @@
     "disclaimer5": "Preise für Selbstzahler können je nach Region und Anbieter stark variieren"
   },
   "tools": {
-    "pageTitle": "Tools & Resources",
+    "pageTitle": "Tools & Hilfen",
     "symptomChecker": {
-      "title": "Symptom-Checker",
+      "title": "Symptom-Check",
       "start": "Symptom-Checker starten",
       "next": "Weiter",
       "back": "Zurück",
@@ -298,7 +298,7 @@
       "source": "Quelle: Symptomkatalog nach DGGG S2k (2020)"
     },
     "decisionTree": {
-      "title": "Entscheidungsbaum",
+      "title": "Entscheidungshilfe",
       "subtitle": "Welche Behandlung passt zu mir?",
       "restart": "Neu starten",
       "recommendationTitle": "Empfohlene Behandlungen",
@@ -306,7 +306,7 @@
       "viewDetails": "Details ansehen"
     },
     "diary": {
-      "title": "Symptom-Tagebuch",
+      "title": "Tagebuch",
       "painLevel": "Schmerzlevel",
       "symptoms": "Symptome",
       "medication": "Medikamente/Behandlungen",
@@ -321,7 +321,7 @@
       "today": "Heute"
     },
     "checklist": {
-      "title": "Arztgespräch-Checkliste",
+      "title": "Arztgespräch",
       "todayFocus": "Was ich heute ansprechen möchte:",
       "afterNotes": "Was der Arzt gesagt hat:",
       "nextAppointment": "Nächster Termin",
@@ -329,7 +329,7 @@
       "reset": "Zurücksetzen"
     },
     "resources": {
-      "title": "Ressourcen & Hilfe",
+      "title": "Hilfe & Kontakte",
       "german": "Deutsche Ressourcen",
       "international": "Internationale Ressourcen",
       "communities": "Online Communities (DE)"

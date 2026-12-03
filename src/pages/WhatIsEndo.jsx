@@ -27,8 +27,8 @@ function DiagramSVG({ lang }) {
       <circle cx="95" cy="150" r="6" fill="#5B21B6" />
       <circle cx="145" cy="160" r="5" fill="#5B21B6" />
       <circle cx="120" cy="175" r="4" fill="#5B21B6" />
-      <text x="120" y="45" textAnchor="middle" fontSize="10" fill="#3B0F7A" fontFamily="sans-serif">{labelUterus}</text>
-      <text x="120" y="192" textAnchor="middle" fontSize="8" fill="#4A4661" fontFamily="sans-serif">{labelLesions}</text>
+      <text x="120" y="45" textAnchor="middle" fontSize="13" fill="#3B0F7A" fontFamily="sans-serif">{labelUterus}</text>
+      <text x="120" y="192" textAnchor="middle" fontSize="11" fill="#4A4661" fontFamily="sans-serif">{labelLesions}</text>
     </svg>
   );
 }
@@ -40,7 +40,7 @@ export default function WhatIsEndo() {
   return (
     <div>
       <PageHeader eyebrow={t('nav.knowledge')} icon={BookOpen} title={t('whatIs.pageTitle')} intro={t('pageIntro.whatIs')} />
-      <div className="container-page py-16 space-y-16">
+      <div className="container-page py-8 md:py-16 space-y-16">
 
       <section className="grid md:grid-cols-2 gap-8 items-center max-w-4xl mx-auto">
         <div>

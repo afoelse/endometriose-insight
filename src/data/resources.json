@@ -1,17 +1,80 @@
 {
   "german": [
-    { "name": "Endometriose-Vereinigung e.V.", "desc": { "de": "Selbsthilfe, Beratung, Arzt-Suche", "en": "Self-help, counseling, doctor search" }, "url": "https://www.endometriose-vereinigung.de" },
-    { "name": "DGGG Patienteninformationen", "desc": { "de": "Offizielle Patienteninformationen der Fachgesellschaft", "en": "Official patient information from the medical society" }, "url": "https://www.dggg.de" },
-    { "name": "Endometriose-Zentren nach DGGG", "desc": { "de": "Zentrumssuche in Deutschland", "en": "Center search in Germany" }, "url": "https://www.endometriose-vereinigung.de/hilfe-suche" },
-    { "name": "BZgA Bundeszentrale für gesundheitliche Aufklärung", "desc": { "de": "Staatliche Gesundheitsaufklärung", "en": "National health education agency" }, "url": "https://www.bzga.de" }
+    {
+      "name": "Endometriose-Vereinigung e.V.",
+      "desc": {
+        "de": "Selbsthilfe, Beratung, Arzt-Suche",
+        "en": "Self-help, counseling, doctor search"
+      },
+      "url": "https://www.endometriose-vereinigung.de"
+    },
+    {
+      "name": "DGGG Patienteninformationen",
+      "desc": {
+        "de": "Offizielle Patienteninformationen der Fachgesellschaft",
+        "en": "Official patient information from the medical society"
+      },
+      "url": "https://www.dggg.de"
+    },
+    {
+      "name": "Endometriose-Zentren nach DGGG",
+      "desc": {
+        "de": "Zentrumssuche in Deutschland",
+        "en": "Center search in Germany"
+      },
+      "url": "https://www.endometriose-vereinigung.de/hilfe-suche"
+    },
+    {
+      "name": "BZgA Bundeszentrale für gesundheitliche Aufklärung",
+      "desc": {
+        "de": "Staatliche Gesundheitsaufklärung",
+        "en": "National health education agency"
+      },
+      "url": "https://www.bzga.de"
+    }
   ],
   "international": [
-    { "name": "Endometriosis.org", "desc": { "de": "Internationales Informationsportal", "en": "International information portal" }, "url": "https://endometriosis.org" },
-    { "name": "Endometriosis Foundation of America", "desc": { "de": "US-amerikanische Stiftung", "en": "US-based foundation" }, "url": "https://www.endofound.org" },
-    { "name": "ESHRE Patient Guidelines", "desc": { "de": "Patientenleitlinien der ESHRE", "en": "Patient guidelines from ESHRE" }, "url": "https://www.eshre.eu" }
+    {
+      "name": "Endometriosis.org",
+      "desc": {
+        "de": "Internationales Informationsportal",
+        "en": "International information portal"
+      },
+      "url": "https://endometriosis.org"
+    },
+    {
+      "name": "Endometriosis Foundation of America",
+      "desc": {
+        "de": "US-amerikanische Stiftung",
+        "en": "US-based foundation"
+      },
+      "url": "https://www.endofound.org"
+    },
+    {
+      "name": "ESHRE Patient Guidelines",
+      "desc": {
+        "de": "Patientenleitlinien der ESHRE",
+        "en": "Patient guidelines from ESHRE"
+      },
+      "url": "https://www.eshre.eu"
+    }
   ],
   "communities": [
-    { "name": "Endometriose-Vereinigung e.V. Forum", "desc": { "de": "Deutschsprachiges Selbsthilfe-Forum", "en": "German-language self-help forum" } },
-    { "name": "Endo Warriors Germany", "desc": { "de": "Facebook-Gruppe", "en": "Facebook group" } }
+    {
+      "name": "Selbsthilfegruppen der Endometriose-Vereinigung",
+      "desc": {
+        "de": "Regionale Gruppen und Online-Treffen von Betroffenen für Betroffene",
+        "en": "Regional groups and online meetings, run by and for people with endometriosis"
+      },
+      "url": "https://www.endometriose-vereinigung.de/selbsthilfegruppen/"
+    },
+    {
+      "name": "Endometriose-Gruppen auf Facebook",
+      "desc": {
+        "de": "Austausch in Gruppen wie „Endometriose – Verstehen, Beobachten, Austauschen“. Achte auf aktive Moderation und teile keine Gesundheitsdaten öffentlich.",
+        "en": "Exchange in groups such as “Endometriose – Verstehen, Beobachten, Austauschen” (German). Look for active moderation and don't share health data publicly."
+      },
+      "url": "https://www.facebook.com/search/groups/?q=Endometriose"
+    }
   ]
 }

@@ -279,9 +279,9 @@
     "disclaimer5": "Self-pay prices can vary significantly by region and provider"
   },
   "tools": {
-    "pageTitle": "Tools & Resources",
+    "pageTitle": "Tools & help",
     "symptomChecker": {
-      "title": "Symptom Checker",
+      "title": "Symptom check",
       "start": "Start Symptom Checker",
       "next": "Next",
       "back": "Back",
@@ -298,7 +298,7 @@
       "source": "Source: Symptom catalog per DGGG S2k (2020)"
     },
     "decisionTree": {
-      "title": "Decision Tree",
+      "title": "Decision aid",
       "subtitle": "Which treatment fits me?",
       "restart": "Start Over",
       "recommendationTitle": "Recommended Treatments",
@@ -306,7 +306,7 @@
       "viewDetails": "View details"
     },
     "diary": {
-      "title": "Symptom Diary",
+      "title": "Diary",
       "painLevel": "Pain level",
       "symptoms": "Symptoms",
       "medication": "Medications/Treatments",
@@ -321,7 +321,7 @@
       "today": "Today"
     },
     "checklist": {
-      "title": "Doctor's Appointment Checklist",
+      "title": "Appointment",
       "todayFocus": "What I want to discuss today:",
       "afterNotes": "What the doctor said:",
       "nextAppointment": "Next appointment",
@@ -329,7 +329,7 @@
       "reset": "Reset"
     },
     "resources": {
-      "title": "Resources & Help",
+      "title": "Help & contacts",
       "german": "German Resources",
       "international": "International Resources",
       "communities": "Online Communities (Germany)"
