@@ -50,6 +50,7 @@ export default function Footer() {
         <div className="">
           <p className="font-display text-sm font-bold mb-4 text-highlight">{t('footer.legal')}</p>
           <ul className="space-y-2 text-sm">
+            <li><Link to="/kontakt" className={linkCls}>{t('footer.contact')}</Link></li>
             <li><Link to="/impressum" className={linkCls}>{t('footer.impressum')}</Link></li>
             <li><Link to="/datenschutz" className={linkCls}>{t('footer.privacy')}</Link></li>
             <li><Link to="/quellen" className={linkCls}>{t('footer.sourcesMethodology')}</Link></li>

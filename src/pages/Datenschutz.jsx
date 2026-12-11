@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import PageHeader from '../components/ui/PageHeader.jsx';
 import { Lock } from 'lucide-react';
+import { CONTACT_EMAIL } from '../config/contact.js';
 
 export default function Datenschutz() {
   const { t, i18n } = useTranslation();
@@ -17,6 +18,7 @@ export default function Datenschutz() {
           <p><strong className="text-text">Sprachpräferenz:</strong> Deine gewählte Sprache wird lokal in deinem Browser gespeichert.</p>
           <p><strong className="text-text">Kein Tracking:</strong> Wir verwenden kein Google Analytics, keinen Facebook Pixel und keine vergleichbaren Tracking-Tools.</p>
           <p><strong className="text-text">Cookies:</strong> Diese Website verwendet keine Cookies, die eine Einwilligung erfordern.</p>
+          <p><strong className="text-text">Kontakt per E-Mail:</strong> Wenn du uns an <a href={`mailto:${CONTACT_EMAIL}`} className="text-source hover:underline">{CONTACT_EMAIL}</a> schreibst, verwenden wir deine Angaben nur, um deine Anfrage zu beantworten. Das Postfach wird bei Google (Gmail) betrieben; Nachrichten werden dort gespeichert.</p>
         </div>
       ) : (
         <div className="space-y-4 text-text-muted text-sm">
@@ -25,6 +27,7 @@ export default function Datenschutz() {
           <p><strong className="text-text">Language preference:</strong> Your chosen language is stored locally in your browser.</p>
           <p><strong className="text-text">No tracking:</strong> We do not use Google Analytics, Facebook Pixel, or comparable tracking tools.</p>
           <p><strong className="text-text">Cookies:</strong> This website does not use cookies that require consent.</p>
+          <p><strong className="text-text">Contact by email:</strong> If you write to us at <a href={`mailto:${CONTACT_EMAIL}`} className="text-source hover:underline">{CONTACT_EMAIL}</a>, we use your details only to answer your request. The mailbox is hosted by Google (Gmail), where messages are stored.</p>
         </div>
       )}
       </div>
