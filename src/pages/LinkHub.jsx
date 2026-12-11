@@ -2,25 +2,10 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, ChevronRight, Info, Phone } from 'lucide-react';
 import links from '../data/links.json';
+import { LogoMark } from '../components/layout/Logo.jsx';
 
 // Link-in-bio page for Instagram/TikTok (/links). Standalone (no navbar/footer),
 // mobile-first. Endometriose Insight only informs and forwards: no individual advice, no contact.
-
-function Mark() {
-  return (
-    <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-md bg-ink shadow-md">
-      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
-        <path
-          d="M20 6 C 13 6 8 12 8 18 C 8 25 14 30 20 35 C 26 30 32 25 32 18 C 32 12 27 6 20 6 Z
-             M20 12 C 23 12 26 14.5 26 18 C 26 21.5 23 24.5 20 27 C 17 24.5 14 21.5 14 18 C 14 14.5 17 12 20 12 Z"
-          fill="#FFFFFF"
-          fillRule="evenodd"
-        />
-        <circle cx="20" cy="18" r="3" fill="#FFD43B" />
-      </svg>
-    </span>
-  );
-}
 
 const rowClass =
   'group flex min-h-16 w-full items-center justify-between gap-4 rounded-md border border-border bg-bg-card px-5 py-4 text-left shadow-sm transition-colors hover:border-primary hover:bg-primary-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
@@ -55,7 +40,7 @@ export default function LinkHub() {
     <div className="min-h-screen bg-bg">
       <main className="mx-auto w-full max-w-[560px] px-4 pb-16 pt-12">
         <header className="text-center">
-          <Mark />
+          <LogoMark size={72} className="mx-auto" />
           <h1 className="mt-4 font-display text-2xl font-extrabold tracking-tight text-ink">
             Endometriose<span className="text-primary"> Insight</span>
           </h1>
