@@ -2,13 +2,14 @@ import { useTranslation } from 'react-i18next';
 import { Scale } from 'lucide-react';
 import PageHeader from '../components/ui/PageHeader.jsx';
 import useLang from '../hooks/useLang.js';
+import { CONTACT_EMAIL } from '../config/contact.js';
 
 const OWNER = {
   name: 'Anthony Fölsener',
   street: 'Tieckstraße 39',
   city: '10115 Berlin',
   country: { de: 'Deutschland', en: 'Germany' },
-  email: 'anthony.foelsener@outlook.com',
+  email: CONTACT_EMAIL,
 };
 
 const TXT = {
