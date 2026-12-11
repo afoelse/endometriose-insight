@@ -1,4 +1,4 @@
-import { lazy } from 'react';
+import { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/layout/Layout.jsx';
 import Home from './pages/Home.jsx';
@@ -18,11 +18,14 @@ const Impressum = lazy(() => import('./pages/Impressum.jsx'));
 const Datenschutz = lazy(() => import('./pages/Datenschutz.jsx'));
 const Quellen = lazy(() => import('./pages/Quellen.jsx'));
 const Facts = lazy(() => import('./pages/Facts.jsx'));
+const LinkHub = lazy(() => import('./pages/LinkHub.jsx'));
 const NotFound = lazy(() => import('./pages/NotFound.jsx'));
 
 function App() {
   return (
     <Routes>
+      {/* Link-in-bio page for Instagram/TikTok: standalone, without navbar/footer */}
+      <Route path="/links" element={<Suspense fallback={<div className="min-h-screen" />}><LinkHub /></Suspense>} />
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/was-ist-endometriose" element={<WhatIsEndo />} />

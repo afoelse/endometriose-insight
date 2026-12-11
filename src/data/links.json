@@ -1,0 +1,21 @@
+{
+  "_note": "Link-Seite für die Instagram-/TikTok-Bio (/links). Externe Links zuletzt geprüft am 11.12.2026. Nur Weiterleitung, keine eigene Beratung.",
+  "website": [
+    { "label": "Was ist Endometriose?", "desc": "Der Einstieg in 5 Minuten", "to": "/was-ist-endometriose" },
+    { "label": "Symptom-Check", "desc": "Beschwerden einordnen, bevor du zur Ärztin gehst", "to": "/tools?tool=symptomChecker" },
+    { "label": "Schmerztagebuch", "desc": "Symptome festhalten und als PDF mitnehmen", "to": "/tools?tool=diary" },
+    { "label": "Gut vorbereitet ins Arztgespräch", "desc": "Checkliste und Fragen für den Termin", "to": "/artikel/arztgespraech-vorbereiten" },
+    { "label": "Endometriose in Zahlen", "desc": "Die Fakten aus unseren Posts, mit Quellen", "to": "/zahlen" }
+  ],
+  "help": [
+    { "label": "Beratung der Endometriose-Vereinigung", "desc": "Telefon, Video oder vor Ort in Leipzig, durch den Bundesverband der Betroffenen", "href": "https://www.endometriose-vereinigung.de/beratung/" },
+    { "label": "Spezialisierte Einrichtung finden", "desc": "Zertifizierte Endometriose-Zentren und Praxen in deiner Nähe", "href": "https://www.endometriose-vereinigung.de/einrichtung-finden/" },
+    { "label": "Selbsthilfegruppen finden", "desc": "Regionale Gruppen und Online-Treffen von Betroffenen", "href": "https://www.endometriose-vereinigung.de/selbsthilfegruppen/" },
+    { "label": "Unabhängige Patientenberatung (UPD)", "desc": "Kostenlose Beratung zu Rechten, Krankenkasse und Gesundheitssystem: 0800 011 77 22", "href": "https://patientenberatung.de/" }
+  ],
+  "urgent": [
+    { "label": "Ärztlicher Bereitschaftsdienst", "number": "116 117", "tel": "116117", "desc": "Wenn die Praxis zu hat und es nicht bis morgen warten kann", "href": "https://www.116117.de/" },
+    { "label": "TelefonSeelsorge", "number": "0800 111 0 111", "tel": "08001110111", "desc": "Anonym, kostenlos, rund um die Uhr, auch per Chat", "href": "https://www.telefonseelsorge.de/" },
+    { "label": "Notruf", "number": "112", "tel": "112", "desc": "Bei akuter Lebensgefahr, z. B. plötzlichen starken Schmerzen mit Kreislaufproblemen" }
+  ]
+}
